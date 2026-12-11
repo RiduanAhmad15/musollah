@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Musollah – Prayer places across Singapore</title>
+<meta name="description" content="Find mosques, musollahs and quiet prayer corners across Singapore – by East, West, North and South.">
+<meta name="theme-color" content="#0E3B36">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E3B36'/%3E%3Cpath d='M32 12c-9 6-14 12-14 20h28c0-8-5-14-14-20z' fill='%23B8924A'/%3E%3Crect x='16' y='32' width='32' height='18' rx='2' fill='%23F7F2E7'/%3E%3Cpath d='M28 50v-9a4 4 0 0 1 8 0v9z' fill='%230E3B36'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="pattern" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="brand" role="button" tabindex="0" id="homeBtn" aria-label="Home">
+    <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8c-11 7-17 15-17 25h34c0-10-6-18-17-25z" fill="currentColor" opacity=".9"/><rect x="13" y="33" width="38" height="21" rx="3" fill="currentColor" opacity=".55"/><path d="M27 54V43a5 5 0 0 1 10 0v11z" fill="var(--bg)"/><circle cx="32" cy="5" r="2.2" fill="var(--gold)"/></svg>
+    <div>
+      <h1>Musollah</h1>
+      <p class="tag">Prayer places across Singapore</p>
+    </div>
+  </div>
+  <button class="ghost" id="suggestBtn" type="button">＋ Add a spot</button>
+</header>
+
+<main id="app">
+  <div class="searchRow">
+    <input id="search" type="search" placeholder="Search a place, area or MRT…" autocomplete="off" aria-label="Search">
+    <button class="primary" id="nearBtn" type="button">◎ Near me</button>
+  </div>
+  <section class="hero" id="home">
+    <p class="ayah">“…and the places of prayer are for Allah.” <span>— Al-Jinn 72:18</span></p>
+
+    <div class="stats" id="stats"></div>
+
+    <figure class="mapWrap">
+      <svg id="map" viewBox="0 0 400 240" role="img" aria-label="Singapore map divided into North, South, East and West zones"></svg>
+      <figcaption>Tap a zone to explore. Dots show listed places (approximate).</figcaption>
+    </figure>
+
+    <div class="zoneCards" id="zoneCards"></div>
+  </section>
+
+  <section id="view" hidden>
+    <div class="viewHead">
+      <button class="ghost back" id="backBtn" type="button">← Map</button>
+      <h2 id="viewTitle"></h2>
+      <p id="viewSub" class="muted"></p>
+    </div>
+    <div class="chips" id="subChips" role="tablist" aria-label="Sub-groups"></div>
+    <div class="filters" id="filters">
+      <label><input type="checkbox" id="fWudhu"> Wudhu on site</label>
+      <label><input type="checkbox" id="fSep"> Separate men / women</label>
+      <select id="fBadge" aria-label="Type">
+        <option value="">All types</option>
+        <option value="official">🟢 Official</option>
+        <option value="known">🟡 Known corner</option>
+        <option value="quiet">🔵 Quiet corner</option>
+      </select>
+    </div>
+    <div id="list" class="list"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p><strong>Qibla from Singapore:</strong> about 293° (west-north-west).</p>
+  <p class="muted">Walking times and map dots are estimates from the nearest MRT/LRT station. Prayer rooms can move or close — please confirm on site. Mosque data: MUIS Mosque Directory. Musollah data: community directories (MusollahSG, HHWT, TheSmartLocal and others), checked Dec 2026.</p>
+  <p class="credit">Musollah v1.0.0 · Developed by MohdRiduan</p>
+</footer>
+
+<dialog id="suggest">
+  <form method="dialog" id="suggestForm">
+    <h3>Add or update a spot</h3>
+    <p class="muted small">Your note goes to the admin for checking before it appears. No login needed.</p>
+    <label>Place name<input name="name" required placeholder="e.g. Changi T3, B3 near lift 5"></label>
+    <label>Zone
+      <select name="zone"><option>East</option><option>West</option><option>North</option><option>South</option></select>
+    </label>
+    <label>Type
+      <select name="type"><option>Official prayer room</option><option>Known corner</option><option>Quiet corner (unofficial)</option><option>Correction / closed</option></select>
+    </label>
+    <label>Level, landmark and direction<textarea name="where" rows="3" placeholder="e.g. B3, turn left after Gate 2 carpark lift, corner beside fire door"></textarea></label>
+    <label>Wudhu<select name="wudhu"><option>On site</option><option>Nearby toilet</option><option>None</option><option>Not sure</option></select></label>
+    <p class="muted small">Have a photo? Attach it in the email that opens next.</p>
+    <menu>
+      <button value="cancel" class="ghost" type="submit" formnovalidate>Cancel</button>
+      <button value="send" class="primary" type="submit">Open email</button>
+    </menu>
+  </form>
+</dialog>
+
+<script src="app.js" defer></script>
+</body>
+</html>
