@@ -1,4 +1,4 @@
-/* Musollah v1.1.0 – Developed by MohdRiduan */
+/* Musollah v1.1.1 – Developed by MohdRiduan */
 (() => {
   "use strict";
   const ADMIN = "rid.learn@gmail.com";
