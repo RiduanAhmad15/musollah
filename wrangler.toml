@@ -1,10 +1,11 @@
 name = "musollah"
 compatibility_date = "2026-12-01"
-
-[assets]
-directory = "./public"
-not_found_handling = "single-page-application"
+workers_dev = true
 
 routes = [
   { pattern = "musollah.listedin.org", custom_domain = true }
 ]
+
+[assets]
+directory = "./public"
+not_found_handling = "single-page-application"
