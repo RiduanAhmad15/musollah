@@ -31,6 +31,10 @@
     <input id="search" type="search" placeholder="Search a place, area or MRT…" autocomplete="off" aria-label="Search">
     <button class="primary" id="nearBtn" type="button">◎ Near me</button>
   </div>
+  <div class="shortcuts">
+    <button class="shortcut" id="instBtn" type="button"><span class="sIc">🎓</span><span><b>Institutions</b><small>Universities · Polys · Campuses</small></span></button>
+    <button class="shortcut" id="poiBtn" type="button"><span class="sIc">🎡</span><span><b>Places of Interest</b><small>Airport · Attractions · Hotels · Sports</small></span></button>
+  </div>
   <section class="hero" id="home">
     <p class="ayah">“…and the places of prayer are for Allah.” <span>— Al-Jinn 72:18</span></p>
 
@@ -65,10 +69,17 @@
   </section>
 </main>
 
+<section class="dhikr" aria-label="Remembrance of Allah">
+  <p class="ar" lang="ar" dir="rtl">أَلَا بِذِكْرِ ٱللَّهِ تَطْمَئِنُّ ٱلْقُلُوبُ</p>
+  <p class="en">“Truly, it is in the remembrance of Allah that hearts find rest.”</p>
+  <p class="ref">Surah Ar-Ra‘d 13:28 🤲</p>
+</section>
+
 <footer class="foot">
+  <div class="disclaimer"><strong>Disclaimer:</strong> Informal places listed here (🔵 quiet corners and some 🟡 known corners) are not designated prayer places – they are simply quiet corners. As Muslims, we should respect public spaces and not obstruct or inconvenience others.</div>
   <p><strong>Qibla from Singapore:</strong> about 293° (west-north-west).</p>
   <p class="muted">Walking times and map dots are estimates from the nearest MRT/LRT station. Prayer rooms can move or close — please confirm on site. Mosque data: MUIS Mosque Directory. Musollah data: community directories (MusollahSG, HHWT, TheSmartLocal and others), checked Dec 2026.</p>
-  <p class="credit">Musollah v1.0.0 · Developed by MohdRiduan</p>
+  <p class="credit">Musollah v1.1.0 · Developed by MohdRiduan</p>
 </footer>
 
 <dialog id="suggest">

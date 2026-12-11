@@ -32,6 +32,7 @@ STATIONS = {
  "Bishan": (1.3510, 103.8485, "N"), "Braddell": (1.3404, 103.8470, "N"), "Toa Payoh": (1.3327, 103.8474, "N"),
  "Serangoon": (1.3498, 103.8737, "N"), "Kovan": (1.3603, 103.8851, "N"), "Hougang": (1.3712, 103.8924, "N"),
  "Sengkang": (1.3917, 103.8954, "N"), "Punggol": (1.4052, 103.9024, "N"), "Bartley": (1.3425, 103.8797, "N"),
+ "Punggol Coast": (1.4152, 103.9107, "N"), "Yio Chu Kang": (1.3817, 103.8449, "N"),
  # West
  "Jurong East": (1.3332, 103.7422, "W"), "Chinese Garden": (1.3426, 103.7327, "W"), "Lakeside": (1.3443, 103.7210, "W"),
  "Boon Lay": (1.3386, 103.7058, "W"), "Clementi": (1.3151, 103.7652, "W"), "Dover": (1.3114, 103.7785, "W"),
@@ -45,7 +46,7 @@ STATIONS = {
 places = []
 
 def add(name, zone, sub, badge, address, mrt, walk, where="", wudhu="unknown", wudhu_note="",
-        separate="unknown", items="", hours="", notes="", access="", area=""):
+        separate="unknown", items="", hours="", notes="", access="", area="", inst=""):
     assert zone in "NSEW", name
     assert mrt in STATIONS, (name, mrt)
     lat, lng, _ = STATIONS[mrt]
@@ -54,7 +55,7 @@ def add(name, zone, sub, badge, address, mrt, walk, where="", wudhu="unknown", w
         name=name, zone=zone, sub=sub, badge=badge, area=area, address=address,
         postal=m.group(1) if m else "", where=where, wudhu=wudhu, wudhuNote=wudhu_note,
         separate=separate, items=items, mrt=mrt, walk=walk, access=access, hours=hours,
-        notes=notes, lat=lat, lng=lng))
+        notes=notes, lat=lat, lng=lng, inst=inst))
 
 # ---------------------------------------------------------------- MOSQUES
 # Address source: MUIS Mosque Directory. All MUIS mosques provide wudhu areas and
@@ -243,7 +244,7 @@ add("GR.iD", "S", "mall", "known", "1 Selegie Road, Singapore 188306", "Rochor",
     wudhu_note="Toilets next to the room", items="Prayer mats, telekung, fan, stool", area="Selegie")
 add("LASALLE College of the Arts", "S", "institution", "official", "1 McNally Street, Singapore 187940", "Rochor", 5,
     where="Basement carpark (via Block E lift), near motorcycle lots. Two rooms facing each other.", wudhu="nearby",
-    wudhu_note="Men's wash point; women use B1 toilet", separate="yes", items="Prayer mats, telekung", area="Bras Basah")
+    wudhu_note="Men's wash point; women use B1 toilet", separate="yes", items="Prayer mats, telekung", area="Bras Basah", inst="LASALLE")
 add("City Square Mall", "S", "mall", "official", "180 Kitchener Road, Singapore 208539", "Farrer Park", 2,
     where="Level 4.", area="Farrer Park")
 add("739 North Bridge Road (Noah Travel)", "S", "building", "known", "739 North Bridge Road, Singapore 198707", "Bugis", 7,
@@ -292,11 +293,8 @@ add("Elias Mall", "E", "mall", "known", "625 Elias Road, Singapore 510625", "Pas
     where="Block 624A carpark Level 1, up a small staircase near lot L6.", wudhu="no", separate="yes", area="Pasir Ris")
 add("Singapore EXPO", "E", "hotel", "official", "1 Expo Drive, Singapore 486150", "Expo", 3,
     where="Level 2, at the end of Hall 6.", wudhu="nearby", wudhu_note="Nearest toilet", separate="yes", area="Changi South")
-add("SUTD", "E", "institution", "official", "8 Somapah Road, Singapore 487372", "Upper Changi", 5,
-    where="Block 2, Basement 1.", wudhu="nearby", area="Upper Changi")
-add("Temasek Polytechnic", "E", "institution", "official", "21 Tampines Avenue 1, Singapore 529757", "Tampines East", 15,
-    where="Several rooms: Health Sciences L5, IT Blk 1 L6, Business L2, Sports & Arts Centre, Design Blk 28A L8.",
-    wudhu="nearby", wudhu_note="Toilets", area="Tampines")
+add("SUTD – Block 2", "E", "institution", "official", "8 Somapah Road, Singapore 487372", "Upper Changi", 5,
+    where="Block 2, Basement 1.", wudhu="nearby", area="Upper Changi", inst="SUTD")
 CH = "Airport Boulevard, Singapore 819642"
 for t, where in [
     ("Terminal 1", "Transit area, Level 3, Departure Transit Hall West (near the Cactus Garden)."),
@@ -375,23 +373,148 @@ add("Cintech I @ Science Park", "W", "building", "official", "73 Science Park Dr
 add("Queensway Shopping Centre", "W", "mall", "known", "1 Queensway, Singapore 149053", "Queenstown", 15,
     where="Level 2, via Staircase D.", wudhu="yes", wudhu_note="Women may prefer nearby toilet", separate="no", area="Queensway")
 add("NUS Bukit Timah Campus", "S", "institution", "official", "469 Bukit Timah Road, Singapore 259756", "Stevens", 10,
-    where="Block B, Level 2, next to the Centre for Banking & Finance Law.", items="Bring your own prayer items", area="Bukit Timah")
-add("NUS Business School (BIZ2)", "W", "institution", "known", "1 Business Link, Singapore 117592", "Kent Ridge", 12,
-    where="From COM2 bus stop, through the canteen toward BIZ2; at BizAd Society room turn right; Stair 1 to L6 landing.",
-    items="Bring your own prayer items", access="NUS internal shuttle", area="Kent Ridge")
+    where="Block B, Level 2, next to the Centre for Banking & Finance Law.", items="Bring your own prayer items", area="Bukit Timah", inst="NUS")
 add("National University Hospital (unofficial nook)", "W", "institution", "known", "5 Lower Kent Ridge Road, Singapore 119074", "Kent Ridge", 3,
     where="Main building Level 5 – turn right at Ward 56 Lift Lobby 3, where wheelchairs are kept.", wudhu="nearby",
     wudhu_note="Nearby toilets", items="Sejadah, telekung, stool", area="Kent Ridge")
-add("SUSS (SIM Campus)", "W", "institution", "known", "463 Clementi Road, Singapore 599494", "King Albert Park", 12,
-    where="Block A, Level 1, Staircase 24.", wudhu="nearby", wudhu_note="Nearby toilet", area="Clementi Road")
-add("Ngee Ann Polytechnic", "W", "institution", "official", "535 Clementi Road, Singapore 599489", "King Albert Park", 12,
-    where="Convention Centre B1; Block 58 Level 4; Block 51 Level 6.", wudhu="nearby", wudhu_note="Nearby toilets", area="Clementi Road")
+add("SUSS – Clementi Campus (Blk A)", "W", "institution", "known", "463 Clementi Road, Singapore 599494", "King Albert Park", 12,
+    where="Block A, Level 1, Staircase 24.", wudhu="nearby", wudhu_note="Nearby toilet", area="Clementi Road", inst="SUSS")
 add("ITE College West", "W", "institution", "official", "1 Choa Chu Kang Grove, Singapore 688236", "Choa Chu Kang", 12,
-    where="Blocks 1 & 2, Level 1.", wudhu="yes", wudhu_note="Men: hose; women: toilets", separate="yes", area="Choa Chu Kang")
+    where="Blocks 1 & 2, Level 1.", wudhu="yes", wudhu_note="Men: hose; women: toilets", separate="yes", area="Choa Chu Kang", inst="ITE")
 add("Al-Azhar Restaurant", "W", "building", "known", "11 Cheong Chin Nam Road, Singapore 599736", "Beauty World", 3,
     where="Upstairs – ask the staff.", wudhu="yes", separate="no", notes="Restaurant musollah – courtesy to patrons.", area="Beauty World")
 add("Ghim Moh void-deck musollah", "W", "quiet", "known", "Block 2 Ghim Moh Road, Singapore 270002", "Buona Vista", 10,
     where="Block 2 void deck.", wudhu="yes", wudhu_note="Wudhu hose", area="Ghim Moh")
+
+# ---- CHANGI T1 quiet corner (user-shared, v1.1.0)
+add("Changi T1 – Viewing Mall pillars (Level 2)", "E", "quiet", "quiet", CH, "Changi Airport", 5,
+    where="1) Go to Terminal 1, Level 2. 2) Enter from the Departure Hall. 3) Walk toward the Dining Area. "
+          "4) Continue past Andes. 5) Go further in until you reach the Viewing Mall. "
+          "6) Look for the pillars – the area around them is a quiet corner suitable for prayer.",
+    wudhu="nearby", wudhu_note="Toilets nearby (above the Departure Hall)", notes=QUIET,
+    access="Public (landside) – also reachable from Jewel via the T1 link", area="Changi Airport T1")
+
+# ---------------------------------------------------------------- CAMPUSES (v1.1.0)
+# Community sources (student Muslim societies, MusollahSG, musollah.com, prayertime.sg, SIT TA Society guide).
+# Many are student-maintained staircase landings; some need a campus access card.
+CAMPUS = "Community-reported campus prayer space – confirm on site. Campus spaces may need a student/staff access card."
+def campus(inst, name, zone, address, mrt, walk, where, badge="known", wudhu="nearby", wudhu_note="Use the nearest toilet",
+           separate="unknown", items="", notes=CAMPUS, access="", area=""):
+    add(name, zone, "institution", badge, address, mrt, walk, where=where, wudhu=wudhu, wudhu_note=wudhu_note,
+        separate=separate, items=items, notes=notes, access=access, area=area, inst=inst)
+
+# NUS – Kent Ridge (NUS Muslim Society list; bring your own prayer items)
+NUS = "21 Lower Kent Ridge Road, Singapore 119077"
+nus_items = "Bring your own prayer mat and telekung"
+for nm, wh in [
+    ("NUS FASS – AS3", "AS3 Level 6, Staircase 3 beside lift AS3-1. From AS2 go down to the garden, past the toilets, lift opposite to L6, staircase on your right."),
+    ("NUS FASS – AS4", "AS4 Level 7 staircase landing: lift AS4-P1 to L6, turn right, up Staircase 2 one level."),
+    ("NUS FASS – AS6", "AS6 Level 5 staircase landing near the lift: enter via glass door on L2, lift AS6-1 to L5, Staircase 1."),
+    ("NUS Central Library – Central Forum", "From CLB bus stop, up the big flight of stairs, then the brick stairs near the lift, then the narrow flight up."),
+    ("NUS Science – S5 (near Medicine+Science Library)", "Lift at S5 to Level 6, turn left, through the door up the staircase."),
+    ("NUS Science – LT35", "Below the stairs on Level 1: go to LT35 and enter Staircase 4 beside it."),
+    ("NUS Medicine – MD3", "MD3 Level 1 staircase landing, enter through Stair 1."),
+    ("NUS Medicine+Science Library", "Lift 1 to Level 3, then Stair 2 up to the Level 4 landing."),
+    ("NUS Science – S1A", "S1A ground floor: from U Hall bus stop cross the road, up the stairs, left, right at the corner mirror, 'Stair 3' door."),
+    ("NUS Computing – COM1", "Staircase on the right side facing COM2, near the Security Post – Level 1 and Level 4 landings."),
+    ("NUS Engineering – EA", "Lift Lobby 2 to Level 7, turn right, Staircase 1, up one floor."),
+    ("NUS Engineering – E5", "E5 Level 4, Staircase 1 landing."),
+    ("NUS Design & Engineering – SDE3", "Lift to Level 4, past LT423, corridor between LT423 and LT424, right, right again, Staircase 4 up one floor."),
+    ("NUS UTown – ERC", "From UTown bus stop follow the sheltered walkway to the stairs, then the Staircase 3 door and go up."),
+    ("NUS Business – BIZ2", "From COM2 bus stop through the canteen; before the entrance turn right, Stair 1 (opposite a toilet) up to the Level 6 landing."),
+    ("NUS Business – HSSML", "From 'Opp HSSML' bus stop, lift HSS-P2 to Level 4, turn right, Stair 1 up to the roof-access landing."),
+    ("NUS University Hall – Lee Kong Chian Wing", "Level 1, beside the security office, near the toilets."),
+    ("NUS Yusof Ishak House – Quiet Room", "From YIH bus stop follow the walkway, up 4 steps, straight to the end, turn right – room on the left."),
+]:
+    campus("NUS", nm, "W", NUS, "Kent Ridge", 12, wh, items=nus_items, access="NUS internal shuttle", area="NUS Kent Ridge")
+
+# NTU – Jurong West
+campus("NTU", "NTU North Spine – Block N2", "W", "11 Faculty Avenue, Singapore 639977", "Boon Lay", None,
+       "Block N2, Level 2 near lift NS2-2: turn right out of the lift, then left into the sheltered alley – on the right.",
+       badge="official", wudhu="yes", wudhu_note="Ablution inside for ladies, outside for men", separate="yes",
+       items="Prayer mats, telekung, Quran", access="Bus 179/199 or campus shuttle from Boon Lay", area="NTU")
+campus("NTU", "NTU South Spine (EEE)", "W", "50 Nanyang Avenue, Singapore 639798", "Boon Lay", None,
+       "Muslimah: EEE Level B3, past Luminous Lab, fireman's lift down to B5, turn right – room on the left. "
+       "Muslimin: Level 2 (rooftop) via the passenger lift from AHU Room S3.",
+       badge="official", wudhu="yes", wudhu_note="Ablution point inside", separate="yes",
+       items="Prayer mats, telekung, Quran", access="Bus 179/199 or campus shuttle from Boon Lay", area="NTU")
+campus("NTU", "NTU SPMS – beside LT1", "W", "21 Nanyang Link, Singapore 637371", "Boon Lay", None,
+       "School of Physical & Mathematical Sciences: find SPMS-LT1 – prayer room just to its right.",
+       badge="official", wudhu="nearby", wudhu_note="Toilet at the entrance; slippers provided", separate="no",
+       items="Prayer mats, telekung, songkok", access="Bus 179/199 or campus shuttle from Boon Lay", area="NTU")
+campus("NTU", "NIE (National Institute of Education)", "W", "1 Nanyang Walk, Singapore 637616", "Boon Lay", None,
+       "NIE campus musollah – ask NIE security for the current room.", badge="official", wudhu="yes",
+       wudhu_note="Beside the musollah, separate for men and women", separate="yes",
+       access="Bus 179/199 or campus shuttle from Boon Lay", area="NTU")
+
+# Singapore Polytechnic – Dover
+SP = "500 Dover Road, Singapore 139651"
+for nm, wh in [("SP – Block T21", "Basement 1, within view of the basement study corner."),
+               ("SP – Block T11B", "Level 6."),
+               ("SP – Blocks T14 & T15", "Level 8."),
+               ("SP – Block T18", "Level 8 staircase landing at the far end of the building. Qibla marked.")]:
+    campus("SP", nm, "W", SP, "Dover", 5, wh, items="Prayer mat, telekung, sarong", area="Singapore Polytechnic")
+campus("SP", "SP – Malay Language Society room (FC5)", "W", SP, "Dover", 8,
+       "Building FC5, SPMLS room – open for Muslims to pray. Amenities provided.", area="Singapore Polytechnic")
+
+# Temasek Polytechnic – Tampines
+TPA = "21 Tampines Avenue 1, Singapore 529757"
+for nm, wh, extra in [
+    ("TP – Applied Science Blk 1", "Walk to concourse Lobby A, lift to Level 6.", {}),
+    ("TP – Applied Science Blk 7", "Levels 7 and 8 (Muslimah).", {}),
+    ("TP – Engineering Blk 19", "Lift to Level 8, Engineering School Block 19.", {}),
+    ("TP – Engineering Blk 22", "Concourse Lobby 4, lift to Level 6, enter Block 22 and walk straight to the EXIT sign – musollah behind that door.",
+        {"items": "Prayer mats, telekung, slippers, Quran"}),
+    ("TP – IIT Blk 3", "Levels 6 and 8.", {}),
+    ("TP – Design Blk 28A", "Inside the staircase area (Level 5; also reported Level 8). Prayer mats, qibla direction and prayer times.", {}),
+    ("TP – Admin Wings (Lobby C / Lobby D)", "East Wing Lobby C, Level 1.5 and West Wing Lobby D, Level 1.5 (Muslimin).", {}),
+    ("TP – other rooms", "Also reported: Health Sciences L5, Business L2, Sports & Arts Centre.", {}),
+]:
+    campus("TP", nm, "E", TPA, "Tampines East", 15, wh, area="Temasek Polytechnic", **extra)
+
+# Nanyang Polytechnic – Ang Mo Kio (maintained by NYP Malay/Muslim Students' Network)
+NYP = "180 Ang Mo Kio Avenue 8, Singapore 569830"
+nyp_items = "Prayer mat, telekung, sarong, Quran, slippers"
+for nm, wh, sep in [
+    ("NYP – Block A", "Level 1 staircase in front of the security guards' room (ask them for help). Open to all.", "unknown"),
+    ("NYP – Block C", "Staircase nearest the carpark lift, Level 5.", "unknown"),
+    ("NYP – Block E", "Near the Mind Sports Club room, Level 4 (also a Level 5 staircase – not the one by Student Development Office).", "unknown"),
+    ("NYP – Block L", "Level 5, Staircase L.5 – take the staircase from Level 4.", "unknown"),
+    ("NYP – Block N (Muslimah)", "Level 7, Staircase P.1 – female only.", "no"),
+    ("NYP – Block S (Muslimah)", "Level 5, Staircase S – female only.", "no"),
+    ("NYP – Block P", "Level 8 staircases (both) – no lift to L8, take the stairs from Level 7.", "unknown"),
+]:
+    campus("NYP", nm, "N", NYP, "Yio Chu Kang", 8, wh, items=nyp_items, separate=sep, area="Nanyang Polytechnic")
+
+# Ngee Ann Polytechnic – Clementi Road
+NPA = "535 Clementi Road, Singapore 599489"
+for nm, wh, badge in [
+    ("NP – Convention Centre (main musollah)", "Basement 1. Toilet: enter the door in front of the lift lobby and turn left.", "official"),
+    ("NP – Block 58", "Level 4.", "known"),
+    ("NP – Block 51", "Level 6.", "known"),
+    ("NP – Block 27", "Level 6 staircase landing.", "known"),
+    ("NP – Block 50", "Level 2. Prayer mats and attire in a white box.", "known"),
+    ("NP – Block 71 (MSS Clubhouse)", "Level 1 'Mambo' room – ask the security guard. Bring your own telekung.", "known"),
+]:
+    campus("NP", nm, "W", NPA, "King Albert Park", 12, wh, badge=badge, area="Ngee Ann Polytechnic")
+
+# Republic Polytechnic – Woodlands
+RPA = "9 Woodlands Avenue 9, Singapore 738964"
+campus("RP", "RP – Block W6 musollah", "N", RPA, "Woodlands", 12,
+       "Lift in W6 to Level 7, then the stairs near the toilets: men Level 9, women Level 10.",
+       separate="yes", notes=CAMPUS + " Students have petitioned for this musollah to be officially recognised.", area="Republic Polytechnic")
+campus("RP", "RP – E5 Level 2 corner", "N", RPA, "Woodlands", 12,
+       "Open area outside LT E5, Level 2 – corner beside the toilet where students pray. For qibla, face the sports complex.",
+       badge="quiet", notes=QUIET, area="Republic Polytechnic")
+
+# SIT – Punggol campus and Dover
+campus("SIT", "SIT Punggol / Punggol Coast Mall – Tower 88", "N", "1 Punggol Coast Road, Singapore 828608", "Punggol Coast", 3,
+       "Tower 88, Lobby F: men's prayer room Level 6, women's Level 7. Air-conditioned.", badge="official",
+       wudhu="yes", wudhu_note="Wudhu area attached to each room", separate="yes",
+       notes="Serves SIT Punggol campus and the Punggol Digital District.", area="Punggol Digital District")
+campus("SIT", "SIT@Dover", "W", "10 Dover Drive, Singapore 138683", "Dover", 5,
+       "Level B1, staircase below the PlayLab grass patch (B2 if using the cargo lift). Unisex.",
+       items="Bring your own prayer mat and telekung", area="Dover")
 
 # ---------------------------------------------------------------- write
 zone_order = {"S": 0, "E": 1, "N": 2, "W": 3}
@@ -404,10 +527,10 @@ for i, p in enumerate(places, 1):
 out = os.path.join(ROOT, "public", "data")
 stations = {k: {"lat": v[0], "lng": v[1], "zone": v[2]} for k, v in STATIONS.items()}
 with open(os.path.join(out, "places.json"), "w", encoding="utf-8") as f:
-    json.dump({"version": "1.0.0", "updated": "2026-12-11", "places": places, "stations": stations},
+    json.dump({"version": "1.1.0", "updated": "2026-12-11", "places": places, "stations": stations},
               f, ensure_ascii=False, indent=1)
 fields = ["id", "name", "zone", "sub", "badge", "area", "address", "postal", "where", "wudhu", "wudhuNote",
-          "separate", "items", "mrt", "walk", "access", "hours", "notes", "lat", "lng", "source"]
+          "separate", "items", "mrt", "walk", "access", "hours", "notes", "lat", "lng", "inst", "source"]
 with open(os.path.join(out, "places.csv"), "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=fields)
     w.writeheader()

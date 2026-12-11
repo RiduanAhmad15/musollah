@@ -1,4 +1,4 @@
-/* Musollah v1.0.0 – Developed by MohdRiduan */
+/* Musollah v1.1.0 – Developed by MohdRiduan */
 (() => {
   "use strict";
   const ADMIN = "rid.learn@gmail.com";
@@ -21,6 +21,20 @@
     ["sports", "Sports places", "⚽"],
     ["quiet", "Quiet corners", "📍"],
   ];
+  const INSTS = [
+    ["NUS", "National University of Singapore", "#2F5D8A"],
+    ["NTU", "Nanyang Technological University", "#9A3E3E"],
+    ["SUSS", "Singapore University of Social Sciences", "#6A4C93"],
+    ["SIT", "Singapore Institute of Technology", "#B0562F"],
+    ["SUTD", "Singapore University of Technology and Design", "#3D7A6A"],
+    ["SP", "Singapore Polytechnic", "#B5463C"],
+    ["TP", "Temasek Polytechnic", "#7A5C2E"],
+    ["NYP", "Nanyang Polytechnic", "#2D6E8E"],
+    ["NP", "Ngee Ann Polytechnic", "#2E6B4F"],
+    ["RP", "Republic Polytechnic", "#5B4A8A"],
+    ["OTHER", "Other institutions & hospitals", "#6B7B76"],
+  ];
+  const POI_SUBS = ["airport", "attraction", "hotel", "sports", "building", "quiet"];
   const SUB_ICON = Object.fromEntries(SUBS.map(s => [s[0], s[2]]));
   const SUB_NAME = Object.fromEntries(SUBS.map(s => [s[0], s[1]]));
   const BADGE = { official: "🟢 Official", known: "🟡 Known corner", quiet: "🔵 Quiet corner" };
@@ -29,7 +43,8 @@
   const $ = s => document.querySelector(s);
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   let DATA = [], STATIONS = {};
-  const state = { zone: null, sub: "all", q: "", near: null };
+  const state = { mode: "home", zone: null, sub: "all", q: "", near: null, inst: null };
+  const instOf = p => (p.inst && INSTS.some(i => i[0] === p.inst)) ? p.inst : "OTHER";
 
   // projection for the stylised map (viewBox 400x240)
   const px = lng => (lng - 103.60) / 0.45 * 400;
@@ -96,22 +111,37 @@
   }
 
   function openZone(z) {
-    state.zone = z; state.sub = "all"; state.q = ""; state.near = null;
+    state.mode = "zone"; state.zone = z; state.sub = "all"; state.q = ""; state.near = null;
     $("#search").value = "";
     history.replaceState(null, "", "#" + ZONES[z].name.toLowerCase());
     show(true); render();
   }
 
   function goHome() {
-    state.zone = null; state.near = null; state.q = "";
+    state.mode = "home"; state.zone = null; state.near = null; state.q = ""; state.inst = null;
     $("#search").value = "";
     history.replaceState(null, "", location.pathname);
     show(false);
   }
 
+  function openInst(code) {
+    state.mode = "inst"; state.zone = null; state.near = null; state.q = ""; state.sub = "all"; state.inst = code || null;
+    $("#search").value = "";
+    history.replaceState(null, "", "#institutions");
+    show(true); render();
+  }
+  function openPoi() {
+    state.mode = "poi"; state.zone = null; state.near = null; state.q = ""; state.sub = "all";
+    $("#search").value = "";
+    history.replaceState(null, "", "#places-of-interest");
+    show(true); render();
+  }
+
   function baseSet() {
     let set = DATA;
     if (state.zone) set = set.filter(p => p.zone === state.zone);
+    if (state.mode === "inst") set = set.filter(p => p.sub === "institution");
+    if (state.mode === "poi") set = set.filter(p => POI_SUBS.includes(p.sub));
     if (state.q) {
       const q = state.q.toLowerCase();
       set = set.filter(p => [p.name, p.area, p.mrt, p.address, p.where, SUB_NAME[p.sub]].join(" ").toLowerCase().includes(q));
@@ -125,7 +155,9 @@
   function render() {
     const z = state.zone;
     let title, sub;
-    if (state.near) { title = "Near you"; sub = "Closest places by straight-line distance. Walk times are estimates."; }
+    if (state.mode === "inst") return renderInst();
+    if (state.mode === "poi") { title = "Places of Interest"; sub = "Airport, attractions, hotels & convention centres, sports places, famous buildings and quiet corners across Singapore."; }
+    else if (state.near) { title = "Near you"; sub = "Closest places by straight-line distance. Walk times are estimates."; }
     else if (z) { title = ZONES[z].name; sub = ZONES[z].blurb; }
     else { title = "Search results"; sub = `“${esc(state.q)}” across Singapore`; }
     $("#viewTitle").textContent = title; $("#viewSub").innerHTML = sub;
@@ -134,6 +166,7 @@
     const cnt = countBy(set, p => p.sub);
     const stationsInSet = new Set(set.map(p => p.mrt)).size;
     $("#subChips").innerHTML = state.near ? "" : SUBS.map(([k, label, ic]) => {
+      if (state.mode === "poi" && k === "station") return "";
       const n = k === "all" ? set.length : k === "station" ? stationsInSet : (cnt[k] || 0);
       if (k !== "all" && !n) return "";
       return `<button class="chip" role="tab" aria-selected="${state.sub === k}" data-k="${k}">${ic} ${label}<small>${n}</small></button>`;
@@ -152,6 +185,27 @@
       items = [...items].sort((a, b) => (order[a.sub] - order[b.sub]) || a.name.localeCompare(b.name));
     }
     list.innerHTML = items.length ? items.map(card).join("") : `<p class="empty">No places match these filters yet. Know one? Tap “＋ Add a spot”.</p>`;
+  }
+
+  function renderInst() {
+    $("#viewTitle").textContent = "Institutions";
+    $("#viewSub").innerHTML = "Tap a campus to see its prayer spaces. Many campus spaces are student-maintained – bring your own mat and telekung, and respect the space.";
+    $("#subChips").innerHTML = "";
+    const set = baseSet();
+    const by = {}; set.forEach(p => (by[instOf(p)] = by[instOf(p)] || []).push(p));
+    const grid = `<div class="schools">${INSTS.filter(i => by[i[0]]).map(([c, n, col]) =>
+      `<button class="school" aria-expanded="${state.inst === c}" data-c="${c}" title="${esc(n)}"><span class="mono" style="--mc:${col}">${c === "OTHER" ? "✚" : c}</span><small>${esc(c === "OTHER" ? "Others" : n.replace("Singapore ", "S'pore "))}</small><span class="n">${by[c].length}</span></button>`).join("")}</div>`;
+    let body = "";
+    if (state.inst && by[state.inst]) {
+      const [c, n, col] = INSTS.find(i => i[0] === state.inst);
+      const items = by[c].sort((a, b) => (a.badge === "official" ? 0 : 1) - (b.badge === "official" ? 0 : 1) || a.name.localeCompare(b.name));
+      body = `<div class="instHead" id="instHead"><span class="mono" style="--mc:${col}">${c === "OTHER" ? "✚" : c}</span><div><h3>${esc(n)}</h3><p class="muted">${items.length} prayer space${items.length > 1 ? "s" : ""}</p></div></div><div class="list">${items.map(card).join("")}</div>`;
+    } else body = `<p class="empty">Choose a campus above.</p>`;
+    $("#list").innerHTML = grid + body;
+    document.querySelectorAll(".school").forEach(b => b.onclick = () => {
+      state.inst = state.inst === b.dataset.c ? null : b.dataset.c; renderInst();
+      const h = document.getElementById("instHead"); if (h) h.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
   }
 
   function renderStations(set) {
@@ -195,6 +249,7 @@
       ${p.hours ? `<div class="row"><span class="ic">🕰️</span><span>${esc(p.hours)}</span></div>` : ""}
       <div class="row addr"><span class="ic">📍</span><span>${esc(p.address)}</span></div>
       ${p.notes ? `<div class="note ${p.badge === "quiet" ? "quiet" : ""}">${esc(p.notes)}</div>` : ""}
+      ${p.badge !== "official" && !/obstruct|walkways/i.test(p.notes || "") ? `<div class="note quiet">Not a designated prayer place – please respect the space and don't obstruct others.</div>` : ""}
       <div class="actions"><a class="go" href="${walkDir}" target="_blank" rel="noopener">Walk there</a><a href="${maps}" target="_blank" rel="noopener">Map & photos</a><a href="${rep}">Report change</a></div>
     </article>`;
   }
@@ -215,7 +270,7 @@
     navigator.geolocation.getCurrentPosition(pos => {
       btn.textContent = "◎ Near me";
       state.near = { lat: pos.coords.latitude, lng: pos.coords.longitude };
-      state.zone = null; state.sub = "all"; state.q = ""; $("#search").value = "";
+      state.mode = "near"; state.zone = null; state.sub = "all"; state.q = ""; $("#search").value = "";
       show(true); render();
     }, () => { btn.textContent = "◎ Near me"; alert("Couldn't get your location. Please allow location access, or pick a zone on the map."); },
     { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 });
@@ -226,12 +281,14 @@
     $("#homeBtn").onkeydown = e => { if (e.key === "Enter") goHome(); };
     $("#backBtn").onclick = goHome;
     $("#nearBtn").onclick = nearMe;
+    $("#instBtn").onclick = () => openInst();
+    $("#poiBtn").onclick = openPoi;
     ["fWudhu", "fSep", "fBadge"].forEach(id => $("#" + id).onchange = render);
     let tmr;
     $("#search").oninput = e => {
       clearTimeout(tmr);
       tmr = setTimeout(() => {
-        state.q = e.target.value.trim(); state.near = null; state.zone = null;
+        state.q = e.target.value.trim(); state.near = null; state.zone = null; state.mode = "search";
         if (!state.q) { show(false); return; }
         state.sub = "all"; show(true); render();
         $("#search").focus();
@@ -251,6 +308,8 @@
 
   function routeFromHash() {
     const h = location.hash.slice(1).toLowerCase();
+    if (h === "institutions") return openInst();
+    if (h === "places-of-interest") return openPoi();
     const z = Object.keys(ZONES).find(k => ZONES[k].name.toLowerCase() === h);
     if (z) openZone(z);
   }

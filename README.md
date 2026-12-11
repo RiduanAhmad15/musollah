@@ -6,7 +6,8 @@ Live: https://musollah.listedin.org · No login required.
 
 ## What's inside
 
-- **161 places (v1.0.0):** 71 mosques (MUIS directory + Masjid Temenggong Daeng Ibrahim), 87 prayer rooms and 3 quiet corners
+- **211 places (v1.1.0):** 71 mosques (MUIS directory + Masjid Temenggong Daeng Ibrahim), 135 prayer rooms and 5 quiet corners
+- **Shortcuts:** 🎓 Institutions (NUS, NTU, SUSS, SIT, SUTD, SP, TP, NYP, NP, RP + others) and 🎡 Places of Interest
 - **Sub-groups per zone:** Mosques, Malls, Train stations, Airport, Attractions, Famous buildings, Hotels & convention, Institutions, Sports places, Quiet corners
 - **Each card:** where to find it (level, landmark, direction), wudhu availability, separate men/women, items provided, nearest MRT and estimated walk, address, walking directions and a map/photos link
 - **Trust labels:** 🟢 Official · 🟡 Known corner · 🔵 Quiet corner (unofficial)
@@ -21,7 +22,7 @@ Live: https://musollah.listedin.org · No login required.
 
 Coordinates are approximate (nearest MRT/LRT station) and walk times are estimates. Prayer rooms can move or close, so confirm on site.
 
-Sources: MUIS Mosque Directory; Changi Airport; community musollah directories (MusollahSG, Have Halal Will Travel, TheSmartLocal, HumbleHalal, SolatGoWhere, NUSMS), checked Dec 2026.
+Sources: MUIS Mosque Directory; NUS Muslim Society; SIT TA Society musollah guide; NYP Muslim Students' Network; Changi Airport; community musollah directories (MusollahSG, Have Halal Will Travel, TheSmartLocal, HumbleHalal, SolatGoWhere, NUSMS), checked Dec 2026.
 
 ## Deploy
 
@@ -31,4 +32,11 @@ Static site on Cloudflare Workers (assets only). `wrangler.toml` points at `./pu
 - `npx wrangler deploy`
 
 ---
-Musollah v1.0.0 · Developed by MohdRiduan
+## Changelog
+
+- **1.1.0** – Institutions and Places of Interest shortcuts; 50 campus prayer spaces; Changi T1 Viewing Mall quiet corner; dhikr verse (Ar-Ra'd 13:28); disclaimer for informal places
+- **1.0.0** – First release: 161 places by zone
+
+> Informal places are not designated prayer places – they are simply quiet corners. As Muslims, we should respect public spaces and not obstruct or inconvenience others.
+
+Musollah v1.1.0 · Developed by MohdRiduan
