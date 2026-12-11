@@ -36,6 +36,7 @@ Static site on Cloudflare Workers (assets only). `wrangler.toml` points at `./pu
 ---
 ## Changelog
 
+- **2.0.0** – Darker night theme with twinkling stars; Hospitals category replaced by Restaurants (15 halal eateries with a musollah); removed entries with no location info; added 12 places (ION, Clarke Quay Central, Eastpoint, Parkway Parade, National Gallery and more); details added to 15 entries. 243 places.
 - **1.2.0** – Postal code search replaces Near me (no location access needed); zones on the map light up in turn, anti-clockwise; Ka‘aba distance and Qibla bearing in the header; new 🏥 Hospitals category – 4 moved from Institutions and 12 major hospitals added (prayer room locations not yet verified)
 - **1.1.1** – 21 more places from a community list (hospitals, offices, Mandai WEST basement, German Centre, Science Centre, Jamiyah, Darul Arqam and more); extra details on 12 existing entries
 - **1.1.0** – Institutions and Places of Interest shortcuts; 50 campus prayer spaces; Changi T1 Viewing Mall quiet corner; dhikr verse (Ar-Ra'd 13:28); disclaimer for informal places
@@ -43,4 +44,4 @@ Static site on Cloudflare Workers (assets only). `wrangler.toml` points at `./pu
 
 > Informal places are not designated prayer places – they are simply quiet corners. As Muslims, we should respect public spaces and not obstruct or inconvenience others.
 
-Musollah v1.2.0 · Developed by MohdRiduan
+Musollah v2.0.0 · Developed by MohdRiduan

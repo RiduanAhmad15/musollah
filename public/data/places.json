@@ -1,6 +1,6 @@
 {
- "version": "1.2.0",
- "updated": "2026-12-11",
+ "version": "2.0.0",
+ "updated": "2026-12-12",
  "places": [
   {
    "name": "*SCAPE",
@@ -51,6 +51,30 @@
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
+   "name": "National Gallery Singapore",
+   "zone": "S",
+   "sub": "attraction",
+   "badge": "official",
+   "area": "City Hall",
+   "address": "1 St Andrew's Road, Singapore 178957",
+   "postal": "178957",
+   "where": "Prayer room via the Guest Services Lounge, Level 1 – ask Guest Services.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "",
+   "mrt": "City Hall",
+   "walk": 5,
+   "access": "",
+   "hours": "",
+   "notes": "",
+   "lat": 1.2931,
+   "lng": 103.852,
+   "inst": "",
+   "id": "S003",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
    "name": "Resorts World Sentosa – The Forum",
    "zone": "S",
    "sub": "attraction",
@@ -71,7 +95,7 @@
    "lat": 1.256,
    "lng": 103.82,
    "inst": "",
-   "id": "S003",
+   "id": "S004",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -86,7 +110,7 @@
    "wudhu": "unknown",
    "wudhuNote": "",
    "separate": "unknown",
-   "items": "",
+   "items": "Prayer mats, telekung",
    "mrt": "Promenade",
    "walk": 8,
    "access": "",
@@ -95,7 +119,7 @@
    "lat": 1.2931,
    "lng": 103.861,
    "inst": "",
-   "id": "S004",
+   "id": "S005",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -119,7 +143,7 @@
    "lat": 1.256,
    "lng": 103.82,
    "inst": "",
-   "id": "S005",
+   "id": "S006",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -143,7 +167,7 @@
    "lat": 1.284,
    "lng": 103.8515,
    "inst": "",
-   "id": "S006",
+   "id": "S007",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -167,7 +191,7 @@
    "lat": 1.3005,
    "lng": 103.8558,
    "inst": "",
-   "id": "S007",
+   "id": "S008",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -191,7 +215,7 @@
    "lat": 1.2765,
    "lng": 103.8458,
    "inst": "",
-   "id": "S008",
+   "id": "S009",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -215,7 +239,7 @@
    "lat": 1.2765,
    "lng": 103.8458,
    "inst": "",
-   "id": "S009",
+   "id": "S010",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -239,7 +263,7 @@
    "lat": 1.2794,
    "lng": 103.853,
    "inst": "",
-   "id": "S010",
+   "id": "S011",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -263,7 +287,7 @@
    "lat": 1.2931,
    "lng": 103.861,
    "inst": "",
-   "id": "S011",
+   "id": "S012",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -274,7 +298,7 @@
    "area": "Raffles Place",
    "address": "24 Raffles Place, Singapore 048621",
    "postal": "048621",
-   "where": "Level 6 carpark – lift behind FujiFilm on L1. Air-conditioned.",
+   "where": "Level 6 carpark – lift behind FujiFilm on L1 (a Level 4 room via the lift near the main lobby is also reported). Air-conditioned.",
    "wudhu": "yes",
    "wudhuNote": "Right outside the room",
    "separate": "yes",
@@ -286,30 +310,6 @@
    "notes": "",
    "lat": 1.284,
    "lng": 103.8515,
-   "inst": "",
-   "id": "S012",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "Deen Dunya @ Haji Lane",
-   "zone": "S",
-   "sub": "building",
-   "badge": "known",
-   "area": "Kampong Glam",
-   "address": "Haji Lane, Kampong Glam, Singapore",
-   "postal": "",
-   "where": "Level 2 – small prayer space with mats.",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "Prayer mats",
-   "mrt": "Bugis",
-   "walk": 5,
-   "access": "",
-   "hours": "",
-   "notes": "Shop prayer space popular with Kampong Glam visitors.",
-   "lat": 1.3005,
-   "lng": 103.8558,
    "inst": "",
    "id": "S013",
    "source": "Community musollah directories, checked Dec 2026"
@@ -363,30 +363,6 @@
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
-   "name": "MSF Building (former MCYS)",
-   "zone": "S",
-   "sub": "building",
-   "badge": "known",
-   "area": "Thomson",
-   "address": "512 Thomson Road, Singapore 298136",
-   "postal": "298136",
-   "where": "Musollah in the MSF / SLF building.",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Novena",
-   "walk": 12,
-   "access": "",
-   "hours": "",
-   "notes": "Government office – visitor access may be limited.",
-   "lat": 1.3204,
-   "lng": 103.8438,
-   "inst": "",
-   "id": "S016",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
    "name": "Marina One East Tower",
    "zone": "S",
    "sub": "building",
@@ -407,31 +383,7 @@
    "lat": 1.2765,
    "lng": 103.8545,
    "inst": "",
-   "id": "S017",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "Ministry of Home Affairs (New Phoenix Park)",
-   "zone": "S",
-   "sub": "building",
-   "badge": "known",
-   "area": "Novena",
-   "address": "28 Irrawaddy Road, Singapore 329560",
-   "postal": "329560",
-   "where": "Musollah within the building.",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Novena",
-   "walk": 8,
-   "access": "",
-   "hours": "",
-   "notes": "Government office – visitor access may be limited.",
-   "lat": 1.3204,
-   "lng": 103.8438,
-   "inst": "",
-   "id": "S018",
+   "id": "S016",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -455,7 +407,7 @@
    "lat": 1.284,
    "lng": 103.8515,
    "inst": "",
-   "id": "S019",
+   "id": "S017",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -466,7 +418,7 @@
    "area": "City Hall",
    "address": "1 Coleman Street, Singapore 179803",
    "postal": "179803",
-   "where": "Level 3 stairwell – find Robo Robo, enter Staircase 2, through another door.",
+   "where": "Level 3 stairwell – find Robo Robo, enter Staircase 2, through another door. Carpeted, with a standing fan.",
    "wudhu": "nearby",
    "wudhuNote": "Nearest toilet, same floor",
    "separate": "no",
@@ -479,223 +431,7 @@
    "lat": 1.2931,
    "lng": 103.852,
    "inst": "",
-   "id": "S020",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "Farrer Park Hospital",
-   "zone": "S",
-   "sub": "hospital",
-   "badge": "known",
-   "area": "Farrer Park",
-   "address": "1 Farrer Park Station Road, Singapore 217562",
-   "postal": "217562",
-   "where": "Prayer room inside the hospital – ask the information counter or security for directions.",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Farrer Park",
-   "walk": 2,
-   "access": "",
-   "hours": "",
-   "notes": "Prayer room location not yet verified – please ask the hospital's information counter.",
-   "lat": 1.3124,
-   "lng": 103.8543,
-   "inst": "",
-   "id": "S021",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "Gleneagles Hospital",
-   "zone": "S",
-   "sub": "hospital",
-   "badge": "official",
-   "area": "Tanglin",
-   "address": "6A Napier Road, Singapore 258500",
-   "postal": "258500",
-   "where": "Musollah within the hospital – ask staff for directions.",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Napier",
-   "walk": 3,
-   "access": "",
-   "hours": "",
-   "notes": "For hospital users.",
-   "lat": 1.3068,
-   "lng": 103.819,
-   "inst": "",
-   "id": "S022",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "KK Women's and Children's Hospital",
-   "zone": "S",
-   "sub": "hospital",
-   "badge": "known",
-   "area": "Little India",
-   "address": "100 Bukit Timah Road, Singapore 229899",
-   "postal": "229899",
-   "where": "Prayer room inside the hospital – ask the information counter or security for directions.",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Little India",
-   "walk": 5,
-   "access": "",
-   "hours": "",
-   "notes": "Prayer room location not yet verified – please ask the hospital's information counter.",
-   "lat": 1.3066,
-   "lng": 103.8494,
-   "inst": "",
-   "id": "S023",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "Mount Elizabeth Hospital (Orchard)",
-   "zone": "S",
-   "sub": "hospital",
-   "badge": "known",
-   "area": "Orchard",
-   "address": "3 Mount Elizabeth, Singapore 228510",
-   "postal": "228510",
-   "where": "Prayer room inside the hospital – ask the information counter or security for directions.",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Orchard",
-   "walk": 8,
-   "access": "",
-   "hours": "",
-   "notes": "Prayer room location not yet verified – please ask the hospital's information counter.",
-   "lat": 1.304,
-   "lng": 103.832,
-   "inst": "",
-   "id": "S024",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "Mount Elizabeth Novena Hospital",
-   "zone": "S",
-   "sub": "hospital",
-   "badge": "official",
-   "area": "Novena",
-   "address": "38 Irrawaddy Road, Singapore 329563",
-   "postal": "329563",
-   "where": "Level 1, near 7-Eleven.",
-   "wudhu": "yes",
-   "wudhuNote": "Inside",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Novena",
-   "walk": 8,
-   "access": "",
-   "hours": "",
-   "notes": "Signage reportedly limits use to inpatients – ask staff.",
-   "lat": 1.3204,
-   "lng": 103.8438,
-   "inst": "",
-   "id": "S025",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "Raffles Hospital",
-   "zone": "S",
-   "sub": "hospital",
-   "badge": "known",
-   "area": "Bugis",
-   "address": "585 North Bridge Road, Singapore 188770",
-   "postal": "188770",
-   "where": "Prayer room inside the hospital – ask the information counter or security for directions.",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Bugis",
-   "walk": 3,
-   "access": "",
-   "hours": "",
-   "notes": "Prayer room location not yet verified – please ask the hospital's information counter.",
-   "lat": 1.3005,
-   "lng": 103.8558,
-   "inst": "",
-   "id": "S026",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "Singapore General Hospital",
-   "zone": "S",
-   "sub": "hospital",
-   "badge": "known",
-   "area": "Outram",
-   "address": "Outram Road, Singapore 169608",
-   "postal": "169608",
-   "where": "Prayer room inside the hospital – ask the information counter or security for directions.",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Outram Park",
-   "walk": 5,
-   "access": "",
-   "hours": "",
-   "notes": "Prayer room location not yet verified – please ask the hospital's information counter.",
-   "lat": 1.2803,
-   "lng": 103.8395,
-   "inst": "",
-   "id": "S027",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "Tan Tock Seng Hospital",
-   "zone": "S",
-   "sub": "hospital",
-   "badge": "known",
-   "area": "Novena",
-   "address": "11 Jalan Tan Tock Seng, Singapore 308433",
-   "postal": "308433",
-   "where": "Prayer room inside the hospital – ask the information counter or security for directions.",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Novena",
-   "walk": 3,
-   "access": "",
-   "hours": "",
-   "notes": "Prayer room location not yet verified – please ask the hospital's information counter.",
-   "lat": 1.3204,
-   "lng": 103.8438,
-   "inst": "",
-   "id": "S028",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "Thomson Medical Centre",
-   "zone": "S",
-   "sub": "hospital",
-   "badge": "official",
-   "area": "Novena",
-   "address": "339 Thomson Road, Singapore 307677",
-   "postal": "307677",
-   "where": "Musollah within the hospital – ask staff for directions.",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Novena",
-   "walk": 10,
-   "access": "",
-   "hours": "",
-   "notes": "For hospital users.",
-   "lat": 1.3204,
-   "lng": 103.8438,
-   "inst": "",
-   "id": "S029",
+   "id": "S018",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -706,7 +442,7 @@
    "area": "City Hall",
    "address": "80 Bras Basah Road, Singapore 189560",
    "postal": "189560",
-   "where": "Prayer rooms for men and women – ask the concierge for directions.",
+   "where": "Level 2 corridor, outside Asian Market Café.",
    "wudhu": "unknown",
    "wudhuNote": "",
    "separate": "yes",
@@ -719,7 +455,7 @@
    "lat": 1.2931,
    "lng": 103.852,
    "inst": "",
-   "id": "S030",
+   "id": "S019",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -743,7 +479,7 @@
    "lat": 1.3007,
    "lng": 103.839,
    "inst": "",
-   "id": "S031",
+   "id": "S020",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -767,7 +503,7 @@
    "lat": 1.2844,
    "lng": 103.844,
    "inst": "",
-   "id": "S032",
+   "id": "S021",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -791,7 +527,7 @@
    "lat": 1.2886,
    "lng": 103.834,
    "inst": "",
-   "id": "S033",
+   "id": "S022",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -815,7 +551,7 @@
    "lat": 1.304,
    "lng": 103.832,
    "inst": "",
-   "id": "S034",
+   "id": "S023",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -839,7 +575,7 @@
    "lat": 1.2886,
    "lng": 103.834,
    "inst": "",
-   "id": "S035",
+   "id": "S024",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -863,7 +599,7 @@
    "lat": 1.304,
    "lng": 103.832,
    "inst": "",
-   "id": "S036",
+   "id": "S025",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -887,7 +623,7 @@
    "lat": 1.256,
    "lng": 103.82,
    "inst": "",
-   "id": "S037",
+   "id": "S026",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -911,7 +647,7 @@
    "lat": 1.304,
    "lng": 103.832,
    "inst": "",
-   "id": "S038",
+   "id": "S027",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -935,7 +671,7 @@
    "lat": 1.282,
    "lng": 103.859,
    "inst": "",
-   "id": "S039",
+   "id": "S028",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -959,7 +695,7 @@
    "lat": 1.2931,
    "lng": 103.861,
    "inst": "",
-   "id": "S040",
+   "id": "S029",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -983,7 +719,7 @@
    "lat": 1.304,
    "lng": 103.8526,
    "inst": "LASALLE",
-   "id": "S041",
+   "id": "S030",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -1007,31 +743,7 @@
    "lat": 1.32,
    "lng": 103.826,
    "inst": "NUS",
-   "id": "S042",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "SGH Houseman Canteen Musollah",
-   "zone": "S",
-   "sub": "institution",
-   "badge": "official",
-   "area": "Outram",
-   "address": "Outram Road (SGH Campus), Singapore 169608",
-   "postal": "169608",
-   "where": "Houseman Canteen, opposite Academia, beside Duke-NUS. Outram Park Exit F (purple) or Exit A (green).",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Outram Park",
-   "walk": 6,
-   "access": "",
-   "hours": "Extended to Maghrib",
-   "notes": "",
-   "lat": 1.2803,
-   "lng": 103.8395,
-   "inst": "",
-   "id": "S043",
+   "id": "S031",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -1055,7 +767,31 @@
    "lat": 1.3124,
    "lng": 103.8543,
    "inst": "",
-   "id": "S044",
+   "id": "S032",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
+   "name": "Clarke Quay Central",
+   "zone": "S",
+   "sub": "mall",
+   "badge": "known",
+   "area": "Clarke Quay",
+   "address": "6 Eu Tong Sen Street, Singapore 059817",
+   "postal": "059817",
+   "where": "Level 3, near the cinema – use the lifts near the main entrance.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "",
+   "mrt": "Clarke Quay",
+   "walk": 2,
+   "access": "",
+   "hours": "",
+   "notes": "",
+   "lat": 1.2886,
+   "lng": 103.8465,
+   "inst": "",
+   "id": "S033",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -1079,7 +815,7 @@
    "lat": 1.3005,
    "lng": 103.8558,
    "inst": "",
-   "id": "S045",
+   "id": "S034",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -1103,7 +839,7 @@
    "lat": 1.304,
    "lng": 103.8526,
    "inst": "",
-   "id": "S046",
+   "id": "S035",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -1127,7 +863,7 @@
    "lat": 1.2653,
    "lng": 103.822,
    "inst": "",
-   "id": "S047",
+   "id": "S036",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -1151,7 +887,55 @@
    "lat": 1.2896,
    "lng": 103.8168,
    "inst": "",
-   "id": "S048",
+   "id": "S037",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
+   "name": "ION Orchard",
+   "zone": "S",
+   "sub": "mall",
+   "badge": "known",
+   "area": "Orchard",
+   "address": "2 Orchard Turn, Singapore 238801",
+   "postal": "238801",
+   "where": "Basement 4 prayer room, near Orchard MRT.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "",
+   "mrt": "Orchard",
+   "walk": 2,
+   "access": "",
+   "hours": "",
+   "notes": "",
+   "lat": 1.304,
+   "lng": 103.832,
+   "inst": "",
+   "id": "S038",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
+   "name": "Liat Towers",
+   "zone": "S",
+   "sub": "mall",
+   "badge": "known",
+   "area": "Orchard",
+   "address": "541 Orchard Road, Singapore 238880",
+   "postal": "238880",
+   "where": "Staircase landing in the carpark.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "",
+   "mrt": "Orchard",
+   "walk": 5,
+   "access": "",
+   "hours": "",
+   "notes": "",
+   "lat": 1.304,
+   "lng": 103.832,
+   "inst": "",
+   "id": "S039",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -1175,7 +959,7 @@
    "lat": 1.304,
    "lng": 103.832,
    "inst": "",
-   "id": "S049",
+   "id": "S040",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -1199,7 +983,7 @@
    "lat": 1.2934,
    "lng": 103.8556,
    "inst": "",
-   "id": "S050",
+   "id": "S041",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -1223,7 +1007,7 @@
    "lat": 1.2931,
    "lng": 103.861,
    "inst": "",
-   "id": "S051",
+   "id": "S042",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -1247,7 +1031,7 @@
    "lat": 1.2931,
    "lng": 103.852,
    "inst": "",
-   "id": "S052",
+   "id": "S043",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -1271,7 +1055,7 @@
    "lat": 1.299,
    "lng": 103.8455,
    "inst": "",
-   "id": "S053",
+   "id": "S044",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -1295,7 +1079,7 @@
    "lat": 1.2931,
    "lng": 103.852,
    "inst": "",
-   "id": "S054",
+   "id": "S045",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -1319,7 +1103,7 @@
    "lat": 1.3204,
    "lng": 103.8438,
    "inst": "",
-   "id": "S055",
+   "id": "S046",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -1343,7 +1127,7 @@
    "lat": 1.2653,
    "lng": 103.822,
    "inst": "",
-   "id": "S056",
+   "id": "S047",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -1367,7 +1151,7 @@
    "lat": 1.304,
    "lng": 103.832,
    "inst": "",
-   "id": "S057",
+   "id": "S048",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -1391,7 +1175,7 @@
    "lat": 1.304,
    "lng": 103.8526,
    "inst": "",
-   "id": "S058",
+   "id": "S049",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -1415,7 +1199,7 @@
    "lat": 1.3127,
    "lng": 103.838,
    "inst": "",
-   "id": "S059",
+   "id": "S050",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -1439,7 +1223,7 @@
    "lat": 1.2822,
    "lng": 103.8486,
    "inst": "",
-   "id": "S060",
+   "id": "S051",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -1463,7 +1247,7 @@
    "lat": 1.2707,
    "lng": 103.8097,
    "inst": "",
-   "id": "S061",
+   "id": "S052",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -1487,7 +1271,7 @@
    "lat": 1.3007,
    "lng": 103.839,
    "inst": "",
-   "id": "S062",
+   "id": "S053",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -1511,7 +1295,7 @@
    "lat": 1.3124,
    "lng": 103.8543,
    "inst": "",
-   "id": "S063",
+   "id": "S054",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -1535,7 +1319,7 @@
    "lat": 1.32,
    "lng": 103.826,
    "inst": "",
-   "id": "S064",
+   "id": "S055",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -1559,7 +1343,7 @@
    "lat": 1.2985,
    "lng": 103.8502,
    "inst": "",
-   "id": "S065",
+   "id": "S056",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -1583,7 +1367,7 @@
    "lat": 1.292,
    "lng": 103.8443,
    "inst": "",
-   "id": "S066",
+   "id": "S057",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -1607,7 +1391,7 @@
    "lat": 1.2775,
    "lng": 103.8507,
    "inst": "",
-   "id": "S067",
+   "id": "S058",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -1631,7 +1415,7 @@
    "lat": 1.3073,
    "lng": 103.863,
    "inst": "",
-   "id": "S068",
+   "id": "S059",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -1655,7 +1439,7 @@
    "lat": 1.2844,
    "lng": 103.844,
    "inst": "",
-   "id": "S069",
+   "id": "S060",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -1679,7 +1463,7 @@
    "lat": 1.2896,
    "lng": 103.8168,
    "inst": "",
-   "id": "S070",
+   "id": "S061",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -1703,7 +1487,7 @@
    "lat": 1.2886,
    "lng": 103.834,
    "inst": "",
-   "id": "S071",
+   "id": "S062",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -1727,7 +1511,7 @@
    "lat": 1.3073,
    "lng": 103.863,
    "inst": "",
-   "id": "S072",
+   "id": "S063",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -1751,7 +1535,7 @@
    "lat": 1.284,
    "lng": 103.8515,
    "inst": "",
-   "id": "S073",
+   "id": "S064",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -1775,7 +1559,7 @@
    "lat": 1.2886,
    "lng": 103.8465,
    "inst": "",
-   "id": "S074",
+   "id": "S065",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -1799,7 +1583,7 @@
    "lat": 1.2653,
    "lng": 103.822,
    "inst": "",
-   "id": "S075",
+   "id": "S066",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -1823,7 +1607,7 @@
    "lat": 1.3005,
    "lng": 103.8558,
    "inst": "",
-   "id": "S076",
+   "id": "S067",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -1847,7 +1631,7 @@
    "lat": 1.3124,
    "lng": 103.8543,
    "inst": "",
-   "id": "S077",
+   "id": "S068",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -1871,8 +1655,104 @@
    "lat": 1.2707,
    "lng": 103.8097,
    "inst": "",
-   "id": "S078",
+   "id": "S069",
    "source": "MUIS Mosque Directory"
+  },
+  {
+   "name": "Deen Dunya @ Haji Lane",
+   "zone": "S",
+   "sub": "restaurant",
+   "badge": "known",
+   "area": "Kampong Glam",
+   "address": "64 Haji Lane, Singapore 189241",
+   "postal": "189241",
+   "where": "Level 2 musollah.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "Prayer mats, telekung",
+   "mrt": "Bugis",
+   "walk": 5,
+   "access": "",
+   "hours": "",
+   "notes": "For restaurant patrons – please buy something or ask the staff before using the musollah.",
+   "lat": 1.3005,
+   "lng": 103.8558,
+   "inst": "",
+   "id": "S070",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
+   "name": "Dhia.sg",
+   "zone": "S",
+   "sub": "restaurant",
+   "badge": "known",
+   "area": "Kampong Glam",
+   "address": "11 Bussorah Street, Singapore",
+   "postal": "",
+   "where": "Shared musollah.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "",
+   "mrt": "Bugis",
+   "walk": 7,
+   "access": "",
+   "hours": "",
+   "notes": "For restaurant patrons – please buy something or ask the staff before using the musollah.",
+   "lat": 1.3005,
+   "lng": 103.8558,
+   "inst": "",
+   "id": "S071",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
+   "name": "Pu3 Restaurant",
+   "zone": "S",
+   "sub": "restaurant",
+   "badge": "known",
+   "area": "Somerset",
+   "address": "111 Somerset Road, Singapore",
+   "postal": "",
+   "where": "Shared musollah behind the white curtains, on the left of the counter.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "",
+   "mrt": "Somerset",
+   "walk": 5,
+   "access": "",
+   "hours": "",
+   "notes": "Open to the public – no purchase required.",
+   "lat": 1.3007,
+   "lng": 103.839,
+   "inst": "",
+   "id": "S072",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
+   "name": "Royz et Vous (Sultan Gate)",
+   "zone": "S",
+   "sub": "restaurant",
+   "badge": "known",
+   "area": "Kampong Glam",
+   "address": "37 Sultan Gate, Singapore",
+   "postal": "",
+   "where": "In-house musollah at the Sultan Gate outlet.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "",
+   "mrt": "Bugis",
+   "walk": 8,
+   "access": "",
+   "hours": "",
+   "notes": "For restaurant patrons – please buy something or ask the staff before using the musollah.",
+   "lat": 1.3005,
+   "lng": 103.8558,
+   "inst": "",
+   "id": "S073",
+   "source": "Community musollah directories, checked Dec 2026"
   },
   {
    "name": "Changi Airport Terminal 1 – Prayer Room",
@@ -1895,7 +1775,7 @@
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
-   "id": "E079",
+   "id": "E074",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -1919,7 +1799,7 @@
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
-   "id": "E080",
+   "id": "E075",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -1943,7 +1823,7 @@
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
-   "id": "E081",
+   "id": "E076",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -1967,7 +1847,7 @@
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
-   "id": "E082",
+   "id": "E077",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -1978,7 +1858,7 @@
    "area": "Jewel",
    "address": "78 Airport Boulevard, Jewel Changi Airport, Singapore 819666",
    "postal": "819666",
-   "where": "Reported at Level 4 and Basement 5 (mats provided).",
+   "where": "Reported at Level 3 near the Canopy Park entrance, Level 4 and Basement 5 (mats provided).",
    "wudhu": "nearby",
    "wudhuNote": "Use nearest toilet",
    "separate": "unknown",
@@ -1991,7 +1871,7 @@
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
-   "id": "E083",
+   "id": "E078",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -2015,7 +1895,31 @@
    "lat": 1.373,
    "lng": 103.9493,
    "inst": "",
-   "id": "E084",
+   "id": "E079",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
+   "name": "Changi Cargo Megaplex 1",
+   "zone": "E",
+   "sub": "building",
+   "badge": "known",
+   "area": "Changi Airfreight Centre",
+   "address": "1 Cargo Avenue, Singapore 819454",
+   "postal": "819454",
+   "where": "Level 5 musollah.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "",
+   "mrt": "Changi Airport",
+   "walk": null,
+   "access": "Bus to Changi Airfreight Centre",
+   "hours": "",
+   "notes": "Cargo complex – mainly for staff and visitors on business.",
+   "lat": 1.3573,
+   "lng": 103.9886,
+   "inst": "",
+   "id": "E080",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -2026,10 +1930,10 @@
    "area": "Joo Chiat",
    "address": "32 Onan Road, The Galaxy, Singapore 424484",
    "postal": "424484",
-   "where": "Level 2 prayer space – amenities provided.",
-   "wudhu": "unknown",
+   "where": "Level 2 musollah – amenities provided.",
+   "wudhu": "yes",
    "wudhuNote": "",
-   "separate": "unknown",
+   "separate": "yes",
    "items": "",
    "mrt": "Paya Lebar",
    "walk": 15,
@@ -2039,7 +1943,7 @@
    "lat": 1.3176,
    "lng": 103.8927,
    "inst": "",
-   "id": "E085",
+   "id": "E081",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -2063,55 +1967,7 @@
    "lat": 1.324,
    "lng": 103.93,
    "inst": "",
-   "id": "E086",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "Changi General Hospital",
-   "zone": "E",
-   "sub": "hospital",
-   "badge": "known",
-   "area": "Simei",
-   "address": "2 Simei Street 3, Singapore 529889",
-   "postal": "529889",
-   "where": "Prayer room inside the hospital – ask the information counter or security for directions.",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Simei",
-   "walk": 5,
-   "access": "",
-   "hours": "",
-   "notes": "Prayer room location not yet verified – please ask the hospital's information counter.",
-   "lat": 1.3432,
-   "lng": 103.9533,
-   "inst": "",
-   "id": "E087",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "Parkway East Hospital",
-   "zone": "E",
-   "sub": "hospital",
-   "badge": "known",
-   "area": "Joo Chiat",
-   "address": "321 Joo Chiat Place, Singapore 427990",
-   "postal": "427990",
-   "where": "Prayer room inside the hospital – ask the information counter or security for directions.",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Eunos",
-   "walk": 15,
-   "access": "",
-   "hours": "",
-   "notes": "Prayer room location not yet verified – please ask the hospital's information counter.",
-   "lat": 1.3198,
-   "lng": 103.903,
-   "inst": "",
-   "id": "E088",
+   "id": "E082",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -2135,7 +1991,7 @@
    "lat": 1.335,
    "lng": 103.9614,
    "inst": "",
-   "id": "E089",
+   "id": "E083",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -2159,7 +2015,7 @@
    "lat": 1.3417,
    "lng": 103.9613,
    "inst": "SUTD",
-   "id": "E090",
+   "id": "E084",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -2183,7 +2039,7 @@
    "lat": 1.3562,
    "lng": 103.9554,
    "inst": "TP",
-   "id": "E091",
+   "id": "E085",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -2207,7 +2063,7 @@
    "lat": 1.3562,
    "lng": 103.9554,
    "inst": "TP",
-   "id": "E092",
+   "id": "E086",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -2231,7 +2087,7 @@
    "lat": 1.3562,
    "lng": 103.9554,
    "inst": "TP",
-   "id": "E093",
+   "id": "E087",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -2255,7 +2111,7 @@
    "lat": 1.3562,
    "lng": 103.9554,
    "inst": "TP",
-   "id": "E094",
+   "id": "E088",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -2279,7 +2135,7 @@
    "lat": 1.3562,
    "lng": 103.9554,
    "inst": "TP",
-   "id": "E095",
+   "id": "E089",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -2303,7 +2159,7 @@
    "lat": 1.3562,
    "lng": 103.9554,
    "inst": "TP",
-   "id": "E096",
+   "id": "E090",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -2327,31 +2183,7 @@
    "lat": 1.3562,
    "lng": 103.9554,
    "inst": "TP",
-   "id": "E097",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "TP – other rooms",
-   "zone": "E",
-   "sub": "institution",
-   "badge": "known",
-   "area": "Temasek Polytechnic",
-   "address": "21 Tampines Avenue 1, Singapore 529757",
-   "postal": "529757",
-   "where": "Also reported: Health Sciences L5, Business L2, Sports & Arts Centre.",
-   "wudhu": "nearby",
-   "wudhuNote": "Use the nearest toilet",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Tampines East",
-   "walk": 15,
-   "access": "",
-   "hours": "",
-   "notes": "Community-reported campus prayer space – confirm on site. Campus spaces may need a student/staff access card.",
-   "lat": 1.3562,
-   "lng": 103.9554,
-   "inst": "TP",
-   "id": "E098",
+   "id": "E091",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -2362,11 +2194,11 @@
    "area": "Bedok",
    "address": "311 New Upper Changi Road, Singapore 467360",
    "postal": "467360",
-   "where": "Level B1 between Xiaomi and Break FixNow, through the door by the toilets. From Exit C, Lobby A lift to B1, turn right.",
+   "where": "Level B1 between Xiaomi and Break FixNow (near M1, #B1-50), through the door by the toilets. From Exit C, Lobby A lift to B1, turn right.",
    "wudhu": "nearby",
    "wudhuNote": "Toilets beside",
    "separate": "unknown",
-   "items": "",
+   "items": "Bring your own mat and telekung",
    "mrt": "Bedok",
    "walk": 2,
    "access": "",
@@ -2375,7 +2207,7 @@
    "lat": 1.324,
    "lng": 103.93,
    "inst": "",
-   "id": "E099",
+   "id": "E092",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -2399,7 +2231,79 @@
    "lat": 1.354,
    "lng": 103.9453,
    "inst": "",
-   "id": "E100",
+   "id": "E093",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
+   "name": "City Plaza",
+   "zone": "E",
+   "sub": "mall",
+   "badge": "known",
+   "area": "Geylang",
+   "address": "810 Geylang Road, Singapore 409286",
+   "postal": "409286",
+   "where": "Level 4, beside Iris Wedding.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "",
+   "mrt": "Paya Lebar",
+   "walk": 8,
+   "access": "",
+   "hours": "",
+   "notes": "Patrons only.",
+   "lat": 1.3176,
+   "lng": 103.8927,
+   "inst": "",
+   "id": "E094",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
+   "name": "East Village Mall",
+   "zone": "E",
+   "sub": "mall",
+   "badge": "known",
+   "area": "Simpang Bedok",
+   "address": "430 Upper Changi Road, Singapore 487048",
+   "postal": "487048",
+   "where": "Level 1, near the lift lobby.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "",
+   "mrt": "Tanah Merah",
+   "walk": 12,
+   "access": "",
+   "hours": "",
+   "notes": "",
+   "lat": 1.3272,
+   "lng": 103.9465,
+   "inst": "",
+   "id": "E095",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
+   "name": "Eastpoint Mall",
+   "zone": "E",
+   "sub": "mall",
+   "badge": "known",
+   "area": "Simei",
+   "address": "3 Simei Street 6, Singapore 528833",
+   "postal": "528833",
+   "where": "Level 4, near the cinema.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "",
+   "mrt": "Simei",
+   "walk": 2,
+   "access": "",
+   "hours": "",
+   "notes": "",
+   "lat": 1.3433,
+   "lng": 103.9533,
+   "inst": "",
+   "id": "E096",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -2423,7 +2327,7 @@
    "lat": 1.373,
    "lng": 103.9493,
    "inst": "",
-   "id": "E101",
+   "id": "E097",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -2447,7 +2351,7 @@
    "lat": 1.354,
    "lng": 103.9453,
    "inst": "",
-   "id": "E102",
+   "id": "E098",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -2471,7 +2375,31 @@
    "lat": 1.3176,
    "lng": 103.8927,
    "inst": "",
-   "id": "E103",
+   "id": "E099",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
+   "name": "Parkway Parade (unofficial)",
+   "zone": "E",
+   "sub": "mall",
+   "badge": "known",
+   "area": "Marine Parade",
+   "address": "80 Marine Parade Road, Singapore 449269",
+   "postal": "449269",
+   "where": "Two unofficial areas: Level 3 Staircase F and Level 1 Staircase D.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "",
+   "mrt": "Marine Parade",
+   "walk": 2,
+   "access": "",
+   "hours": "",
+   "notes": "",
+   "lat": 1.3026,
+   "lng": 103.9054,
+   "inst": "",
+   "id": "E100",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -2482,7 +2410,7 @@
    "area": "Tampines",
    "address": "4 Tampines Central 5, Singapore 529510",
    "postal": "529510",
-   "where": "Level 3, near H&M.",
+   "where": "Level 3, near H&M (Level 4 also reported).",
    "wudhu": "yes",
    "wudhuNote": "",
    "separate": "yes",
@@ -2495,7 +2423,7 @@
    "lat": 1.354,
    "lng": 103.9453,
    "inst": "",
-   "id": "E104",
+   "id": "E101",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -2519,7 +2447,7 @@
    "lat": 1.3115,
    "lng": 103.8714,
    "inst": "",
-   "id": "E105",
+   "id": "E102",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -2543,7 +2471,7 @@
    "lat": 1.321,
    "lng": 103.913,
    "inst": "",
-   "id": "E106",
+   "id": "E103",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -2567,7 +2495,7 @@
    "lat": 1.321,
    "lng": 103.913,
    "inst": "",
-   "id": "E107",
+   "id": "E104",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -2591,7 +2519,7 @@
    "lat": 1.324,
    "lng": 103.93,
    "inst": "",
-   "id": "E108",
+   "id": "E105",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -2615,7 +2543,7 @@
    "lat": 1.373,
    "lng": 103.9493,
    "inst": "",
-   "id": "E109",
+   "id": "E106",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -2639,7 +2567,7 @@
    "lat": 1.321,
    "lng": 103.913,
    "inst": "",
-   "id": "E110",
+   "id": "E107",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -2663,7 +2591,7 @@
    "lat": 1.3365,
    "lng": 103.9321,
    "inst": "",
-   "id": "E111",
+   "id": "E108",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -2687,7 +2615,7 @@
    "lat": 1.3198,
    "lng": 103.903,
    "inst": "",
-   "id": "E112",
+   "id": "E109",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -2711,7 +2639,7 @@
    "lat": 1.354,
    "lng": 103.9453,
    "inst": "",
-   "id": "E113",
+   "id": "E110",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -2735,7 +2663,7 @@
    "lat": 1.3115,
    "lng": 103.8714,
    "inst": "",
-   "id": "E114",
+   "id": "E111",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -2759,7 +2687,7 @@
    "lat": 1.3065,
    "lng": 103.915,
    "inst": "",
-   "id": "E115",
+   "id": "E112",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -2783,7 +2711,7 @@
    "lat": 1.321,
    "lng": 103.913,
    "inst": "",
-   "id": "E116",
+   "id": "E113",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -2807,7 +2735,7 @@
    "lat": 1.3176,
    "lng": 103.8927,
    "inst": "",
-   "id": "E117",
+   "id": "E114",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -2831,7 +2759,7 @@
    "lat": 1.3176,
    "lng": 103.8927,
    "inst": "",
-   "id": "E118",
+   "id": "E115",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -2855,7 +2783,7 @@
    "lat": 1.321,
    "lng": 103.913,
    "inst": "",
-   "id": "E119",
+   "id": "E116",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -2879,7 +2807,7 @@
    "lat": 1.3268,
    "lng": 103.883,
    "inst": "",
-   "id": "E120",
+   "id": "E117",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -2903,7 +2831,7 @@
    "lat": 1.3176,
    "lng": 103.8927,
    "inst": "",
-   "id": "E121",
+   "id": "E118",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -2927,7 +2855,7 @@
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
-   "id": "E122",
+   "id": "E119",
    "source": "User-submitted (Ridz)"
   },
   {
@@ -2951,7 +2879,7 @@
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
-   "id": "E123",
+   "id": "E120",
    "source": "User-submitted (Ridz)"
   },
   {
@@ -2975,7 +2903,7 @@
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
-   "id": "E124",
+   "id": "E121",
    "source": "User-submitted (Ridz)"
   },
   {
@@ -2999,8 +2927,80 @@
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
-   "id": "E125",
+   "id": "E122",
    "source": "User-submitted (Ridz)"
+  },
+  {
+   "name": "Briyani Bagus @ Changi Village",
+   "zone": "E",
+   "sub": "restaurant",
+   "badge": "known",
+   "area": "Changi Village",
+   "address": "Block 5 Changi Village Road, Singapore 509926",
+   "postal": "509926",
+   "where": "Musollah at the restaurant.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "",
+   "mrt": "Pasir Ris",
+   "walk": null,
+   "access": "Bus 2, 29 or 59 to Changi Village",
+   "hours": "",
+   "notes": "For restaurant patrons – please buy something or ask the staff before using the musollah.",
+   "lat": 1.373,
+   "lng": 103.9493,
+   "inst": "",
+   "id": "E123",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
+   "name": "Tang Tea House @ Changi Village",
+   "zone": "E",
+   "sub": "restaurant",
+   "badge": "known",
+   "area": "Changi Village",
+   "address": "51 Changi Village Road, Singapore 499172",
+   "postal": "499172",
+   "where": "Musollah for patrons – nearest option to Changi Point Ferry Terminal.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "",
+   "mrt": "Pasir Ris",
+   "walk": null,
+   "access": "Bus 2, 29 or 59 to Changi Village",
+   "hours": "",
+   "notes": "For restaurant patrons – please buy something or ask the staff before using the musollah.",
+   "lat": 1.373,
+   "lng": 103.9493,
+   "inst": "",
+   "id": "E124",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
+   "name": "Yi Zun Noodle @ Joo Chiat",
+   "zone": "E",
+   "sub": "restaurant",
+   "badge": "known",
+   "area": "Joo Chiat",
+   "address": "57 Joo Chiat Road, Singapore",
+   "postal": "",
+   "where": "Shared musollah.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "",
+   "mrt": "Paya Lebar",
+   "walk": 10,
+   "access": "",
+   "hours": "",
+   "notes": "For restaurant patrons – please buy something or ask the staff before using the musollah.",
+   "lat": 1.3176,
+   "lng": 103.8927,
+   "inst": "",
+   "id": "E125",
+   "source": "Community musollah directories, checked Dec 2026"
   },
   {
    "name": "Kallang Wave Mall (Sports Hub)",
@@ -3027,6 +3027,30 @@
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
+   "name": "National Stadium – Gates 18/19 corner",
+   "zone": "E",
+   "sub": "sports",
+   "badge": "quiet",
+   "area": "Kallang",
+   "address": "1 Stadium Drive, Singapore 397629",
+   "postal": "397629",
+   "where": "Discreet corner between Gates 18 and 19.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "Bring your own mat and telekung",
+   "mrt": "Stadium",
+   "walk": 5,
+   "access": "",
+   "hours": "",
+   "notes": "Not an official prayer area. Keep walkways clear, bring your own mat, and move if staff ask.",
+   "lat": 1.3029,
+   "lng": 103.8753,
+   "inst": "",
+   "id": "E127",
+   "source": "User-submitted (Ridz)"
+  },
+  {
    "name": "Bird Paradise / Mandai Wildlife WEST – main entrance",
    "zone": "N",
    "sub": "attraction",
@@ -3047,7 +3071,7 @@
    "lat": 1.4173,
    "lng": 103.8329,
    "inst": "",
-   "id": "N127",
+   "id": "N128",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3071,7 +3095,7 @@
    "lat": 1.4173,
    "lng": 103.8329,
    "inst": "",
-   "id": "N128",
+   "id": "N129",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3095,103 +3119,7 @@
    "lat": 1.4173,
    "lng": 103.8329,
    "inst": "",
-   "id": "N129",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "Mr Teh Tarik Eating House (AMK 608)",
-   "zone": "N",
-   "sub": "building",
-   "badge": "known",
-   "area": "Ang Mo Kio",
-   "address": "608 Ang Mo Kio Avenue 5, Singapore 560608",
-   "postal": "560608",
-   "where": "Eatery prayer space – confirm with staff.",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Ang Mo Kio",
-   "walk": 10,
-   "access": "",
-   "hours": "",
-   "notes": "Halal eatery – courtesy to patrons.",
-   "lat": 1.37,
-   "lng": 103.8495,
-   "inst": "",
    "id": "N130",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "SPH News Centre",
-   "zone": "N",
-   "sub": "building",
-   "badge": "known",
-   "area": "Toa Payoh",
-   "address": "1000 Toa Payoh North, Singapore 318994",
-   "postal": "318994",
-   "where": "Musollah at the News Centre.",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Toa Payoh",
-   "walk": 15,
-   "access": "",
-   "hours": "",
-   "notes": "Office – staff access likely required.",
-   "lat": 1.3327,
-   "lng": 103.8474,
-   "inst": "",
-   "id": "N131",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "Khoo Teck Puat Hospital",
-   "zone": "N",
-   "sub": "hospital",
-   "badge": "known",
-   "area": "Yishun",
-   "address": "90 Yishun Central, Singapore 768828",
-   "postal": "768828",
-   "where": "Prayer room inside the hospital – ask the information counter or security for directions.",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Yishun",
-   "walk": 8,
-   "access": "",
-   "hours": "",
-   "notes": "Prayer room location not yet verified – please ask the hospital's information counter.",
-   "lat": 1.4295,
-   "lng": 103.835,
-   "inst": "",
-   "id": "N132",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "Sengkang General Hospital",
-   "zone": "N",
-   "sub": "hospital",
-   "badge": "known",
-   "area": "Sengkang",
-   "address": "110 Sengkang East Way, Singapore 544886",
-   "postal": "544886",
-   "where": "Prayer room inside the hospital – ask the information counter or security for directions.",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Sengkang",
-   "walk": 10,
-   "access": "",
-   "hours": "",
-   "notes": "Prayer room location not yet verified – please ask the hospital's information counter.",
-   "lat": 1.3917,
-   "lng": 103.8954,
-   "inst": "",
-   "id": "N133",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3215,7 +3143,7 @@
    "lat": 1.3817,
    "lng": 103.8449,
    "inst": "NYP",
-   "id": "N134",
+   "id": "N131",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3239,7 +3167,7 @@
    "lat": 1.3817,
    "lng": 103.8449,
    "inst": "NYP",
-   "id": "N135",
+   "id": "N132",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3263,7 +3191,7 @@
    "lat": 1.3817,
    "lng": 103.8449,
    "inst": "NYP",
-   "id": "N136",
+   "id": "N133",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3287,7 +3215,7 @@
    "lat": 1.3817,
    "lng": 103.8449,
    "inst": "NYP",
-   "id": "N137",
+   "id": "N134",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3311,7 +3239,7 @@
    "lat": 1.3817,
    "lng": 103.8449,
    "inst": "NYP",
-   "id": "N138",
+   "id": "N135",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3335,7 +3263,7 @@
    "lat": 1.3817,
    "lng": 103.8449,
    "inst": "NYP",
-   "id": "N139",
+   "id": "N136",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3359,7 +3287,7 @@
    "lat": 1.3817,
    "lng": 103.8449,
    "inst": "NYP",
-   "id": "N140",
+   "id": "N137",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3383,7 +3311,7 @@
    "lat": 1.437,
    "lng": 103.7865,
    "inst": "RP",
-   "id": "N141",
+   "id": "N138",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3407,7 +3335,7 @@
    "lat": 1.437,
    "lng": 103.7865,
    "inst": "RP",
-   "id": "N142",
+   "id": "N139",
    "source": "User-submitted (Ridz)"
   },
   {
@@ -3431,7 +3359,7 @@
    "lat": 1.4152,
    "lng": 103.9107,
    "inst": "SIT",
-   "id": "N143",
+   "id": "N140",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3442,7 +3370,7 @@
    "area": "Woodlands",
    "address": "1 Woodlands Square, Singapore 738099",
    "postal": "738099",
-   "where": "Level 5, near the service lifts.",
+   "where": "Level 5, near the service lifts – via the corridor next to Dian Xiao Er.",
    "wudhu": "no",
    "wudhuNote": "Take wudhu before coming up",
    "separate": "yes",
@@ -3455,7 +3383,7 @@
    "lat": 1.437,
    "lng": 103.7865,
    "inst": "",
-   "id": "N144",
+   "id": "N141",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3466,7 +3394,7 @@
    "area": "Sengkang",
    "address": "1 Sengkang Square, Singapore 545078",
    "postal": "545078",
-   "where": "Level 4, staircase ST09.",
+   "where": "Level 4, staircase ST09, near the public library.",
    "wudhu": "unknown",
    "wudhuNote": "",
    "separate": "unknown",
@@ -3479,7 +3407,7 @@
    "lat": 1.3917,
    "lng": 103.8954,
    "inst": "",
-   "id": "N145",
+   "id": "N142",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3503,7 +3431,7 @@
    "lat": 1.3712,
    "lng": 103.8924,
    "inst": "",
-   "id": "N146",
+   "id": "N143",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3527,7 +3455,7 @@
    "lat": 1.3498,
    "lng": 103.8737,
    "inst": "",
-   "id": "N147",
+   "id": "N144",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3551,7 +3479,7 @@
    "lat": 1.4295,
    "lng": 103.835,
    "inst": "",
-   "id": "N148",
+   "id": "N145",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3575,7 +3503,7 @@
    "lat": 1.4052,
    "lng": 103.9024,
    "inst": "",
-   "id": "N149",
+   "id": "N146",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3599,7 +3527,7 @@
    "lat": 1.4491,
    "lng": 103.82,
    "inst": "",
-   "id": "N150",
+   "id": "N147",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3623,7 +3551,7 @@
    "lat": 1.4052,
    "lng": 103.9024,
    "inst": "",
-   "id": "N151",
+   "id": "N148",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3647,7 +3575,7 @@
    "lat": 1.4173,
    "lng": 103.8329,
    "inst": "",
-   "id": "N152",
+   "id": "N149",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3671,7 +3599,7 @@
    "lat": 1.4052,
    "lng": 103.9024,
    "inst": "",
-   "id": "N153",
+   "id": "N150",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3695,7 +3623,7 @@
    "lat": 1.3498,
    "lng": 103.8737,
    "inst": "",
-   "id": "N154",
+   "id": "N151",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3719,7 +3647,7 @@
    "lat": 1.3917,
    "lng": 103.8954,
    "inst": "",
-   "id": "N155",
+   "id": "N152",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3743,7 +3671,7 @@
    "lat": 1.37,
    "lng": 103.8495,
    "inst": "",
-   "id": "N156",
+   "id": "N153",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3767,7 +3695,7 @@
    "lat": 1.3425,
    "lng": 103.8797,
    "inst": "",
-   "id": "N157",
+   "id": "N154",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3791,7 +3719,7 @@
    "lat": 1.351,
    "lng": 103.8485,
    "inst": "",
-   "id": "N158",
+   "id": "N155",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3815,7 +3743,7 @@
    "lat": 1.437,
    "lng": 103.7865,
    "inst": "",
-   "id": "N159",
+   "id": "N156",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3839,7 +3767,7 @@
    "lat": 1.4491,
    "lng": 103.82,
    "inst": "",
-   "id": "N160",
+   "id": "N157",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3863,7 +3791,7 @@
    "lat": 1.4295,
    "lng": 103.835,
    "inst": "",
-   "id": "N161",
+   "id": "N158",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3887,7 +3815,7 @@
    "lat": 1.3603,
    "lng": 103.8851,
    "inst": "",
-   "id": "N162",
+   "id": "N159",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3911,7 +3839,7 @@
    "lat": 1.3603,
    "lng": 103.8851,
    "inst": "",
-   "id": "N163",
+   "id": "N160",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3935,7 +3863,7 @@
    "lat": 1.3327,
    "lng": 103.8474,
    "inst": "",
-   "id": "N164",
+   "id": "N161",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3959,7 +3887,7 @@
    "lat": 1.3404,
    "lng": 103.847,
    "inst": "",
-   "id": "N165",
+   "id": "N162",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3983,7 +3911,7 @@
    "lat": 1.3327,
    "lng": 103.8474,
    "inst": "",
-   "id": "N166",
+   "id": "N163",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -4007,7 +3935,7 @@
    "lat": 1.4491,
    "lng": 103.82,
    "inst": "",
-   "id": "N167",
+   "id": "N164",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -4031,8 +3959,80 @@
    "lat": 1.4406,
    "lng": 103.8009,
    "inst": "",
-   "id": "N168",
+   "id": "N165",
    "source": "MUIS Mosque Directory"
+  },
+  {
+   "name": "Cafeela Roti Prata & Seafood",
+   "zone": "N",
+   "sub": "restaurant",
+   "badge": "known",
+   "area": "Jalan Kayu",
+   "address": "256A Jalan Kayu, Singapore 799481",
+   "postal": "799481",
+   "where": "Level 2 shared room with mats.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "Prayer mats",
+   "mrt": "Sengkang",
+   "walk": null,
+   "access": "Bus from Sengkang",
+   "hours": "",
+   "notes": "For restaurant patrons – please buy something or ask the staff before using the musollah.",
+   "lat": 1.3917,
+   "lng": 103.8954,
+   "inst": "",
+   "id": "N166",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
+   "name": "Mr Teh Tarik Eating House (AMK 608)",
+   "zone": "N",
+   "sub": "restaurant",
+   "badge": "known",
+   "area": "Ang Mo Kio",
+   "address": "608 Ang Mo Kio Avenue 5, Singapore 560608",
+   "postal": "560608",
+   "where": "Eatery prayer space – confirm with staff.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "",
+   "mrt": "Ang Mo Kio",
+   "walk": 10,
+   "access": "",
+   "hours": "",
+   "notes": "Halal eatery – courtesy to patrons.",
+   "lat": 1.37,
+   "lng": 103.8495,
+   "inst": "",
+   "id": "N167",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
+   "name": "Tang Tea House @ Jalan Kayu",
+   "zone": "N",
+   "sub": "restaurant",
+   "badge": "known",
+   "area": "Jalan Kayu",
+   "address": "246 Jalan Kayu, Singapore",
+   "postal": "",
+   "where": "Level 1 musollah.",
+   "wudhu": "nearby",
+   "wudhuNote": "Ablution area down the corridor",
+   "separate": "unknown",
+   "items": "",
+   "mrt": "Sengkang",
+   "walk": null,
+   "access": "Bus from Sengkang",
+   "hours": "",
+   "notes": "For restaurant patrons – please buy something or ask the staff before using the musollah.",
+   "lat": 1.3917,
+   "lng": 103.8954,
+   "inst": "",
+   "id": "N168",
+   "source": "Community musollah directories, checked Dec 2026"
   },
   {
    "name": "Bishan Stadium",
@@ -4083,78 +4083,6 @@
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
-   "name": "Science Centre Singapore",
-   "zone": "W",
-   "sub": "attraction",
-   "badge": "known",
-   "area": "Jurong East",
-   "address": "15 Science Centre Road, Singapore 609081",
-   "postal": "609081",
-   "where": "Musollah within the attraction – ask staff for the current location.",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Jurong East",
-   "walk": 10,
-   "access": "",
-   "hours": "",
-   "notes": "",
-   "lat": 1.3332,
-   "lng": 103.7422,
-   "inst": "",
-   "id": "W171",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "555 Halal Thai (Gallop Kranji)",
-   "zone": "W",
-   "sub": "building",
-   "badge": "known",
-   "area": "Kranji",
-   "address": "10 Neo Tiew Lane 2, Singapore 718813",
-   "postal": "718813",
-   "where": "Restaurant prayer space – confirm with staff.",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Kranji",
-   "walk": null,
-   "access": "Car or bus recommended",
-   "hours": "",
-   "notes": "The operating company's registration was struck off in Nov 2025 – the restaurant may have closed. Check before going.",
-   "lat": 1.4251,
-   "lng": 103.762,
-   "inst": "",
-   "id": "W172",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "Al-Azhar Restaurant",
-   "zone": "W",
-   "sub": "building",
-   "badge": "known",
-   "area": "Beauty World",
-   "address": "11 Cheong Chin Nam Road, Singapore 599736",
-   "postal": "599736",
-   "where": "Upstairs – ask the staff.",
-   "wudhu": "yes",
-   "wudhuNote": "",
-   "separate": "no",
-   "items": "",
-   "mrt": "Beauty World",
-   "walk": 3,
-   "access": "",
-   "hours": "",
-   "notes": "Restaurant musollah – courtesy to patrons.",
-   "lat": 1.3412,
-   "lng": 103.7758,
-   "inst": "",
-   "id": "W173",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
    "name": "Cintech I @ Science Park",
    "zone": "W",
    "sub": "building",
@@ -4164,7 +4092,7 @@
    "postal": "118254",
    "where": "Level 2.",
    "wudhu": "yes",
-   "wudhuNote": "",
+   "wudhuNote": "Ablution area, slippers provided",
    "separate": "no",
    "items": "",
    "mrt": "Kent Ridge",
@@ -4175,7 +4103,31 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "",
-   "id": "W174",
+   "id": "W171",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
+   "name": "Fusionopolis – Connexis North Tower",
+   "zone": "W",
+   "sub": "building",
+   "badge": "known",
+   "area": "one-north",
+   "address": "1 Fusionopolis Way, Singapore 138632",
+   "postal": "138632",
+   "where": "Level 3 musollah, Connexis North Tower.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "",
+   "mrt": "one-north",
+   "walk": 3,
+   "access": "",
+   "hours": "",
+   "notes": "",
+   "lat": 1.2995,
+   "lng": 103.7874,
+   "inst": "",
+   "id": "W172",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4199,7 +4151,7 @@
    "lat": 1.3332,
    "lng": 103.7422,
    "inst": "",
-   "id": "W175",
+   "id": "W173",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4223,7 +4175,7 @@
    "lat": 1.3025,
    "lng": 103.7983,
    "inst": "",
-   "id": "W176",
+   "id": "W174",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4247,7 +4199,7 @@
    "lat": 1.3332,
    "lng": 103.7422,
    "inst": "",
-   "id": "W177",
+   "id": "W175",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4271,79 +4223,7 @@
    "lat": 1.2762,
    "lng": 103.7913,
    "inst": "",
-   "id": "W178",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "Alexandra Hospital",
-   "zone": "W",
-   "sub": "hospital",
-   "badge": "known",
-   "area": "Alexandra",
-   "address": "378 Alexandra Road, Singapore 159964",
-   "postal": "159964",
-   "where": "Prayer room inside the hospital – ask the information counter or security for directions.",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Queenstown",
-   "walk": 12,
-   "access": "",
-   "hours": "",
-   "notes": "Prayer room location not yet verified – please ask the hospital's information counter.",
-   "lat": 1.2945,
-   "lng": 103.806,
-   "inst": "",
-   "id": "W179",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "National University Hospital (unofficial nook)",
-   "zone": "W",
-   "sub": "hospital",
-   "badge": "known",
-   "area": "Kent Ridge",
-   "address": "5 Lower Kent Ridge Road, Singapore 119074",
-   "postal": "119074",
-   "where": "Main building Level 5 – turn right at Ward 56 Lift Lobby 3, where wheelchairs are kept.",
-   "wudhu": "nearby",
-   "wudhuNote": "Nearby toilets",
-   "separate": "unknown",
-   "items": "Sejadah, telekung, stool",
-   "mrt": "Kent Ridge",
-   "walk": 3,
-   "access": "",
-   "hours": "",
-   "notes": "",
-   "lat": 1.2935,
-   "lng": 103.7845,
-   "inst": "",
-   "id": "W180",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "Ng Teng Fong General Hospital",
-   "zone": "W",
-   "sub": "hospital",
-   "badge": "known",
-   "area": "Jurong East",
-   "address": "1 Jurong East Street 21, Singapore 609606",
-   "postal": "609606",
-   "where": "Prayer room inside the hospital – ask the information counter or security for directions.",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Jurong East",
-   "walk": 8,
-   "access": "",
-   "hours": "",
-   "notes": "Prayer room location not yet verified – please ask the hospital's information counter.",
-   "lat": 1.3332,
-   "lng": 103.7422,
-   "inst": "",
-   "id": "W181",
+   "id": "W176",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4354,7 +4234,7 @@
    "area": "Bukit Batok",
    "address": "815 Bukit Batok West Avenue 5, Singapore 659085",
    "postal": "659085",
-   "where": "Level 3.",
+   "where": "Level 3, staircase landing next to the fire hose reel.",
    "wudhu": "yes",
    "wudhuNote": "",
    "separate": "no",
@@ -4367,7 +4247,7 @@
    "lat": 1.3587,
    "lng": 103.7518,
    "inst": "",
-   "id": "W182",
+   "id": "W177",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4391,7 +4271,7 @@
    "lat": 1.3072,
    "lng": 103.79,
    "inst": "",
-   "id": "W183",
+   "id": "W178",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4415,31 +4295,7 @@
    "lat": 1.3854,
    "lng": 103.7443,
    "inst": "ITE",
-   "id": "W184",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "NIE (National Institute of Education)",
-   "zone": "W",
-   "sub": "institution",
-   "badge": "official",
-   "area": "NTU",
-   "address": "1 Nanyang Walk, Singapore 637616",
-   "postal": "637616",
-   "where": "NIE campus musollah – ask NIE security for the current room.",
-   "wudhu": "yes",
-   "wudhuNote": "Beside the musollah, separate for men and women",
-   "separate": "yes",
-   "items": "",
-   "mrt": "Boon Lay",
-   "walk": null,
-   "access": "Bus 179/199 or campus shuttle from Boon Lay",
-   "hours": "",
-   "notes": "Community-reported campus prayer space – confirm on site. Campus spaces may need a student/staff access card.",
-   "lat": 1.3386,
-   "lng": 103.7058,
-   "inst": "NTU",
-   "id": "W185",
+   "id": "W179",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4463,7 +4319,7 @@
    "lat": 1.3356,
    "lng": 103.7833,
    "inst": "NP",
-   "id": "W186",
+   "id": "W180",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4487,7 +4343,7 @@
    "lat": 1.3356,
    "lng": 103.7833,
    "inst": "NP",
-   "id": "W187",
+   "id": "W181",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4511,7 +4367,7 @@
    "lat": 1.3356,
    "lng": 103.7833,
    "inst": "NP",
-   "id": "W188",
+   "id": "W182",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4535,7 +4391,7 @@
    "lat": 1.3356,
    "lng": 103.7833,
    "inst": "NP",
-   "id": "W189",
+   "id": "W183",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4559,7 +4415,7 @@
    "lat": 1.3356,
    "lng": 103.7833,
    "inst": "NP",
-   "id": "W190",
+   "id": "W184",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4583,7 +4439,7 @@
    "lat": 1.3356,
    "lng": 103.7833,
    "inst": "NP",
-   "id": "W191",
+   "id": "W185",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4607,7 +4463,7 @@
    "lat": 1.3386,
    "lng": 103.7058,
    "inst": "NTU",
-   "id": "W192",
+   "id": "W186",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4631,7 +4487,7 @@
    "lat": 1.3386,
    "lng": 103.7058,
    "inst": "NTU",
-   "id": "W193",
+   "id": "W187",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4655,7 +4511,7 @@
    "lat": 1.3386,
    "lng": 103.7058,
    "inst": "NTU",
-   "id": "W194",
+   "id": "W188",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4679,7 +4535,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W195",
+   "id": "W189",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4703,7 +4559,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W196",
+   "id": "W190",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4727,7 +4583,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W197",
+   "id": "W191",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4751,7 +4607,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W198",
+   "id": "W192",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4775,7 +4631,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W199",
+   "id": "W193",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4799,7 +4655,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W200",
+   "id": "W194",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4823,7 +4679,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W201",
+   "id": "W195",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4847,7 +4703,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W202",
+   "id": "W196",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4871,7 +4727,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W203",
+   "id": "W197",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4895,7 +4751,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W204",
+   "id": "W198",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4919,7 +4775,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W205",
+   "id": "W199",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4943,7 +4799,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W206",
+   "id": "W200",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4967,7 +4823,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W207",
+   "id": "W201",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4991,7 +4847,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W208",
+   "id": "W202",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5015,7 +4871,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W209",
+   "id": "W203",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5039,7 +4895,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W210",
+   "id": "W204",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5063,7 +4919,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W211",
+   "id": "W205",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5087,7 +4943,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W212",
+   "id": "W206",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5111,31 +4967,7 @@
    "lat": 1.3311,
    "lng": 103.7971,
    "inst": "",
-   "id": "W213",
-   "source": "Community musollah directories, checked Dec 2026"
-  },
-  {
-   "name": "SIM Management House (Namly Avenue)",
-   "zone": "W",
-   "sub": "institution",
-   "badge": "known",
-   "area": "Bukit Timah",
-   "address": "41 Namly Avenue, Singapore 267616",
-   "postal": "267616",
-   "where": "Musollah at the management campus (a Level 6 staircase musollah is also reported at this address).",
-   "wudhu": "unknown",
-   "wudhuNote": "",
-   "separate": "unknown",
-   "items": "",
-   "mrt": "Sixth Avenue",
-   "walk": 8,
-   "access": "",
-   "hours": "",
-   "notes": "Campus access may be restricted.",
-   "lat": 1.3311,
-   "lng": 103.7971,
-   "inst": "",
-   "id": "W214",
+   "id": "W207",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5159,7 +4991,7 @@
    "lat": 1.3114,
    "lng": 103.7785,
    "inst": "SIT",
-   "id": "W215",
+   "id": "W208",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5183,7 +5015,7 @@
    "lat": 1.3114,
    "lng": 103.7785,
    "inst": "SP",
-   "id": "W216",
+   "id": "W209",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5207,7 +5039,7 @@
    "lat": 1.3114,
    "lng": 103.7785,
    "inst": "SP",
-   "id": "W217",
+   "id": "W210",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5231,7 +5063,7 @@
    "lat": 1.3114,
    "lng": 103.7785,
    "inst": "SP",
-   "id": "W218",
+   "id": "W211",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5255,7 +5087,7 @@
    "lat": 1.3114,
    "lng": 103.7785,
    "inst": "SP",
-   "id": "W219",
+   "id": "W212",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5279,7 +5111,7 @@
    "lat": 1.3114,
    "lng": 103.7785,
    "inst": "SP",
-   "id": "W220",
+   "id": "W213",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5303,7 +5135,31 @@
    "lat": 1.3356,
    "lng": 103.7833,
    "inst": "SUSS",
-   "id": "W221",
+   "id": "W214",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
+   "name": "Bukit Panjang Plaza",
+   "zone": "W",
+   "sub": "mall",
+   "badge": "known",
+   "area": "Bukit Panjang",
+   "address": "1 Jelebu Road, Singapore 677743",
+   "postal": "677743",
+   "where": "Level 2, near NTUC FairPrice – take the lift from the main atrium.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "",
+   "mrt": "Bukit Panjang",
+   "walk": 2,
+   "access": "",
+   "hours": "",
+   "notes": "",
+   "lat": 1.3784,
+   "lng": 103.7623,
+   "inst": "",
+   "id": "W215",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5327,7 +5183,7 @@
    "lat": 1.3332,
    "lng": 103.7422,
    "inst": "",
-   "id": "W222",
+   "id": "W216",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5351,7 +5207,7 @@
    "lat": 1.3386,
    "lng": 103.7058,
    "inst": "",
-   "id": "W223",
+   "id": "W217",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5375,7 +5231,7 @@
    "lat": 1.2945,
    "lng": 103.806,
    "inst": "",
-   "id": "W224",
+   "id": "W218",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5399,18 +5255,18 @@
    "lat": 1.3311,
    "lng": 103.7971,
    "inst": "",
-   "id": "W225",
+   "id": "W219",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
    "name": "Westgate",
    "zone": "W",
    "sub": "mall",
-   "badge": "official",
+   "badge": "known",
    "area": "Jurong East",
    "address": "3 Gateway Drive, Singapore 608532",
    "postal": "608532",
-   "where": "Level 4.",
+   "where": "Level 4, staircase ST09 (unofficial).",
    "wudhu": "unknown",
    "wudhuNote": "",
    "separate": "unknown",
@@ -5423,7 +5279,7 @@
    "lat": 1.3332,
    "lng": 103.7422,
    "inst": "",
-   "id": "W226",
+   "id": "W220",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5447,7 +5303,7 @@
    "lat": 1.2762,
    "lng": 103.7913,
    "inst": "",
-   "id": "W227",
+   "id": "W221",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5471,7 +5327,7 @@
    "lat": 1.3854,
    "lng": 103.7443,
    "inst": "",
-   "id": "W228",
+   "id": "W222",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5495,7 +5351,7 @@
    "lat": 1.3311,
    "lng": 103.7971,
    "inst": "",
-   "id": "W229",
+   "id": "W223",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5519,7 +5375,7 @@
    "lat": 1.3784,
    "lng": 103.7623,
    "inst": "",
-   "id": "W230",
+   "id": "W224",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5543,7 +5399,7 @@
    "lat": 1.3854,
    "lng": 103.7443,
    "inst": "",
-   "id": "W231",
+   "id": "W225",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5567,7 +5423,7 @@
    "lat": 1.3426,
    "lng": 103.7327,
    "inst": "",
-   "id": "W232",
+   "id": "W226",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5591,7 +5447,7 @@
    "lat": 1.349,
    "lng": 103.7496,
    "inst": "",
-   "id": "W233",
+   "id": "W227",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5615,7 +5471,7 @@
    "lat": 1.3386,
    "lng": 103.7058,
    "inst": "",
-   "id": "W234",
+   "id": "W228",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5639,7 +5495,7 @@
    "lat": 1.3151,
    "lng": 103.7652,
    "inst": "",
-   "id": "W235",
+   "id": "W229",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5663,7 +5519,7 @@
    "lat": 1.2945,
    "lng": 103.806,
    "inst": "",
-   "id": "W236",
+   "id": "W230",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5687,7 +5543,7 @@
    "lat": 1.3332,
    "lng": 103.7422,
    "inst": "",
-   "id": "W237",
+   "id": "W231",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5711,7 +5567,7 @@
    "lat": 1.2826,
    "lng": 103.782,
    "inst": "",
-   "id": "W238",
+   "id": "W232",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5735,7 +5591,7 @@
    "lat": 1.2945,
    "lng": 103.806,
    "inst": "",
-   "id": "W239",
+   "id": "W233",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5759,7 +5615,7 @@
    "lat": 1.3443,
    "lng": 103.721,
    "inst": "",
-   "id": "W240",
+   "id": "W234",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5783,7 +5639,7 @@
    "lat": 1.2945,
    "lng": 103.806,
    "inst": "",
-   "id": "W241",
+   "id": "W235",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5807,7 +5663,7 @@
    "lat": 1.3854,
    "lng": 103.7443,
    "inst": "",
-   "id": "W242",
+   "id": "W236",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5831,7 +5687,7 @@
    "lat": 1.3114,
    "lng": 103.7785,
    "inst": "",
-   "id": "W243",
+   "id": "W237",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5855,7 +5711,127 @@
    "lat": 1.3072,
    "lng": 103.79,
    "inst": "",
-   "id": "W244",
+   "id": "W238",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
+   "name": "555 Halal Thai (Gallop Kranji)",
+   "zone": "W",
+   "sub": "restaurant",
+   "badge": "known",
+   "area": "Kranji",
+   "address": "10 Neo Tiew Lane 2, Singapore 718813",
+   "postal": "718813",
+   "where": "Separate musollahs for male and female patrons.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "yes",
+   "items": "",
+   "mrt": "Kranji",
+   "walk": null,
+   "access": "Car or bus recommended",
+   "hours": "",
+   "notes": "For restaurant patrons – please buy something or ask the staff before using the musollah. The operating company's registration was struck off in Nov 2025 – the restaurant may have closed. Check before going.",
+   "lat": 1.4251,
+   "lng": 103.762,
+   "inst": "",
+   "id": "W239",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
+   "name": "Al-Azhar Restaurant",
+   "zone": "W",
+   "sub": "restaurant",
+   "badge": "known",
+   "area": "Beauty World",
+   "address": "11 Cheong Chin Nam Road, Singapore 599736",
+   "postal": "599736",
+   "where": "Upstairs – ask the staff.",
+   "wudhu": "yes",
+   "wudhuNote": "",
+   "separate": "no",
+   "items": "",
+   "mrt": "Beauty World",
+   "walk": 3,
+   "access": "",
+   "hours": "",
+   "notes": "Restaurant musollah – courtesy to patrons.",
+   "lat": 1.3412,
+   "lng": 103.7758,
+   "inst": "",
+   "id": "W240",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
+   "name": "Dad's Corner @ Civil Service Club Bukit Batok",
+   "zone": "W",
+   "sub": "restaurant",
+   "badge": "known",
+   "area": "Bukit Batok",
+   "address": "91 Bukit Batok West Avenue 2, Singapore 659206",
+   "postal": "659206",
+   "where": "Shared musollah.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "",
+   "mrt": "Bukit Batok",
+   "walk": 10,
+   "access": "",
+   "hours": "",
+   "notes": "For restaurant patrons – please buy something or ask the staff before using the musollah.",
+   "lat": 1.349,
+   "lng": 103.7496,
+   "inst": "",
+   "id": "W241",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
+   "name": "De Restro / De Riya / De Hall",
+   "zone": "W",
+   "sub": "restaurant",
+   "badge": "known",
+   "area": "Bukit Batok",
+   "address": "2 Bukit Batok West Avenue 7, Singapore",
+   "postal": "",
+   "where": "Separate musollahs for men and women – for restaurant and ballroom patrons.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "yes",
+   "items": "",
+   "mrt": "Bukit Batok",
+   "walk": 15,
+   "access": "",
+   "hours": "",
+   "notes": "For restaurant patrons – please buy something or ask the staff before using the musollah.",
+   "lat": 1.349,
+   "lng": 103.7496,
+   "inst": "",
+   "id": "W242",
+   "source": "Community musollah directories, checked Dec 2026"
+  },
+  {
+   "name": "Habib Family Restaurant (Bukit Batok)",
+   "zone": "W",
+   "sub": "restaurant",
+   "badge": "known",
+   "area": "Bukit Batok",
+   "address": "21 Bukit Batok Crescent, Singapore",
+   "postal": "",
+   "where": "Level 2 shared musollah above the restaurant – fits about 10 people.",
+   "wudhu": "unknown",
+   "wudhuNote": "",
+   "separate": "unknown",
+   "items": "",
+   "mrt": "Bukit Batok",
+   "walk": 15,
+   "access": "",
+   "hours": "",
+   "notes": "For restaurant patrons – please buy something or ask the staff before using the musollah.",
+   "lat": 1.349,
+   "lng": 103.7496,
+   "inst": "",
+   "id": "W243",
    "source": "Community musollah directories, checked Dec 2026"
   }
  ],
@@ -6086,7 +6062,7 @@
    "zone": "E"
   },
   "Simei": {
-   "lat": 1.3432,
+   "lat": 1.3433,
    "lng": 103.9533,
    "zone": "E"
   },
@@ -6184,6 +6160,21 @@
    "lat": 1.3068,
    "lng": 103.819,
    "zone": "S"
+  },
+  "one-north": {
+   "lat": 1.2995,
+   "lng": 103.7874,
+   "zone": "W"
+  },
+  "Tanah Merah": {
+   "lat": 1.3272,
+   "lng": 103.9465,
+   "zone": "E"
+  },
+  "Marine Parade": {
+   "lat": 1.3026,
+   "lng": 103.9054,
+   "zone": "E"
   },
   "Kranji": {
    "lat": 1.4251,

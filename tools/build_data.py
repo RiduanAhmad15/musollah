@@ -32,7 +32,7 @@ STATIONS = {
  "Bishan": (1.3510, 103.8485, "N"), "Braddell": (1.3404, 103.8470, "N"), "Toa Payoh": (1.3327, 103.8474, "N"),
  "Serangoon": (1.3498, 103.8737, "N"), "Kovan": (1.3603, 103.8851, "N"), "Hougang": (1.3712, 103.8924, "N"),
  "Sengkang": (1.3917, 103.8954, "N"), "Punggol": (1.4052, 103.9024, "N"), "Bartley": (1.3425, 103.8797, "N"),
- "Punggol Coast": (1.4152, 103.9107, "N"), "Napier": (1.3068, 103.8190, "S"), "Kranji": (1.4251, 103.7620, "W"), "Yio Chu Kang": (1.3817, 103.8449, "N"),
+ "Punggol Coast": (1.4152, 103.9107, "N"), "Napier": (1.3068, 103.8190, "S"), "one-north": (1.2995, 103.7874, "W"), "Simei": (1.3433, 103.9533, "E"), "Tanah Merah": (1.3272, 103.9465, "E"), "Marine Parade": (1.3026, 103.9054, "E"), "Kranji": (1.4251, 103.7620, "W"), "Yio Chu Kang": (1.3817, 103.8449, "N"),
  # West
  "Jurong East": (1.3332, 103.7422, "W"), "Chinese Garden": (1.3426, 103.7327, "W"), "Lakeside": (1.3443, 103.7210, "W"),
  "Boon Lay": (1.3386, 103.7058, "W"), "Clementi": (1.3151, 103.7652, "W"), "Dover": (1.3114, 103.7785, "W"),
@@ -177,19 +177,17 @@ add("Orchard Hotel", "S", "hotel", "official", "442 Orchard Road, Singapore 2388
 add("Grand Hyatt Singapore", "S", "hotel", "official", "10 Scotts Road, Singapore 228211", "Orchard", 5,
     where="Gender-segregated prayer rooms (reported at Level 1 carpark). Ask the concierge.", wudhu="yes",
     wudhu_note="Dedicated ablution areas", separate="yes", items="Prayer mats, shoe racks, chairs", area="Orchard")
-add("Mount Elizabeth Novena Hospital", "S", "hospital", "official", "38 Irrawaddy Road, Singapore 329563", "Novena", 8,
-    where="Level 1, near 7-Eleven.", wudhu="yes", wudhu_note="Inside", notes="Signage reportedly limits use to inpatients – ask staff.", area="Novena")
 add("Raffles City / Swissôtel The Stamford", "S", "mall", "official", "252 North Bridge Road, Singapore 179103", "City Hall", 2,
     where="Two rooms on Level 2, near MANGO and the Swissôtel entrance (escalator from mall or hotel lobby).",
     wudhu="nearby", wudhu_note="Nearest toilet", separate="yes", items="Prayer mats, telekung", area="City Hall")
 add("Fairmont Singapore", "S", "hotel", "official", "80 Bras Basah Road, Singapore 189560", "City Hall", 2,
-    where="Prayer rooms for men and women – ask the concierge for directions.", separate="yes",
+    where="Level 2 corridor, outside Asian Market Café.", separate="yes",
     items="Prayer mats, prayer timetable on request", area="City Hall")
 add("Suntec City Tower 3", "S", "hotel", "official", "3 Temasek Boulevard, Singapore 038983", "Promenade", 5,
     where="Level 3, between SingPost and Teo Heng KTV, toward Lobby Q. Spacious.", wudhu="nearby",
     wudhu_note="Nearest toilet by the Arcade", separate="yes", items="Prayer items", notes="Suntec Convention Centre visitors use this musollah.", area="Marina Centre")
 add("The Adelphi", "S", "building", "known", "1 Coleman Street, Singapore 179803", "City Hall", 5,
-    where="Level 3 stairwell – find Robo Robo, enter Staircase 2, through another door.", wudhu="nearby",
+    where="Level 3 stairwell – find Robo Robo, enter Staircase 2, through another door. Carpeted, with a standing fan.", wudhu="nearby",
     wudhu_note="Nearest toilet, same floor", separate="no", items="Prayer mats, telekung, slippers", area="City Hall")
 add("Peninsula Excelsior Shopping Centre", "S", "mall", "known", "3 Coleman Street, Singapore 179804", "City Hall", 4,
     where="Stairwell near Staircase 1 (from B1 connector to Excelsior). Men ground landing, women one flight up.",
@@ -205,7 +203,7 @@ add("Millenia Walk", "S", "mall", "official", "9 Raffles Boulevard, Singapore 03
 add("Sands Expo & Convention Centre (Marina Bay Sands)", "S", "hotel", "official", "10 Bayfront Avenue, Singapore 018956", "Bayfront", 3,
     where="Level 3 of the Sands Expo & Convention Centre.", wudhu="nearby", wudhu_note="Nearest toilet", area="Marina Bay")
 add("Clifford Centre", "S", "building", "official", "24 Raffles Place, Singapore 048621", "Raffles Place", 2,
-    where="Level 6 carpark – lift behind FujiFilm on L1. Air-conditioned.", wudhu="yes",
+    where="Level 6 carpark – lift behind FujiFilm on L1 (a Level 4 room via the lift near the main lobby is also reported). Air-conditioned.", wudhu="yes",
     wudhu_note="Right outside the room", separate="yes", area="Raffles Place")
 add("20 Collyer Quay", "S", "building", "known", "20 Collyer Quay, Singapore 049319", "Raffles Place", 3,
     where="Basement 1 carpark, by lift.", wudhu="nearby", wudhu_note="Toilets by the staircase or main building",
@@ -233,9 +231,6 @@ add("Furama RiverFront", "S", "hotel", "official", "405 Havelock Road, Singapore
     where="Level 3 corridor, near Kintamani restaurant.", wudhu="yes", separate="no", area="Havelock")
 add("Holiday Inn Singapore Atrium", "S", "hotel", "official", "317 Outram Road, Singapore 169075", "Havelock", 5,
     where="Level 4 – for hotel guests and restaurant diners.", area="Outram")
-add("SGH Houseman Canteen Musollah", "S", "institution", "official", "Outram Road (SGH Campus), Singapore 169608", "Outram Park", 6,
-    where="Houseman Canteen, opposite Academia, beside Duke-NUS. Outram Park Exit F (purple) or Exit A (green).",
-    hours="Extended to Maghrib", area="Outram")
 add("Duo Galleria", "S", "mall", "official", "7 Fraser Street, Singapore 189356", "Bugis", 2,
     where="Level 1 – from Bugis MRT Exit E, follow prayer signs past Salad Stop. Air-conditioned.", wudhu="yes",
     wudhu_note="Inside each room", separate="yes", items="Prayer mats, telekung", area="Bugis")
@@ -268,7 +263,7 @@ add("Beach Station (Sentosa)", "S", "attraction", "official", "50 Beach View, Si
     where="Basement 1 carpark, near Lot 198.", wudhu="yes", wudhu_note="Small area outside the rooms",
     separate="yes", area="Sentosa")
 add("Singapore Flyer", "S", "attraction", "known", "30 Raffles Avenue, Singapore 039803", "Promenade", 8,
-    where="Small prayer nook within the complex – ask the information counter.", area="Marina Bay")
+    where="Small prayer nook within the complex – ask the information counter.", items="Prayer mats, telekung", area="Marina Bay")
 
 # ---- EAST (Kallang, Geylang, Paya Lebar, Bedok, Tampines, Pasir Ris, Changi)
 add("Kallang Wave Mall (Sports Hub)", "E", "sports", "known", "1 Stadium Place, Singapore 397628", "Stadium", 3,
@@ -278,13 +273,13 @@ add("PLQ Mall (Paya Lebar Quarter)", "E", "mall", "official", "10 Paya Lebar Roa
     where="B1 carpark – from Exit F, take the travelator beside Toast Box / near Atlas Exchange.",
     wudhu="yes", wudhu_note="Reported available", separate="yes", area="Paya Lebar")
 add("Bedok Mall (unofficial)", "E", "mall", "known", "311 New Upper Changi Road, Singapore 467360", "Bedok", 2,
-    where="Level B1 between Xiaomi and Break FixNow, through the door by the toilets. From Exit C, Lobby A lift to B1, turn right.",
+    where="Level B1 between Xiaomi and Break FixNow (near M1, #B1-50), through the door by the toilets. From Exit C, Lobby A lift to B1, turn right.", items="Bring your own mat and telekung",
     wudhu="nearby", wudhu_note="Toilets beside", area="Bedok")
 add("Century Square", "E", "mall", "official", "2 Tampines Central 5, Singapore 529509", "Tampines", 3,
     where="Men: B1 corridor between Go Pizza and Japan Home. Women: Level 2 between Kenny Rogers and Ichiban Boshi.",
     wudhu="yes", separate="yes", hours="10am–10pm", area="Tampines")
 add("Tampines Mall", "E", "mall", "official", "4 Tampines Central 5, Singapore 529510", "Tampines", 2,
-    where="Level 3, near H&M.", wudhu="yes", separate="yes", area="Tampines")
+    where="Level 3, near H&M (Level 4 also reported).", wudhu="yes", separate="yes", area="Tampines")
 add("IKEA Tampines", "E", "mall", "official", "60 Tampines North Drive 2, Singapore 528764", "Tampines", 20,
     where="Dedicated room near the toilets.", wudhu="yes", separate="yes", access="Bus or IKEA shuttle", area="Tampines North")
 add("Downtown East", "E", "attraction", "official", "1 Pasir Ris Close, Singapore 519599", "Pasir Ris", 12,
@@ -320,7 +315,7 @@ add("Jewel – open space on the walkway toward T1", "E", "quiet", "quiet", "78 
 
 # ---- NORTH (Woodlands, Sembawang, Yishun, Mandai, AMK, Bishan, Toa Payoh, Serangoon, Hougang, Sengkang, Punggol)
 add("Causeway Point", "N", "mall", "official", "1 Woodlands Square, Singapore 738099", "Woodlands", 2,
-    where="Level 5, near the service lifts.", wudhu="no", wudhu_note="Take wudhu before coming up", separate="yes", area="Woodlands")
+    where="Level 5, near the service lifts – via the corridor next to Dian Xiao Er.", wudhu="no", wudhu_note="Take wudhu before coming up", separate="yes", area="Woodlands")
 add("Northpoint City", "N", "mall", "official", "930 Yishun Avenue 2, Singapore 769098", "Yishun", 2,
     where="North Wing B1 – corridor between Spectacle Hut and Beauty Language (lift lobby on left), escalator down, turn right.",
     wudhu="nearby", area="Yishun")
@@ -333,7 +328,7 @@ add("Waterway Point (unofficial)", "N", "mall", "known", "83 Punggol Central, Si
 add("Northshore Plaza (unofficial)", "N", "mall", "known", "407 Northshore Drive, Singapore 820407", "Punggol", 15,
     where="Plaza I: Staircase 1 between Levels 2 and 3 (shared, mats and telekung). Plaza II: outdoor staircase, Level 3 (bring your own prayer items).", area="Punggol")
 add("Compass One (unofficial)", "N", "mall", "known", "1 Sengkang Square, Singapore 545078", "Sengkang", 1,
-    where="Level 4, staircase ST09.", notes="A restaurant musollah is also available for patrons.", area="Sengkang")
+    where="Level 4, staircase ST09, near the public library.", notes="A restaurant musollah is also available for patrons.", area="Sengkang")
 add("Hougang Mall (unofficial)", "N", "mall", "known", "90 Hougang Avenue 10, Singapore 538766", "Hougang", 3,
     where="Staircase 3, Level 3, near the toilets and Popular.", wudhu="nearby", area="Hougang")
 add("NEX (unofficial)", "N", "mall", "known", "23 Serangoon Central, Singapore 556083", "Serangoon", 2,
@@ -358,30 +353,27 @@ add("Jurong Point", "W", "mall", "official", "1 Jurong West Central 2, Singapore
 add("IMM", "W", "mall", "official", "2 Jurong East Street 21, Singapore 609601", "Jurong East", 8,
     where="Level 4, Lift Lobby A (carpark area, near staff cafeteria). A key may be needed.", wudhu="yes",
     separate="yes", area="Jurong East")
-add("Westgate", "W", "mall", "official", "3 Gateway Drive, Singapore 608532", "Jurong East", 3,
-    where="Level 4.", area="Jurong East")
+add("Westgate", "W", "mall", "known", "3 Gateway Drive, Singapore 608532", "Jurong East", 3,
+    where="Level 4, staircase ST09 (unofficial).", area="Jurong East")
 add("JTC Summit (Jurong Town Hall)", "W", "building", "official", "8 Jurong Town Hall Road, Singapore 609434", "Jurong East", 6,
     where="Level 4.", wudhu="yes", separate="yes", area="Jurong East")
 add("The Grandstand (Turf City)", "W", "mall", "official", "200 Turf Club Road, Singapore 287994", "Sixth Avenue", 20,
     where="Near the carpark.", wudhu="yes", separate="yes", access="Shuttle or bus recommended", area="Bukit Timah")
 add("Bukit Batok Driving Centre", "W", "institution", "official", "815 Bukit Batok West Avenue 5, Singapore 659085", "Bukit Gombak", 12,
-    where="Level 3.", wudhu="yes", separate="no", area="Bukit Batok")
+    where="Level 3, staircase landing next to the fire hose reel.", wudhu="yes", separate="no", area="Bukit Batok")
 add("Haw Par Technocentre", "W", "building", "known", "401 Commonwealth Drive, Singapore 149598", "Commonwealth", 8,
     where="Level 2, Staircase 4.", wudhu="yes", separate="no", area="Commonwealth")
 add("Cintech I @ Science Park", "W", "building", "official", "73 Science Park Drive, Singapore 118254", "Kent Ridge", 10,
-    where="Level 2.", wudhu="yes", separate="no", area="Science Park")
+    where="Level 2.", wudhu="yes", wudhu_note="Ablution area, slippers provided", separate="no", area="Science Park")
 add("Queensway Shopping Centre", "W", "mall", "known", "1 Queensway, Singapore 149053", "Queenstown", 15,
     where="Level 2, via Staircase D.", wudhu="yes", wudhu_note="Women may prefer nearby toilet", separate="no", area="Queensway")
 add("NUS Bukit Timah Campus", "S", "institution", "official", "469 Bukit Timah Road, Singapore 259756", "Stevens", 10,
     where="Block B, Level 2, next to the Centre for Banking & Finance Law.", items="Bring your own prayer items", area="Bukit Timah", inst="NUS")
-add("National University Hospital (unofficial nook)", "W", "hospital", "known", "5 Lower Kent Ridge Road, Singapore 119074", "Kent Ridge", 3,
-    where="Main building Level 5 – turn right at Ward 56 Lift Lobby 3, where wheelchairs are kept.", wudhu="nearby",
-    wudhu_note="Nearby toilets", items="Sejadah, telekung, stool", area="Kent Ridge")
 add("SUSS – Clementi Campus (Blk A)", "W", "institution", "known", "463 Clementi Road, Singapore 599494", "King Albert Park", 12,
     where="Block A, Level 1, Staircase 24 (other rooms also reported).", wudhu="nearby", wudhu_note="Nearby toilet", separate="yes", items="Slippers, telekung, prayer mats; partition", area="Clementi Road", inst="SUSS")
 add("ITE College West", "W", "institution", "official", "1 Choa Chu Kang Grove, Singapore 688236", "Choa Chu Kang", 12,
     where="Blocks 1 & 2, Level 1.", wudhu="yes", wudhu_note="Men: hose; women: toilets", separate="yes", area="Choa Chu Kang", inst="ITE")
-add("Al-Azhar Restaurant", "W", "building", "known", "11 Cheong Chin Nam Road, Singapore 599736", "Beauty World", 3,
+add("Al-Azhar Restaurant", "W", "restaurant", "known", "11 Cheong Chin Nam Road, Singapore 599736", "Beauty World", 3,
     where="Upstairs – ask the staff.", wudhu="yes", separate="no", notes="Restaurant musollah – courtesy to patrons.", area="Beauty World")
 add("Ghim Moh void-deck musollah", "W", "quiet", "known", "Block 2 Ghim Moh Road, Singapore 270002", "Buona Vista", 10,
     where="Block 2 void deck – community surau since 1978.", wudhu="yes", wudhu_note="Wudhu hose", items="Prayer mats, telekung", area="Ghim Moh")
@@ -442,11 +434,6 @@ campus("NTU", "NTU SPMS – beside LT1", "W", "21 Nanyang Link, Singapore 637371
        "School of Physical & Mathematical Sciences: find SPMS-LT1 – prayer room just to its right.",
        badge="official", wudhu="nearby", wudhu_note="Toilet at the entrance; slippers provided", separate="no",
        items="Prayer mats, telekung, songkok", access="Bus 179/199 or campus shuttle from Boon Lay", area="NTU")
-campus("NTU", "NIE (National Institute of Education)", "W", "1 Nanyang Walk, Singapore 637616", "Boon Lay", None,
-       "NIE campus musollah – ask NIE security for the current room.", badge="official", wudhu="yes",
-       wudhu_note="Beside the musollah, separate for men and women", separate="yes",
-       access="Bus 179/199 or campus shuttle from Boon Lay", area="NTU")
-
 # Singapore Polytechnic – Dover
 SP = "500 Dover Road, Singapore 139651"
 for nm, wh in [("SP – Block T21", "Basement 1, within view of the basement study corner."),
@@ -468,7 +455,6 @@ for nm, wh, extra in [
     ("TP – IIT Blk 3", "Levels 6 and 8.", {}),
     ("TP – Design Blk 28A", "Inside the staircase area (Level 5; also reported Level 8). Prayer mats, qibla direction and prayer times.", {}),
     ("TP – Admin Wings (Lobby C / Lobby D)", "East Wing Lobby C, Level 1.5 and West Wing Lobby D, Level 1.5 (Muslimin).", {}),
-    ("TP – other rooms", "Also reported: Health Sciences L5, Business L2, Sports & Arts Centre.", {}),
 ]:
     campus("TP", nm, "E", TPA, "Tampines East", 15, wh, area="Temasek Polytechnic", **extra)
 
@@ -518,33 +504,21 @@ campus("SIT", "SIT@Dover", "W", "10 Dover Drive, Singapore 138683", "Dover", 5,
 
 
 # ---------------------------------------------------------------- ADDITIONS from user's list (v1.1.1)
-add("Deen Dunya @ Haji Lane", "S", "building", "known", "Haji Lane, Kampong Glam, Singapore", "Bugis", 5,
-    where="Level 2 – small prayer space with mats.", items="Prayer mats", notes="Shop prayer space popular with Kampong Glam visitors.", area="Kampong Glam")
 add("Fave on Orchard @ Concorde Hotel", "S", "hotel", "official", "100 Orchard Road, Singapore 238840", "Somerset", 6,
     where="Dedicated musollah inside the retail podium.", wudhu="yes", wudhu_note="Inside", items="Prayer mats, telekung", area="Orchard")
 add("Anson House", "S", "building", "known", "72 Anson Road, Singapore 079911", "Tanjong Pagar", 4,
     where="Level 4 carpark musollah.", notes="CBD office building.", area="Tanjong Pagar")
-add("Thomson Medical Centre", "S", "hospital", "official", "339 Thomson Road, Singapore 307677", "Novena", 10,
-    where="Musollah within the hospital – ask staff for directions.", notes="For hospital users.", area="Novena")
-add("Gleneagles Hospital", "S", "hospital", "official", "6A Napier Road, Singapore 258500", "Napier", 3,
-    where="Musollah within the hospital – ask staff for directions.", notes="For hospital users.", area="Tanglin")
-add("MSF Building (former MCYS)", "S", "building", "known", "512 Thomson Road, Singapore 298136", "Novena", 12,
-    where="Musollah in the MSF / SLF building.", notes="Government office – visitor access may be limited.", area="Thomson")
-add("Ministry of Home Affairs (New Phoenix Park)", "S", "building", "known", "28 Irrawaddy Road, Singapore 329560", "Novena", 8,
-    where="Musollah within the building.", notes="Government office – visitor access may be limited.", area="Novena")
 add("Islamic Centre Jamiyah", "E", "mosque", "official", "31 Lorong 12 Geylang, Singapore 399006", "Kallang", 8,
     where="Prayer hall (mosque) on Level 2 of the Jamiyah headquarters.", wudhu="yes", wudhu_note="Wudhu amenities",
     separate="yes", notes="Independent of MUIS. Air-conditioned, segregated.", area="Geylang")
 add("Darul Arqam (Muslim Converts' Association)", "E", "building", "official", "32 Onan Road, The Galaxy, Singapore 424484", "Paya Lebar", 15,
-    where="Level 2 prayer space – amenities provided.", notes="Community organisation – check public access.", area="Joo Chiat")
+    where="Level 2 musollah – amenities provided.", wudhu="yes", separate="yes", notes="Community organisation – check public access.", area="Joo Chiat")
 add("ESR BizPark @ Chai Chee", "E", "building", "known", "750 Chai Chee Road, Singapore 469000", "Bedok", 15,
     where="Level 8 musollah.", notes="Office building.", area="Chai Chee")
 add("Jewel Changi Airport – reported prayer spaces", "E", "airport", "known", "78 Airport Boulevard, Jewel Changi Airport, Singapore 819666", "Changi Airport", 3,
-    where="Reported at Level 4 and Basement 5 (mats provided).", wudhu="nearby", wudhu_note="Use nearest toilet",
+    where="Reported at Level 3 near the Canopy Park entrance, Level 4 and Basement 5 (mats provided).", wudhu="nearby", wudhu_note="Use nearest toilet",
     notes="Reported by a community directory, but Jewel's official FAQ says it has no prayer room – please confirm on site.", area="Jewel")
-add("SPH News Centre", "N", "building", "known", "1000 Toa Payoh North, Singapore 318994", "Toa Payoh", 15,
-    where="Musollah at the News Centre.", notes="Office – staff access likely required.", area="Toa Payoh")
-add("Mr Teh Tarik Eating House (AMK 608)", "N", "building", "known", "608 Ang Mo Kio Avenue 5, Singapore 560608", "Ang Mo Kio", 10,
+add("Mr Teh Tarik Eating House (AMK 608)", "N", "restaurant", "known", "608 Ang Mo Kio Avenue 5, Singapore 560608", "Ang Mo Kio", 10,
     where="Eatery prayer space – confirm with staff.", notes="Halal eatery – courtesy to patrons.", area="Ang Mo Kio")
 add("Mandai Wildlife WEST – basement by taxi stand", "N", "attraction", "official", "20 Mandai Lake Road, Singapore 729825", "Khatib", None,
     where="Basement public area, by the taxi stand – second prayer space at the hub (no park ticket needed).",
@@ -555,40 +529,69 @@ add("Mapletree Business City (20 Pasir Panjang Road)", "W", "building", "known",
     where="Basement carpark musollah.", notes="Reported as 'Mapletree @ 20 East' – confirm the tower on site.", area="Pasir Panjang")
 add("German Centre", "W", "building", "official", "25 International Business Park, Singapore 609916", "Jurong East", 15,
     where="Level 2, East Wing.", wudhu="yes", separate="yes", items="Prayer mats", area="International Business Park")
-add("Science Centre Singapore", "W", "attraction", "known", "15 Science Centre Road, Singapore 609081", "Jurong East", 10,
-    where="Musollah within the attraction – ask staff for the current location.", area="Jurong East")
-add("555 Halal Thai (Gallop Kranji)", "W", "building", "known", "10 Neo Tiew Lane 2, Singapore 718813", "Kranji", None,
-    where="Restaurant prayer space – confirm with staff.", access="Car or bus recommended",
-    notes="The operating company's registration was struck off in Nov 2025 – the restaurant may have closed. Check before going.", area="Kranji")
-add("SIM Management House (Namly Avenue)", "W", "institution", "known", "41 Namly Avenue, Singapore 267616", "Sixth Avenue", 8,
-    where="Musollah at the management campus (a Level 6 staircase musollah is also reported at this address).",
-    notes="Campus access may be restricted.", area="Bukit Timah")
 add("National Junior College", "W", "institution", "known", "37 Hillcrest Road, Singapore 288913", "Sixth Avenue", 12,
     where="Shared CCA storeroom under the canteen: from the side gate go up the stairs toward the canteen, turn right before it and walk up – of 3 rooms and a door, the musollah is the room on the right.",
     wudhu="nearby", wudhu_note="Toilets one floor below, next to the gym", items="Slippers, prayer mats",
     notes="School campus – access may be restricted.", area="Bukit Timah")
 
-# ---------------------------------------------------------------- HOSPITALS (v1.2.0)
-# Major hospitals. Most have a prayer room or multi-faith room, but the exact location
-# has not been verified on site yet – the card tells visitors to ask the information counter.
-HOSP = "Prayer room location not yet verified – please ask the hospital's information counter."
-def hospital(name, zone, address, mrt, walk, area, access=""):
-    add(name, zone, "hospital", "known", address, mrt, walk,
-        where="Prayer room inside the hospital – ask the information counter or security for directions.",
-        notes=HOSP, access=access, area=area)
 
-hospital("Singapore General Hospital", "S", "Outram Road, Singapore 169608", "Outram Park", 5, "Outram")
-hospital("Tan Tock Seng Hospital", "S", "11 Jalan Tan Tock Seng, Singapore 308433", "Novena", 3, "Novena")
-hospital("KK Women's and Children's Hospital", "S", "100 Bukit Timah Road, Singapore 229899", "Little India", 5, "Little India")
-hospital("Raffles Hospital", "S", "585 North Bridge Road, Singapore 188770", "Bugis", 3, "Bugis")
-hospital("Mount Elizabeth Hospital (Orchard)", "S", "3 Mount Elizabeth, Singapore 228510", "Orchard", 8, "Orchard")
-hospital("Farrer Park Hospital", "S", "1 Farrer Park Station Road, Singapore 217562", "Farrer Park", 2, "Farrer Park")
-hospital("Changi General Hospital", "E", "2 Simei Street 3, Singapore 529889", "Simei", 5, "Simei")
-hospital("Parkway East Hospital", "E", "321 Joo Chiat Place, Singapore 427990", "Eunos", 15, "Joo Chiat")
-hospital("Khoo Teck Puat Hospital", "N", "90 Yishun Central, Singapore 768828", "Yishun", 8, "Yishun")
-hospital("Sengkang General Hospital", "N", "110 Sengkang East Way, Singapore 544886", "Sengkang", 10, "Sengkang")
-hospital("Ng Teng Fong General Hospital", "W", "1 Jurong East Street 21, Singapore 609606", "Jurong East", 8, "Jurong East")
-hospital("Alexandra Hospital", "W", "378 Alexandra Road, Singapore 159964", "Queenstown", 12, "Alexandra")
+# ---------------------------------------------------------------- v2.0.0 additions (GenScan list)
+add("Clarke Quay Central", "S", "mall", "known", "6 Eu Tong Sen Street, Singapore 059817", "Clarke Quay", 2,
+    where="Level 3, near the cinema – use the lifts near the main entrance.", area="Clarke Quay")
+add("ION Orchard", "S", "mall", "known", "2 Orchard Turn, Singapore 238801", "Orchard", 2,
+    where="Basement 4 prayer room, near Orchard MRT.", area="Orchard")
+add("Liat Towers", "S", "mall", "known", "541 Orchard Road, Singapore 238880", "Orchard", 5,
+    where="Staircase landing in the carpark.", area="Orchard")
+add("National Gallery Singapore", "S", "attraction", "official", "1 St Andrew's Road, Singapore 178957", "City Hall", 5,
+    where="Prayer room via the Guest Services Lounge, Level 1 – ask Guest Services.", area="City Hall")
+add("Fusionopolis – Connexis North Tower", "W", "building", "known", "1 Fusionopolis Way, Singapore 138632", "one-north", 3,
+    where="Level 3 musollah, Connexis North Tower.", area="one-north")
+add("East Village Mall", "E", "mall", "known", "430 Upper Changi Road, Singapore 487048", "Tanah Merah", 12,
+    where="Level 1, near the lift lobby.", area="Simpang Bedok")
+add("Eastpoint Mall", "E", "mall", "known", "3 Simei Street 6, Singapore 528833", "Simei", 2,
+    where="Level 4, near the cinema.", area="Simei")
+add("Parkway Parade (unofficial)", "E", "mall", "known", "80 Marine Parade Road, Singapore 449269", "Marine Parade", 2,
+    where="Two unofficial areas: Level 3 Staircase F and Level 1 Staircase D.", area="Marine Parade")
+add("City Plaza", "E", "mall", "known", "810 Geylang Road, Singapore 409286", "Paya Lebar", 8,
+    where="Level 4, beside Iris Wedding.", notes="Patrons only.", area="Geylang")
+add("National Stadium – Gates 18/19 corner", "E", "sports", "quiet", "1 Stadium Drive, Singapore 397629", "Stadium", 5,
+    where="Discreet corner between Gates 18 and 19.", items="Bring your own mat and telekung", notes=QUIET, area="Kallang")
+add("Changi Cargo Megaplex 1", "E", "building", "known", "1 Cargo Avenue, Singapore 819454", "Changi Airport", None,
+    where="Level 5 musollah.", access="Bus to Changi Airfreight Centre", notes="Cargo complex – mainly for staff and visitors on business.", area="Changi Airfreight Centre")
+add("Bukit Panjang Plaza", "W", "mall", "known", "1 Jelebu Road, Singapore 677743", "Bukit Panjang", 2,
+    where="Level 2, near NTUC FairPrice – take the lift from the main atrium.", area="Bukit Panjang")
+
+# ---------------------------------------------------------------- RESTAURANTS (v2.0.0)
+EAT = "For restaurant patrons – please buy something or ask the staff before using the musollah."
+def eatery(name, zone, address, mrt, walk, where, separate="unknown", items="", notes=EAT, access="", area="", wudhu="unknown", wudhu_note=""):
+    add(name, zone, "restaurant", "known", address, mrt, walk, where=where, separate=separate, items=items,
+        notes=notes, access=access, area=area, wudhu=wudhu, wudhu_note=wudhu_note)
+
+eatery("Deen Dunya @ Haji Lane", "S", "64 Haji Lane, Singapore 189241", "Bugis", 5,
+       "Level 2 musollah.", items="Prayer mats, telekung", area="Kampong Glam")
+eatery("Pu3 Restaurant", "S", "111 Somerset Road, Singapore", "Somerset", 5,
+       "Shared musollah behind the white curtains, on the left of the counter.",
+       notes="Open to the public – no purchase required.", area="Somerset")
+eatery("Dhia.sg", "S", "11 Bussorah Street, Singapore", "Bugis", 7, "Shared musollah.", area="Kampong Glam")
+eatery("Royz et Vous (Sultan Gate)", "S", "37 Sultan Gate, Singapore", "Bugis", 8, "In-house musollah at the Sultan Gate outlet.", area="Kampong Glam")
+eatery("Yi Zun Noodle @ Joo Chiat", "E", "57 Joo Chiat Road, Singapore", "Paya Lebar", 10, "Shared musollah.", area="Joo Chiat")
+eatery("Briyani Bagus @ Changi Village", "E", "Block 5 Changi Village Road, Singapore 509926", "Pasir Ris", None,
+       "Musollah at the restaurant.", access="Bus 2, 29 or 59 to Changi Village", area="Changi Village")
+eatery("Tang Tea House @ Changi Village", "E", "51 Changi Village Road, Singapore 499172", "Pasir Ris", None,
+       "Musollah for patrons – nearest option to Changi Point Ferry Terminal.", access="Bus 2, 29 or 59 to Changi Village", area="Changi Village")
+eatery("Cafeela Roti Prata & Seafood", "N", "256A Jalan Kayu, Singapore 799481", "Sengkang", None,
+       "Level 2 shared room with mats.", items="Prayer mats", access="Bus from Sengkang", area="Jalan Kayu")
+eatery("Tang Tea House @ Jalan Kayu", "N", "246 Jalan Kayu, Singapore", "Sengkang", None,
+       "Level 1 musollah.", wudhu="nearby", wudhu_note="Ablution area down the corridor", access="Bus from Sengkang", area="Jalan Kayu")
+eatery("Habib Family Restaurant (Bukit Batok)", "W", "21 Bukit Batok Crescent, Singapore", "Bukit Batok", 15,
+       "Level 2 shared musollah above the restaurant – fits about 10 people.", area="Bukit Batok")
+eatery("Dad's Corner @ Civil Service Club Bukit Batok", "W", "91 Bukit Batok West Avenue 2, Singapore 659206", "Bukit Batok", 10,
+       "Shared musollah.", area="Bukit Batok")
+eatery("De Restro / De Riya / De Hall", "W", "2 Bukit Batok West Avenue 7, Singapore", "Bukit Batok", 15,
+       "Separate musollahs for men and women – for restaurant and ballroom patrons.", separate="yes", area="Bukit Batok")
+eatery("555 Halal Thai (Gallop Kranji)", "W", "10 Neo Tiew Lane 2, Singapore 718813", "Kranji", None,
+       "Separate musollahs for male and female patrons.", separate="yes", access="Car or bus recommended",
+       notes=EAT + " The operating company's registration was struck off in Nov 2025 – the restaurant may have closed. Check before going.", area="Kranji")
 
 # ---------------------------------------------------------------- write
 zone_order = {"S": 0, "E": 1, "N": 2, "W": 3}
@@ -601,7 +604,7 @@ for i, p in enumerate(places, 1):
 out = os.path.join(ROOT, "public", "data")
 stations = {k: {"lat": v[0], "lng": v[1], "zone": v[2]} for k, v in STATIONS.items()}
 with open(os.path.join(out, "places.json"), "w", encoding="utf-8") as f:
-    json.dump({"version": "1.2.0", "updated": "2026-12-11", "places": places, "stations": stations},
+    json.dump({"version": "2.0.0", "updated": "2026-12-12", "places": places, "stations": stations},
               f, ensure_ascii=False, indent=1)
 fields = ["id", "name", "zone", "sub", "badge", "area", "address", "postal", "where", "wudhu", "wudhuNote",
           "separate", "items", "mrt", "walk", "access", "hours", "notes", "lat", "lng", "inst", "source"]

@@ -1,4 +1,4 @@
-/* Musollah v1.2.0 – Developed by MohdRiduan */
+/* Musollah v2.0.0 – Developed by MohdRiduan */
 (() => {
   "use strict";
   const ADMIN = "rid.learn@gmail.com";
@@ -18,7 +18,7 @@
     ["building", "Famous buildings", "🏢"],
     ["hotel", "Hotels & convention", "🏨"],
     ["institution", "Institutions", "🎓"],
-    ["hospital", "Hospitals", "🏥"],
+    ["restaurant", "Restaurants", "🍽️"],
     ["sports", "Sports places", "⚽"],
     ["quiet", "Quiet corners", "📍"],
   ];
@@ -207,10 +207,10 @@
     history.replaceState(null, "", "#places-of-interest");
     show(true); render();
   }
-  function openHosp() {
-    state.mode = "hosp"; state.zone = null; state.near = null; state.q = ""; state.sub = "all";
+  function openRest() {
+    state.mode = "rest"; state.zone = null; state.near = null; state.q = ""; state.sub = "all";
     $("#search").value = "";
-    history.replaceState(null, "", "#hospitals");
+    history.replaceState(null, "", "#restaurants");
     show(true); render();
   }
 
@@ -250,7 +250,7 @@
     if (state.zone) set = set.filter(p => p.zone === state.zone);
     if (state.mode === "inst") set = set.filter(p => p.sub === "institution");
     if (state.mode === "poi") set = set.filter(p => POI_SUBS.includes(p.sub));
-    if (state.mode === "hosp") set = set.filter(p => p.sub === "hospital");
+    if (state.mode === "rest") set = set.filter(p => p.sub === "restaurant");
     if (state.q) {
       const q = state.q.toLowerCase();
       set = set.filter(p => [p.name, p.area, p.mrt, p.address, p.where, SUB_NAME[p.sub]].join(" ").toLowerCase().includes(q));
@@ -266,7 +266,7 @@
     let title, sub;
     if (state.mode === "inst") return renderInst();
     if (state.mode === "poi") { title = "Places of Interest"; sub = "Airport, attractions, hotels & convention centres, sports places, famous buildings and quiet corners across Singapore."; }
-    else if (state.mode === "hosp") { title = "Hospitals"; sub = "Prayer rooms in public and private hospitals. Many locations are not yet verified – ask the information counter, and please keep the space quiet for patients and families."; }
+    else if (state.mode === "rest") { title = "Restaurants"; sub = "Halal eateries with a musollah. Most are for patrons – buy something or ask the staff first."; }
     else if (state.near) {
       const n = state.near;
       title = `Near ${esc(n.code)}`;
@@ -281,7 +281,7 @@
     const set = baseSet();
     const cnt = countBy(set, p => p.sub);
     const stationsInSet = new Set(set.map(p => p.mrt)).size;
-    $("#subChips").innerHTML = (state.near || state.mode === "hosp") ? "" : SUBS.map(([k, label, ic]) => {
+    $("#subChips").innerHTML = (state.near || state.mode === "rest") ? "" : SUBS.map(([k, label, ic]) => {
       if (state.mode === "poi" && k === "station") return "";
       const n = k === "all" ? set.length : k === "station" ? stationsInSet : (cnt[k] || 0);
       if (k !== "all" && !n) return "";
@@ -297,11 +297,11 @@
       const c = state.near.code;
       items = set.map(p => ({ p, d: p.postal === c ? 0 : dist(state.near, p) })).sort((a, b) => a.d - b.d).slice(0, 20)
         .map(({ p, d }) => Object.assign({}, p, { _d: d, _same: p.postal === c }));
-    } else if (state.mode === "hosp") {
+    } else if (state.mode === "rest") {
       const zo = { S: 0, E: 1, N: 2, W: 3 };
       items = [...items].sort((a, b) => (zo[a.zone] - zo[b.zone]) || a.name.localeCompare(b.name));
     } else {
-      const order = { mosque: 0, mall: 1, airport: 2, attraction: 3, building: 4, hotel: 5, institution: 6, hospital: 7, sports: 8, quiet: 9 };
+      const order = { mosque: 0, mall: 1, airport: 2, attraction: 3, building: 4, hotel: 5, institution: 6, restaurant: 7, sports: 8, quiet: 9 };
       items = [...items].sort((a, b) => (order[a.sub] - order[b.sub]) || a.name.localeCompare(b.name));
     }
     list.innerHTML = items.length ? items.map(card).join("") : `<p class="empty">No places match these filters yet. Know one? Tap “＋ Add a spot”.</p>`;
@@ -371,7 +371,7 @@
       ${p.hours ? `<div class="row"><span class="ic">🕰️</span><span>${esc(p.hours)}</span></div>` : ""}
       <div class="row addr"><span class="ic">📍</span><span>${esc(p.address)}</span></div>
       ${p.notes ? `<div class="note ${p.badge === "quiet" ? "quiet" : ""}">${esc(p.notes)}</div>` : ""}
-      ${p.badge !== "official" && p.sub !== "hospital" && !/obstruct|walkways/i.test(p.notes || "") ? `<div class="note quiet">Not a designated prayer place – please respect the space and don't obstruct others.</div>` : ""}
+      ${p.badge !== "official" && p.sub !== "restaurant" && !/obstruct|walkways/i.test(p.notes || "") ? `<div class="note quiet">Not a designated prayer place – please respect the space and don't obstruct others.</div>` : ""}
       <div class="actions"><a class="go" href="${walkDir}" target="_blank" rel="noopener">Walk there</a><a href="${maps}" target="_blank" rel="noopener">Map & photos</a><a href="${rep}">Report change</a></div>
     </article>`;
   }
@@ -413,7 +413,7 @@
     $("#postal").addEventListener("input", e => { e.target.value = e.target.value.replace(/\D/g, "").slice(0, 6); $("#postalMsg").textContent = ""; });
     $("#instBtn").onclick = () => openInst();
     $("#poiBtn").onclick = openPoi;
-    $("#hospBtn").onclick = openHosp;
+    $("#restBtn").onclick = openRest;
     ["fWudhu", "fSep", "fBadge"].forEach(id => $("#" + id).onchange = render);
     let tmr;
     $("#search").oninput = e => {
@@ -441,7 +441,7 @@
     const h = location.hash.slice(1).toLowerCase();
     if (h === "institutions") return openInst();
     if (h === "places-of-interest") return openPoi();
-    if (h === "hospitals") return openHosp();
+    if (h === "restaurants") return openRest();
     const m = h.match(/^postal-(\d{6})$/);
     if (m) { $("#postal").value = m[1]; return postalSearch(); }
     const z = Object.keys(ZONES).find(k => ZONES[k].name.toLowerCase() === h);
