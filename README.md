@@ -6,12 +6,14 @@ Live: https://musollah.listedin.org · No login required.
 
 ## What's inside
 
-- **232 places (v1.1.1):** 72 mosques (MUIS directory, Masjid Temenggong Daeng Ibrahim, Islamic Centre Jamiyah), 155 prayer rooms and 5 quiet corners
-- **Shortcuts:** 🎓 Institutions (NUS, NTU, SUSS, SIT, SUTD, SP, TP, NYP, NP, RP + others) and 🎡 Places of Interest
-- **Sub-groups per zone:** Mosques, Malls, Train stations, Airport, Attractions, Famous buildings, Hotels & convention, Institutions, Sports places, Quiet corners
+- **244 places (v1.2.0):** 72 mosques (MUIS directory, Masjid Temenggong Daeng Ibrahim, Islamic Centre Jamiyah), 16 hospitals, prayer rooms and 5 quiet corners
+- **Shortcuts:** 🎓 Institutions (NUS, NTU, SUSS, SIT, SUTD, SP, TP, NYP, NP, RP + others), 🎡 Places of Interest and 🏥 Hospitals
+- **Sub-groups per zone:** Mosques, Malls, Train stations, Airport, Attractions, Famous buildings, Hotels & convention, Institutions, Hospitals, Sports places, Quiet corners
 - **Each card:** where to find it (level, landmark, direction), wudhu availability, separate men/women, items provided, nearest MRT and estimated walk, address, walking directions and a map/photos link
 - **Trust labels:** 🟢 Official · 🟡 Known corner · 🔵 Quiet corner (unofficial)
-- **Near me:** sorts by distance using your location (stays on your device)
+- **Postal code search:** type a 6-digit Singapore postal code to list the 20 closest places. Uses a built-in postal sector table (first 2 digits → area), so no location access is needed and distances are approximate. An exact match on a listed place's postal code shows it first. A 📍 pin marks the searched area on the map.
+- **Live map:** the 4 zones light up one by one every second, anti-clockwise (South → East → North → West)
+- **Ka‘aba stats (top right):** great-circle distance from Singapore to the Ka‘aba in Mecca (~7,269 km) and the Qibla bearing (293°, WNW) with a compass needle
 - **Add a spot / Report change:** opens a pre-filled email to the admin for checking
 
 ## Data
@@ -34,10 +36,11 @@ Static site on Cloudflare Workers (assets only). `wrangler.toml` points at `./pu
 ---
 ## Changelog
 
+- **1.2.0** – Postal code search replaces Near me (no location access needed); zones on the map light up in turn, anti-clockwise; Ka‘aba distance and Qibla bearing in the header; new 🏥 Hospitals category – 4 moved from Institutions and 12 major hospitals added (prayer room locations not yet verified)
 - **1.1.1** – 21 more places from a community list (hospitals, offices, Mandai WEST basement, German Centre, Science Centre, Jamiyah, Darul Arqam and more); extra details on 12 existing entries
 - **1.1.0** – Institutions and Places of Interest shortcuts; 50 campus prayer spaces; Changi T1 Viewing Mall quiet corner; dhikr verse (Ar-Ra'd 13:28); disclaimer for informal places
 - **1.0.0** – First release: 161 places by zone
 
 > Informal places are not designated prayer places – they are simply quiet corners. As Muslims, we should respect public spaces and not obstruct or inconvenience others.
 
-Musollah v1.1.1 · Developed by MohdRiduan
+Musollah v1.2.0 · Developed by MohdRiduan

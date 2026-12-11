@@ -23,17 +23,32 @@
       <p class="tag">Prayer places across Singapore</p>
     </div>
   </div>
-  <button class="ghost" id="suggestBtn" type="button">＋ Add a spot</button>
+  <div class="topRight">
+    <div class="kaaba" id="kaaba" title="Great-circle distance and Qibla bearing from central Singapore">
+      <svg class="qarrow" id="qArrow" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" class="qring"/><text x="20" y="7.5" class="qn">N</text><g id="qNeedle"><path class="qneedle" d="M20 6.5 24.5 21h-9z"/></g><circle cx="20" cy="20" r="2.4" class="qhub"/></svg>
+      <div class="kTxt">
+        <span class="kLbl">🕋 Ka‘aba, Mecca</span>
+        <b id="kKm">–</b>
+        <span class="kDir" id="kDir">–</span>
+      </div>
+    </div>
+    <button class="ghost" id="suggestBtn" type="button" aria-label="Add a spot">＋<span class="lbl"> Add a spot</span></button>
+  </div>
 </header>
 
 <main id="app">
   <div class="searchRow">
     <input id="search" type="search" placeholder="Search a place, area or MRT…" autocomplete="off" aria-label="Search">
-    <button class="primary" id="nearBtn" type="button">◎ Near me</button>
+    <form class="postal" id="postalForm" autocomplete="off">
+      <input id="postal" inputmode="numeric" maxlength="6" placeholder="Postal code" aria-label="Singapore postal code (6 digits)">
+      <button class="primary" type="submit">📮 Find</button>
+    </form>
   </div>
+  <p class="postalMsg" id="postalMsg" role="status"></p>
   <div class="shortcuts">
     <button class="shortcut" id="instBtn" type="button"><span class="sIc">🎓</span><span><b>Institutions</b><small>Universities · Polys · Campuses</small></span></button>
     <button class="shortcut" id="poiBtn" type="button"><span class="sIc">🎡</span><span><b>Places of Interest</b><small>Airport · Attractions · Hotels · Sports</small></span></button>
+    <button class="shortcut" id="hospBtn" type="button"><span class="sIc">🏥</span><span><b>Hospitals</b><small>Public &amp; private hospitals</small></span></button>
   </div>
   <section class="hero" id="home">
     <p class="ayah">“…and the places of prayer are for Allah.” <span>— Al-Jinn 72:18</span></p>
@@ -42,7 +57,7 @@
 
     <figure class="mapWrap">
       <svg id="map" viewBox="0 0 400 240" role="img" aria-label="Singapore map divided into North, South, East and West zones"></svg>
-      <figcaption>Tap a zone to explore. Dots show listed places (approximate).</figcaption>
+      <figcaption>Tap a zone to explore. Dots show listed places (approximate). 📍 = your last postal code search.</figcaption>
     </figure>
 
     <div class="zoneCards" id="zoneCards"></div>
@@ -77,9 +92,9 @@
 
 <footer class="foot">
   <div class="disclaimer"><strong>Disclaimer:</strong> Informal places listed here (🔵 quiet corners and some 🟡 known corners) are not designated prayer places – they are simply quiet corners. As Muslims, we should respect public spaces and not obstruct or inconvenience others.</div>
-  <p><strong>Qibla from Singapore:</strong> about 293° (west-north-west).</p>
-  <p class="muted">Walking times and map dots are estimates from the nearest MRT/LRT station. Prayer rooms can move or close — please confirm on site. Mosque data: MUIS Mosque Directory. Musollah data: community directories (MusollahSG, HHWT, TheSmartLocal and others), checked Dec 2026.</p>
-  <p class="credit">Musollah v1.1.1 · Developed by MohdRiduan</p>
+  <p id="qiblaFoot"><strong>Qibla from Singapore:</strong> about 293° (west-north-west).</p>
+  <p class="muted">Walking times and map dots are estimates from the nearest MRT/LRT station. Postal code search uses the postal sector (first 2 digits), so distances are approximate. Prayer rooms can move or close — please confirm on site. Mosque data: MUIS Mosque Directory. Musollah data: community directories (MusollahSG, HHWT, TheSmartLocal and others), checked Dec 2026.</p>
+  <p class="credit">Musollah v1.2.0 · Developed by MohdRiduan</p>
 </footer>
 
 <dialog id="suggest">

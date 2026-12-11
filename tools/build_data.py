@@ -18,14 +18,14 @@ STATIONS = {
  "Chinatown": (1.2844, 103.8440, "S"), "Clarke Quay": (1.2886, 103.8465, "S"), "Havelock": (1.2886, 103.8340, "S"),
  "Outram Park": (1.2803, 103.8395, "S"), "Newton": (1.3127, 103.8380, "S"), "Novena": (1.3204, 103.8438, "S"),
  "Stevens": (1.3200, 103.8260, "S"), "HarbourFront": (1.2653, 103.8220, "S"), "Telok Blangah": (1.2707, 103.8097, "S"),
- "Redhill": (1.2896, 103.8168, "S"), "Fort Canning": (1.2920, 103.8443, "S"),
+ "Redhill": (1.2896, 103.8168, "S"), "Fort Canning": (1.2920, 103.8443, "S"), "Little India": (1.3066, 103.8494, "S"),
  "Resorts World (Sentosa Express)": (1.2560, 103.8200, "S"), "Beach (Sentosa Express)": (1.2509, 103.8270, "S"),
  # East
  "Kallang": (1.3115, 103.8714, "E"), "Stadium": (1.3029, 103.8753, "E"), "Paya Lebar": (1.3176, 103.8927, "E"),
  "Eunos": (1.3198, 103.9030, "E"), "Kembangan": (1.3210, 103.9130, "E"), "Bedok": (1.3240, 103.9300, "E"),
  "Bedok Reservoir": (1.3365, 103.9321, "E"), "Tampines": (1.3540, 103.9453, "E"), "Tampines East": (1.3562, 103.9554, "E"),
  "Pasir Ris": (1.3730, 103.9493, "E"), "Expo": (1.3350, 103.9614, "E"), "Upper Changi": (1.3417, 103.9613, "E"),
- "Mattar": (1.3268, 103.8830, "E"), "Marine Terrace": (1.3065, 103.9150, "E"), "Changi Airport": (1.3573, 103.9886, "E"),
+ "Mattar": (1.3268, 103.8830, "E"), "Simei": (1.3432, 103.9533, "E"), "Marine Terrace": (1.3065, 103.9150, "E"), "Changi Airport": (1.3573, 103.9886, "E"),
  # North
  "Woodlands": (1.4370, 103.7865, "N"), "Admiralty": (1.4406, 103.8009, "N"), "Sembawang": (1.4491, 103.8200, "N"),
  "Yishun": (1.4295, 103.8350, "N"), "Khatib": (1.4173, 103.8329, "N"), "Ang Mo Kio": (1.3700, 103.8495, "N"),
@@ -177,7 +177,7 @@ add("Orchard Hotel", "S", "hotel", "official", "442 Orchard Road, Singapore 2388
 add("Grand Hyatt Singapore", "S", "hotel", "official", "10 Scotts Road, Singapore 228211", "Orchard", 5,
     where="Gender-segregated prayer rooms (reported at Level 1 carpark). Ask the concierge.", wudhu="yes",
     wudhu_note="Dedicated ablution areas", separate="yes", items="Prayer mats, shoe racks, chairs", area="Orchard")
-add("Mount Elizabeth Novena Hospital", "S", "institution", "official", "38 Irrawaddy Road, Singapore 329563", "Novena", 8,
+add("Mount Elizabeth Novena Hospital", "S", "hospital", "official", "38 Irrawaddy Road, Singapore 329563", "Novena", 8,
     where="Level 1, near 7-Eleven.", wudhu="yes", wudhu_note="Inside", notes="Signage reportedly limits use to inpatients – ask staff.", area="Novena")
 add("Raffles City / Swissôtel The Stamford", "S", "mall", "official", "252 North Bridge Road, Singapore 179103", "City Hall", 2,
     where="Two rooms on Level 2, near MANGO and the Swissôtel entrance (escalator from mall or hotel lobby).",
@@ -374,7 +374,7 @@ add("Queensway Shopping Centre", "W", "mall", "known", "1 Queensway, Singapore 1
     where="Level 2, via Staircase D.", wudhu="yes", wudhu_note="Women may prefer nearby toilet", separate="no", area="Queensway")
 add("NUS Bukit Timah Campus", "S", "institution", "official", "469 Bukit Timah Road, Singapore 259756", "Stevens", 10,
     where="Block B, Level 2, next to the Centre for Banking & Finance Law.", items="Bring your own prayer items", area="Bukit Timah", inst="NUS")
-add("National University Hospital (unofficial nook)", "W", "institution", "known", "5 Lower Kent Ridge Road, Singapore 119074", "Kent Ridge", 3,
+add("National University Hospital (unofficial nook)", "W", "hospital", "known", "5 Lower Kent Ridge Road, Singapore 119074", "Kent Ridge", 3,
     where="Main building Level 5 – turn right at Ward 56 Lift Lobby 3, where wheelchairs are kept.", wudhu="nearby",
     wudhu_note="Nearby toilets", items="Sejadah, telekung, stool", area="Kent Ridge")
 add("SUSS – Clementi Campus (Blk A)", "W", "institution", "known", "463 Clementi Road, Singapore 599494", "King Albert Park", 12,
@@ -524,9 +524,9 @@ add("Fave on Orchard @ Concorde Hotel", "S", "hotel", "official", "100 Orchard R
     where="Dedicated musollah inside the retail podium.", wudhu="yes", wudhu_note="Inside", items="Prayer mats, telekung", area="Orchard")
 add("Anson House", "S", "building", "known", "72 Anson Road, Singapore 079911", "Tanjong Pagar", 4,
     where="Level 4 carpark musollah.", notes="CBD office building.", area="Tanjong Pagar")
-add("Thomson Medical Centre", "S", "institution", "official", "339 Thomson Road, Singapore 307677", "Novena", 10,
+add("Thomson Medical Centre", "S", "hospital", "official", "339 Thomson Road, Singapore 307677", "Novena", 10,
     where="Musollah within the hospital – ask staff for directions.", notes="For hospital users.", area="Novena")
-add("Gleneagles Hospital", "S", "institution", "official", "6A Napier Road, Singapore 258500", "Napier", 3,
+add("Gleneagles Hospital", "S", "hospital", "official", "6A Napier Road, Singapore 258500", "Napier", 3,
     where="Musollah within the hospital – ask staff for directions.", notes="For hospital users.", area="Tanglin")
 add("MSF Building (former MCYS)", "S", "building", "known", "512 Thomson Road, Singapore 298136", "Novena", 12,
     where="Musollah in the MSF / SLF building.", notes="Government office – visitor access may be limited.", area="Thomson")
@@ -568,6 +568,28 @@ add("National Junior College", "W", "institution", "known", "37 Hillcrest Road, 
     wudhu="nearby", wudhu_note="Toilets one floor below, next to the gym", items="Slippers, prayer mats",
     notes="School campus – access may be restricted.", area="Bukit Timah")
 
+# ---------------------------------------------------------------- HOSPITALS (v1.2.0)
+# Major hospitals. Most have a prayer room or multi-faith room, but the exact location
+# has not been verified on site yet – the card tells visitors to ask the information counter.
+HOSP = "Prayer room location not yet verified – please ask the hospital's information counter."
+def hospital(name, zone, address, mrt, walk, area, access=""):
+    add(name, zone, "hospital", "known", address, mrt, walk,
+        where="Prayer room inside the hospital – ask the information counter or security for directions.",
+        notes=HOSP, access=access, area=area)
+
+hospital("Singapore General Hospital", "S", "Outram Road, Singapore 169608", "Outram Park", 5, "Outram")
+hospital("Tan Tock Seng Hospital", "S", "11 Jalan Tan Tock Seng, Singapore 308433", "Novena", 3, "Novena")
+hospital("KK Women's and Children's Hospital", "S", "100 Bukit Timah Road, Singapore 229899", "Little India", 5, "Little India")
+hospital("Raffles Hospital", "S", "585 North Bridge Road, Singapore 188770", "Bugis", 3, "Bugis")
+hospital("Mount Elizabeth Hospital (Orchard)", "S", "3 Mount Elizabeth, Singapore 228510", "Orchard", 8, "Orchard")
+hospital("Farrer Park Hospital", "S", "1 Farrer Park Station Road, Singapore 217562", "Farrer Park", 2, "Farrer Park")
+hospital("Changi General Hospital", "E", "2 Simei Street 3, Singapore 529889", "Simei", 5, "Simei")
+hospital("Parkway East Hospital", "E", "321 Joo Chiat Place, Singapore 427990", "Eunos", 15, "Joo Chiat")
+hospital("Khoo Teck Puat Hospital", "N", "90 Yishun Central, Singapore 768828", "Yishun", 8, "Yishun")
+hospital("Sengkang General Hospital", "N", "110 Sengkang East Way, Singapore 544886", "Sengkang", 10, "Sengkang")
+hospital("Ng Teng Fong General Hospital", "W", "1 Jurong East Street 21, Singapore 609606", "Jurong East", 8, "Jurong East")
+hospital("Alexandra Hospital", "W", "378 Alexandra Road, Singapore 159964", "Queenstown", 12, "Alexandra")
+
 # ---------------------------------------------------------------- write
 zone_order = {"S": 0, "E": 1, "N": 2, "W": 3}
 places.sort(key=lambda p: (zone_order[p["zone"]], p["sub"], p["name"]))
@@ -579,7 +601,7 @@ for i, p in enumerate(places, 1):
 out = os.path.join(ROOT, "public", "data")
 stations = {k: {"lat": v[0], "lng": v[1], "zone": v[2]} for k, v in STATIONS.items()}
 with open(os.path.join(out, "places.json"), "w", encoding="utf-8") as f:
-    json.dump({"version": "1.1.1", "updated": "2026-12-11", "places": places, "stations": stations},
+    json.dump({"version": "1.2.0", "updated": "2026-12-11", "places": places, "stations": stations},
               f, ensure_ascii=False, indent=1)
 fields = ["id", "name", "zone", "sub", "badge", "area", "address", "postal", "where", "wudhu", "wudhuNote",
           "separate", "items", "mrt", "walk", "access", "hours", "notes", "lat", "lng", "inst", "source"]
