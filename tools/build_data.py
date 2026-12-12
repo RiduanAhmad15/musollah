@@ -46,7 +46,7 @@ STATIONS = {
 places = []
 
 def add(name, zone, sub, badge, address, mrt, walk, where="", wudhu="unknown", wudhu_note="",
-        separate="unknown", items="", hours="", notes="", access="", area="", inst=""):
+        separate="unknown", items="", hours="", notes="", access="", area="", inst="", tags=None):
     assert zone in "NSEW", name
     assert mrt in STATIONS, (name, mrt)
     lat, lng, _ = STATIONS[mrt]
@@ -55,7 +55,7 @@ def add(name, zone, sub, badge, address, mrt, walk, where="", wudhu="unknown", w
         name=name, zone=zone, sub=sub, badge=badge, area=area, address=address,
         postal=m.group(1) if m else "", where=where, wudhu=wudhu, wudhuNote=wudhu_note,
         separate=separate, items=items, mrt=mrt, walk=walk, access=access, hours=hours,
-        notes=notes, lat=lat, lng=lng, inst=inst))
+        notes=notes, lat=lat, lng=lng, inst=inst, tags=tags or []))
 
 # ---------------------------------------------------------------- MOSQUES
 # Address source: MUIS Mosque Directory. All MUIS mosques provide wudhu areas and
@@ -581,7 +581,7 @@ CHANGI_Q = ("Reported quiet corner – not a designated prayer place. Please res
             "do not obstruct or inconvenience others, and find an alternate quiet space if the area is busy.")
 def changi(name, address, where, wudhu_note="Toilet nearby", area="Changi Airport"):
     add(name, "E", "quiet", "quiet", address, "Changi Airport", 5, where=where, wudhu="nearby", wudhu_note=wudhu_note,
-        items="Bring your own prayer mat", notes=CHANGI_Q, access="Public (landside) – no boarding pass needed", area=area)
+        items="Bring your own prayer mat", notes=CHANGI_Q, access="Public (landside) – no boarding pass needed", area=area, tags=["airport"])
 
 changi("Changi T1 – Level 2 viewing area (past Andes)", "80 Airport Boulevard, Terminal 1, Singapore 819642",
        "Take the escalator or lift to Level 2 (dining floor). Walk towards the viewing space after you pass Andes restaurant – there are a few quiet corners there.",
@@ -614,15 +614,15 @@ for i, p in enumerate(places, 1):
 out = os.path.join(ROOT, "public", "data")
 stations = {k: {"lat": v[0], "lng": v[1], "zone": v[2]} for k, v in STATIONS.items()}
 with open(os.path.join(out, "places.json"), "w", encoding="utf-8") as f:
-    json.dump({"version": "2.1.0", "updated": "2026-12-12", "places": places, "stations": stations},
+    json.dump({"version": "2.1.1", "updated": "2026-12-12", "places": places, "stations": stations},
               f, ensure_ascii=False, indent=1)
 fields = ["id", "name", "zone", "sub", "badge", "area", "address", "postal", "where", "wudhu", "wudhuNote",
-          "separate", "items", "mrt", "walk", "access", "hours", "notes", "lat", "lng", "inst", "source"]
+          "separate", "items", "mrt", "walk", "access", "hours", "notes", "lat", "lng", "inst", "tags", "source"]
 with open(os.path.join(out, "places.csv"), "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=fields)
     w.writeheader()
     for p in places:
-        w.writerow({k: p.get(k, "") for k in fields})
+        w.writerow({k: (";".join(p[k]) if k == "tags" else p.get(k, "")) for k in fields})
 
 from collections import Counter
 print("total", len(places))

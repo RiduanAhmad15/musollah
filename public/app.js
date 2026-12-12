@@ -1,4 +1,4 @@
-/* Musollah v2.1.0 – Developed by MohdRiduan */
+/* Musollah v2.1.1 – Developed by MohdRiduan */
 (() => {
   "use strict";
   const ADMIN = "rid.learn@gmail.com";
@@ -284,7 +284,7 @@
     if (state.mode === "rest") set = set.filter(p => p.sub === "restaurant");
     if (state.q) {
       const q = state.q.toLowerCase();
-      set = set.filter(p => [p.name, p.area, p.mrt, p.address, p.where, SUB_NAME[p.sub]].join(" ").toLowerCase().includes(q));
+      set = set.filter(p => [p.name, p.area, p.mrt, p.address, p.where, SUB_NAME[p.sub], ...(p.tags || []).map(t => SUB_NAME[t])].join(" ").toLowerCase().includes(q));
     }
     if ($("#fWudhu").checked) set = set.filter(p => p.wudhu === "yes");
     if ($("#fSep").checked) set = set.filter(p => p.separate === "yes");
@@ -310,7 +310,7 @@
     $("#viewTitle").textContent = title; $("#viewSub").innerHTML = sub;
 
     const set = baseSet();
-    const cnt = countBy(set, p => p.sub);
+    const cnt = set.reduce((a, p) => { [p.sub, ...(p.tags || [])].forEach(k => a[k] = (a[k] || 0) + 1); return a; }, {});
     const stationsInSet = new Set(set.map(p => p.mrt)).size;
     $("#subChips").innerHTML = (state.near || state.mode === "rest") ? "" : SUBS.map(([k, label, ic]) => {
       if (state.mode === "poi" && k === "station") return "";
@@ -323,7 +323,7 @@
     const list = $("#list");
     if (state.sub === "station" && !state.near) { list.innerHTML = renderStations(set); bindJumps(); return; }
 
-    let items = state.sub === "all" ? set : set.filter(p => p.sub === state.sub);
+    let items = state.sub === "all" ? set : set.filter(p => p.sub === state.sub || (p.tags || []).includes(state.sub));
     if (state.near) {
       const c = state.near.code;
       items = set.map(p => ({ p, d: p.postal === c ? 0 : dist(state.near, p) })).sort((a, b) => a.d - b.d).slice(0, 20)
@@ -393,7 +393,7 @@
       : p.walk != null ? `~${p.walk} min walk from ${esc(p.mrt)} (est.)` : `Nearest: ${esc(p.mrt)}`;
     return `<article class="card" id="${p.id}" style="--zc:${ZONES[p.zone].color}">
       <h4>${SUB_ICON[p.sub]} ${esc(p.name)}</h4>
-      <div class="meta"><span class="pill ${p.badge}">${BADGE[p.badge]}</span><span class="pill">${SUB_NAME[p.sub]}</span>${p.area ? `<span class="pill">${esc(p.area)}</span>` : ""}${state.zone ? "" : `<span class="pill">${ZONES[p.zone].name}</span>`}</div>
+      <div class="meta"><span class="pill ${p.badge}">${BADGE[p.badge]}</span><span class="pill">${SUB_NAME[p.sub]}</span>${(p.tags || []).map(t => `<span class="pill">${SUB_ICON[t]} ${SUB_NAME[t]}</span>`).join("")}${p.area ? `<span class="pill">${esc(p.area)}</span>` : ""}${state.zone ? "" : `<span class="pill">${ZONES[p.zone].name}</span>`}</div>
       ${p.where ? `<div class="row"><span class="ic">📸</span><span><b>Where to find it:</b> ${esc(p.where)}</span></div>` : ""}
       <div class="row"><span class="ic">💧</span><span>${WUDHU[p.wudhu]}${p.wudhuNote ? ` — ${esc(p.wudhuNote)}` : ""}</span></div>
       ${p.separate !== "unknown" ? `<div class="row"><span class="ic">🚻</span><span>${p.separate === "yes" ? "Separate areas for men and women" : "Shared space"}</span></div>` : ""}

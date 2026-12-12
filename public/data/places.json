@@ -1,5 +1,5 @@
 {
- "version": "2.1.0",
+ "version": "2.1.1",
  "updated": "2026-12-12",
  "places": [
   {
@@ -23,6 +23,7 @@
    "lat": 1.3007,
    "lng": 103.839,
    "inst": "",
+   "tags": [],
    "id": "S001",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -47,6 +48,7 @@
    "lat": 1.2509,
    "lng": 103.827,
    "inst": "",
+   "tags": [],
    "id": "S002",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -71,6 +73,7 @@
    "lat": 1.2931,
    "lng": 103.852,
    "inst": "",
+   "tags": [],
    "id": "S003",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -95,6 +98,7 @@
    "lat": 1.256,
    "lng": 103.82,
    "inst": "",
+   "tags": [],
    "id": "S004",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -119,6 +123,7 @@
    "lat": 1.2931,
    "lng": 103.861,
    "inst": "",
+   "tags": [],
    "id": "S005",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -143,6 +148,7 @@
    "lat": 1.256,
    "lng": 103.82,
    "inst": "",
+   "tags": [],
    "id": "S006",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -167,6 +173,7 @@
    "lat": 1.284,
    "lng": 103.8515,
    "inst": "",
+   "tags": [],
    "id": "S007",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -191,6 +198,7 @@
    "lat": 1.3005,
    "lng": 103.8558,
    "inst": "",
+   "tags": [],
    "id": "S008",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -215,6 +223,7 @@
    "lat": 1.2765,
    "lng": 103.8458,
    "inst": "",
+   "tags": [],
    "id": "S009",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -239,6 +248,7 @@
    "lat": 1.2765,
    "lng": 103.8458,
    "inst": "",
+   "tags": [],
    "id": "S010",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -263,6 +273,7 @@
    "lat": 1.2794,
    "lng": 103.853,
    "inst": "",
+   "tags": [],
    "id": "S011",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -287,6 +298,7 @@
    "lat": 1.2931,
    "lng": 103.861,
    "inst": "",
+   "tags": [],
    "id": "S012",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -311,6 +323,7 @@
    "lat": 1.284,
    "lng": 103.8515,
    "inst": "",
+   "tags": [],
    "id": "S013",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -335,6 +348,7 @@
    "lat": 1.2822,
    "lng": 103.8486,
    "inst": "",
+   "tags": [],
    "id": "S014",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -359,6 +373,7 @@
    "lat": 1.2765,
    "lng": 103.8458,
    "inst": "",
+   "tags": [],
    "id": "S015",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -383,6 +398,7 @@
    "lat": 1.2765,
    "lng": 103.8545,
    "inst": "",
+   "tags": [],
    "id": "S016",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -407,6 +423,7 @@
    "lat": 1.284,
    "lng": 103.8515,
    "inst": "",
+   "tags": [],
    "id": "S017",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -431,6 +448,7 @@
    "lat": 1.2931,
    "lng": 103.852,
    "inst": "",
+   "tags": [],
    "id": "S018",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -455,6 +473,7 @@
    "lat": 1.2931,
    "lng": 103.852,
    "inst": "",
+   "tags": [],
    "id": "S019",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -479,6 +498,7 @@
    "lat": 1.3007,
    "lng": 103.839,
    "inst": "",
+   "tags": [],
    "id": "S020",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -503,6 +523,7 @@
    "lat": 1.2844,
    "lng": 103.844,
    "inst": "",
+   "tags": [],
    "id": "S021",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -527,6 +548,7 @@
    "lat": 1.2886,
    "lng": 103.834,
    "inst": "",
+   "tags": [],
    "id": "S022",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -551,6 +573,7 @@
    "lat": 1.304,
    "lng": 103.832,
    "inst": "",
+   "tags": [],
    "id": "S023",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -575,6 +598,7 @@
    "lat": 1.2886,
    "lng": 103.834,
    "inst": "",
+   "tags": [],
    "id": "S024",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -599,6 +623,7 @@
    "lat": 1.304,
    "lng": 103.832,
    "inst": "",
+   "tags": [],
    "id": "S025",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -623,6 +648,7 @@
    "lat": 1.256,
    "lng": 103.82,
    "inst": "",
+   "tags": [],
    "id": "S026",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -647,6 +673,7 @@
    "lat": 1.304,
    "lng": 103.832,
    "inst": "",
+   "tags": [],
    "id": "S027",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -671,6 +698,7 @@
    "lat": 1.282,
    "lng": 103.859,
    "inst": "",
+   "tags": [],
    "id": "S028",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -695,6 +723,7 @@
    "lat": 1.2931,
    "lng": 103.861,
    "inst": "",
+   "tags": [],
    "id": "S029",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -719,6 +748,7 @@
    "lat": 1.304,
    "lng": 103.8526,
    "inst": "LASALLE",
+   "tags": [],
    "id": "S030",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -743,6 +773,7 @@
    "lat": 1.32,
    "lng": 103.826,
    "inst": "NUS",
+   "tags": [],
    "id": "S031",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -767,6 +798,7 @@
    "lat": 1.3124,
    "lng": 103.8543,
    "inst": "",
+   "tags": [],
    "id": "S032",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -791,6 +823,7 @@
    "lat": 1.2886,
    "lng": 103.8465,
    "inst": "",
+   "tags": [],
    "id": "S033",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -815,6 +848,7 @@
    "lat": 1.3005,
    "lng": 103.8558,
    "inst": "",
+   "tags": [],
    "id": "S034",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -839,6 +873,7 @@
    "lat": 1.304,
    "lng": 103.8526,
    "inst": "",
+   "tags": [],
    "id": "S035",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -863,6 +898,7 @@
    "lat": 1.2653,
    "lng": 103.822,
    "inst": "",
+   "tags": [],
    "id": "S036",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -887,6 +923,7 @@
    "lat": 1.2896,
    "lng": 103.8168,
    "inst": "",
+   "tags": [],
    "id": "S037",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -911,6 +948,7 @@
    "lat": 1.304,
    "lng": 103.832,
    "inst": "",
+   "tags": [],
    "id": "S038",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -935,6 +973,7 @@
    "lat": 1.304,
    "lng": 103.832,
    "inst": "",
+   "tags": [],
    "id": "S039",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -959,6 +998,7 @@
    "lat": 1.304,
    "lng": 103.832,
    "inst": "",
+   "tags": [],
    "id": "S040",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -983,6 +1023,7 @@
    "lat": 1.2934,
    "lng": 103.8556,
    "inst": "",
+   "tags": [],
    "id": "S041",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -1007,6 +1048,7 @@
    "lat": 1.2931,
    "lng": 103.861,
    "inst": "",
+   "tags": [],
    "id": "S042",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -1031,6 +1073,7 @@
    "lat": 1.2931,
    "lng": 103.852,
    "inst": "",
+   "tags": [],
    "id": "S043",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -1055,6 +1098,7 @@
    "lat": 1.299,
    "lng": 103.8455,
    "inst": "",
+   "tags": [],
    "id": "S044",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -1079,6 +1123,7 @@
    "lat": 1.2931,
    "lng": 103.852,
    "inst": "",
+   "tags": [],
    "id": "S045",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -1103,6 +1148,7 @@
    "lat": 1.3204,
    "lng": 103.8438,
    "inst": "",
+   "tags": [],
    "id": "S046",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -1127,6 +1173,7 @@
    "lat": 1.2653,
    "lng": 103.822,
    "inst": "",
+   "tags": [],
    "id": "S047",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -1151,6 +1198,7 @@
    "lat": 1.304,
    "lng": 103.832,
    "inst": "",
+   "tags": [],
    "id": "S048",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -1175,6 +1223,7 @@
    "lat": 1.304,
    "lng": 103.8526,
    "inst": "",
+   "tags": [],
    "id": "S049",
    "source": "MUIS Mosque Directory"
   },
@@ -1199,6 +1248,7 @@
    "lat": 1.3127,
    "lng": 103.838,
    "inst": "",
+   "tags": [],
    "id": "S050",
    "source": "MUIS Mosque Directory"
   },
@@ -1223,6 +1273,7 @@
    "lat": 1.2822,
    "lng": 103.8486,
    "inst": "",
+   "tags": [],
    "id": "S051",
    "source": "MUIS Mosque Directory"
   },
@@ -1247,6 +1298,7 @@
    "lat": 1.2707,
    "lng": 103.8097,
    "inst": "",
+   "tags": [],
    "id": "S052",
    "source": "MUIS Mosque Directory"
   },
@@ -1271,6 +1323,7 @@
    "lat": 1.3007,
    "lng": 103.839,
    "inst": "",
+   "tags": [],
    "id": "S053",
    "source": "MUIS Mosque Directory"
   },
@@ -1295,6 +1348,7 @@
    "lat": 1.3124,
    "lng": 103.8543,
    "inst": "",
+   "tags": [],
    "id": "S054",
    "source": "MUIS Mosque Directory"
   },
@@ -1319,6 +1373,7 @@
    "lat": 1.32,
    "lng": 103.826,
    "inst": "",
+   "tags": [],
    "id": "S055",
    "source": "MUIS Mosque Directory"
   },
@@ -1343,6 +1398,7 @@
    "lat": 1.2985,
    "lng": 103.8502,
    "inst": "",
+   "tags": [],
    "id": "S056",
    "source": "MUIS Mosque Directory"
   },
@@ -1367,6 +1423,7 @@
    "lat": 1.292,
    "lng": 103.8443,
    "inst": "",
+   "tags": [],
    "id": "S057",
    "source": "MUIS Mosque Directory"
   },
@@ -1391,6 +1448,7 @@
    "lat": 1.2775,
    "lng": 103.8507,
    "inst": "",
+   "tags": [],
    "id": "S058",
    "source": "MUIS Mosque Directory"
   },
@@ -1415,6 +1473,7 @@
    "lat": 1.3073,
    "lng": 103.863,
    "inst": "",
+   "tags": [],
    "id": "S059",
    "source": "MUIS Mosque Directory"
   },
@@ -1439,6 +1498,7 @@
    "lat": 1.2844,
    "lng": 103.844,
    "inst": "",
+   "tags": [],
    "id": "S060",
    "source": "MUIS Mosque Directory"
   },
@@ -1463,6 +1523,7 @@
    "lat": 1.2896,
    "lng": 103.8168,
    "inst": "",
+   "tags": [],
    "id": "S061",
    "source": "MUIS Mosque Directory"
   },
@@ -1487,6 +1548,7 @@
    "lat": 1.2886,
    "lng": 103.834,
    "inst": "",
+   "tags": [],
    "id": "S062",
    "source": "MUIS Mosque Directory"
   },
@@ -1511,6 +1573,7 @@
    "lat": 1.3073,
    "lng": 103.863,
    "inst": "",
+   "tags": [],
    "id": "S063",
    "source": "MUIS Mosque Directory"
   },
@@ -1535,6 +1598,7 @@
    "lat": 1.284,
    "lng": 103.8515,
    "inst": "",
+   "tags": [],
    "id": "S064",
    "source": "MUIS Mosque Directory"
   },
@@ -1559,6 +1623,7 @@
    "lat": 1.2886,
    "lng": 103.8465,
    "inst": "",
+   "tags": [],
    "id": "S065",
    "source": "MUIS Mosque Directory"
   },
@@ -1583,6 +1648,7 @@
    "lat": 1.2653,
    "lng": 103.822,
    "inst": "",
+   "tags": [],
    "id": "S066",
    "source": "MUIS Mosque Directory"
   },
@@ -1607,6 +1673,7 @@
    "lat": 1.3005,
    "lng": 103.8558,
    "inst": "",
+   "tags": [],
    "id": "S067",
    "source": "MUIS Mosque Directory"
   },
@@ -1631,6 +1698,7 @@
    "lat": 1.3124,
    "lng": 103.8543,
    "inst": "",
+   "tags": [],
    "id": "S068",
    "source": "MUIS Mosque Directory"
   },
@@ -1655,6 +1723,7 @@
    "lat": 1.2707,
    "lng": 103.8097,
    "inst": "",
+   "tags": [],
    "id": "S069",
    "source": "MUIS Mosque Directory"
   },
@@ -1679,6 +1748,7 @@
    "lat": 1.3005,
    "lng": 103.8558,
    "inst": "",
+   "tags": [],
    "id": "S070",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -1703,6 +1773,7 @@
    "lat": 1.3005,
    "lng": 103.8558,
    "inst": "",
+   "tags": [],
    "id": "S071",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -1727,6 +1798,7 @@
    "lat": 1.3007,
    "lng": 103.839,
    "inst": "",
+   "tags": [],
    "id": "S072",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -1751,6 +1823,7 @@
    "lat": 1.3005,
    "lng": 103.8558,
    "inst": "",
+   "tags": [],
    "id": "S073",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -1775,6 +1848,7 @@
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
+   "tags": [],
    "id": "E074",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -1799,6 +1873,7 @@
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
+   "tags": [],
    "id": "E075",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -1823,6 +1898,7 @@
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
+   "tags": [],
    "id": "E076",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -1847,6 +1923,7 @@
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
+   "tags": [],
    "id": "E077",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -1871,6 +1948,7 @@
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
+   "tags": [],
    "id": "E078",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -1895,6 +1973,7 @@
    "lat": 1.373,
    "lng": 103.9493,
    "inst": "",
+   "tags": [],
    "id": "E079",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -1919,6 +1998,7 @@
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
+   "tags": [],
    "id": "E080",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -1943,6 +2023,7 @@
    "lat": 1.3176,
    "lng": 103.8927,
    "inst": "",
+   "tags": [],
    "id": "E081",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -1967,6 +2048,7 @@
    "lat": 1.324,
    "lng": 103.93,
    "inst": "",
+   "tags": [],
    "id": "E082",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -1991,6 +2073,7 @@
    "lat": 1.335,
    "lng": 103.9614,
    "inst": "",
+   "tags": [],
    "id": "E083",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -2015,6 +2098,7 @@
    "lat": 1.3417,
    "lng": 103.9613,
    "inst": "SUTD",
+   "tags": [],
    "id": "E084",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -2039,6 +2123,7 @@
    "lat": 1.3562,
    "lng": 103.9554,
    "inst": "TP",
+   "tags": [],
    "id": "E085",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -2063,6 +2148,7 @@
    "lat": 1.3562,
    "lng": 103.9554,
    "inst": "TP",
+   "tags": [],
    "id": "E086",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -2087,6 +2173,7 @@
    "lat": 1.3562,
    "lng": 103.9554,
    "inst": "TP",
+   "tags": [],
    "id": "E087",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -2111,6 +2198,7 @@
    "lat": 1.3562,
    "lng": 103.9554,
    "inst": "TP",
+   "tags": [],
    "id": "E088",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -2135,6 +2223,7 @@
    "lat": 1.3562,
    "lng": 103.9554,
    "inst": "TP",
+   "tags": [],
    "id": "E089",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -2159,6 +2248,7 @@
    "lat": 1.3562,
    "lng": 103.9554,
    "inst": "TP",
+   "tags": [],
    "id": "E090",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -2183,6 +2273,7 @@
    "lat": 1.3562,
    "lng": 103.9554,
    "inst": "TP",
+   "tags": [],
    "id": "E091",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -2207,6 +2298,7 @@
    "lat": 1.324,
    "lng": 103.93,
    "inst": "",
+   "tags": [],
    "id": "E092",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -2231,6 +2323,7 @@
    "lat": 1.354,
    "lng": 103.9453,
    "inst": "",
+   "tags": [],
    "id": "E093",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -2255,6 +2348,7 @@
    "lat": 1.3176,
    "lng": 103.8927,
    "inst": "",
+   "tags": [],
    "id": "E094",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -2279,6 +2373,7 @@
    "lat": 1.3272,
    "lng": 103.9465,
    "inst": "",
+   "tags": [],
    "id": "E095",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -2303,6 +2398,7 @@
    "lat": 1.3433,
    "lng": 103.9533,
    "inst": "",
+   "tags": [],
    "id": "E096",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -2327,6 +2423,7 @@
    "lat": 1.373,
    "lng": 103.9493,
    "inst": "",
+   "tags": [],
    "id": "E097",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -2351,6 +2448,7 @@
    "lat": 1.354,
    "lng": 103.9453,
    "inst": "",
+   "tags": [],
    "id": "E098",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -2375,6 +2473,7 @@
    "lat": 1.3176,
    "lng": 103.8927,
    "inst": "",
+   "tags": [],
    "id": "E099",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -2399,6 +2498,7 @@
    "lat": 1.3026,
    "lng": 103.9054,
    "inst": "",
+   "tags": [],
    "id": "E100",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -2423,6 +2523,7 @@
    "lat": 1.354,
    "lng": 103.9453,
    "inst": "",
+   "tags": [],
    "id": "E101",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -2447,6 +2548,7 @@
    "lat": 1.3115,
    "lng": 103.8714,
    "inst": "",
+   "tags": [],
    "id": "E102",
    "source": "MUIS Mosque Directory"
   },
@@ -2471,6 +2573,7 @@
    "lat": 1.321,
    "lng": 103.913,
    "inst": "",
+   "tags": [],
    "id": "E103",
    "source": "MUIS Mosque Directory"
   },
@@ -2495,6 +2598,7 @@
    "lat": 1.321,
    "lng": 103.913,
    "inst": "",
+   "tags": [],
    "id": "E104",
    "source": "MUIS Mosque Directory"
   },
@@ -2519,6 +2623,7 @@
    "lat": 1.324,
    "lng": 103.93,
    "inst": "",
+   "tags": [],
    "id": "E105",
    "source": "MUIS Mosque Directory"
   },
@@ -2543,6 +2648,7 @@
    "lat": 1.373,
    "lng": 103.9493,
    "inst": "",
+   "tags": [],
    "id": "E106",
    "source": "MUIS Mosque Directory"
   },
@@ -2567,6 +2673,7 @@
    "lat": 1.321,
    "lng": 103.913,
    "inst": "",
+   "tags": [],
    "id": "E107",
    "source": "MUIS Mosque Directory"
   },
@@ -2591,6 +2698,7 @@
    "lat": 1.3365,
    "lng": 103.9321,
    "inst": "",
+   "tags": [],
    "id": "E108",
    "source": "MUIS Mosque Directory"
   },
@@ -2615,6 +2723,7 @@
    "lat": 1.3198,
    "lng": 103.903,
    "inst": "",
+   "tags": [],
    "id": "E109",
    "source": "MUIS Mosque Directory"
   },
@@ -2639,6 +2748,7 @@
    "lat": 1.354,
    "lng": 103.9453,
    "inst": "",
+   "tags": [],
    "id": "E110",
    "source": "MUIS Mosque Directory"
   },
@@ -2663,6 +2773,7 @@
    "lat": 1.3115,
    "lng": 103.8714,
    "inst": "",
+   "tags": [],
    "id": "E111",
    "source": "MUIS Mosque Directory"
   },
@@ -2687,6 +2798,7 @@
    "lat": 1.3065,
    "lng": 103.915,
    "inst": "",
+   "tags": [],
    "id": "E112",
    "source": "MUIS Mosque Directory"
   },
@@ -2711,6 +2823,7 @@
    "lat": 1.321,
    "lng": 103.913,
    "inst": "",
+   "tags": [],
    "id": "E113",
    "source": "MUIS Mosque Directory"
   },
@@ -2735,6 +2848,7 @@
    "lat": 1.3176,
    "lng": 103.8927,
    "inst": "",
+   "tags": [],
    "id": "E114",
    "source": "MUIS Mosque Directory"
   },
@@ -2759,6 +2873,7 @@
    "lat": 1.3176,
    "lng": 103.8927,
    "inst": "",
+   "tags": [],
    "id": "E115",
    "source": "MUIS Mosque Directory"
   },
@@ -2783,6 +2898,7 @@
    "lat": 1.321,
    "lng": 103.913,
    "inst": "",
+   "tags": [],
    "id": "E116",
    "source": "MUIS Mosque Directory"
   },
@@ -2807,6 +2923,7 @@
    "lat": 1.3268,
    "lng": 103.883,
    "inst": "",
+   "tags": [],
    "id": "E117",
    "source": "MUIS Mosque Directory"
   },
@@ -2831,6 +2948,7 @@
    "lat": 1.3176,
    "lng": 103.8927,
    "inst": "",
+   "tags": [],
    "id": "E118",
    "source": "MUIS Mosque Directory"
   },
@@ -2855,6 +2973,9 @@
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
+   "tags": [
+    "airport"
+   ],
    "id": "E119",
    "source": "User-submitted (Ridz)"
   },
@@ -2879,6 +3000,9 @@
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
+   "tags": [
+    "airport"
+   ],
    "id": "E120",
    "source": "User-submitted (Ridz)"
   },
@@ -2903,6 +3027,9 @@
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
+   "tags": [
+    "airport"
+   ],
    "id": "E121",
    "source": "User-submitted (Ridz)"
   },
@@ -2927,6 +3054,9 @@
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
+   "tags": [
+    "airport"
+   ],
    "id": "E122",
    "source": "User-submitted (Ridz)"
   },
@@ -2951,6 +3081,9 @@
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
+   "tags": [
+    "airport"
+   ],
    "id": "E123",
    "source": "User-submitted (Ridz)"
   },
@@ -2975,6 +3108,9 @@
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
+   "tags": [
+    "airport"
+   ],
    "id": "E124",
    "source": "User-submitted (Ridz)"
   },
@@ -2999,6 +3135,7 @@
    "lat": 1.373,
    "lng": 103.9493,
    "inst": "",
+   "tags": [],
    "id": "E125",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3023,6 +3160,7 @@
    "lat": 1.373,
    "lng": 103.9493,
    "inst": "",
+   "tags": [],
    "id": "E126",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3047,6 +3185,7 @@
    "lat": 1.3176,
    "lng": 103.8927,
    "inst": "",
+   "tags": [],
    "id": "E127",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3071,6 +3210,7 @@
    "lat": 1.3029,
    "lng": 103.8753,
    "inst": "",
+   "tags": [],
    "id": "E128",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3095,6 +3235,7 @@
    "lat": 1.3029,
    "lng": 103.8753,
    "inst": "",
+   "tags": [],
    "id": "E129",
    "source": "User-submitted (Ridz)"
   },
@@ -3119,6 +3260,7 @@
    "lat": 1.4173,
    "lng": 103.8329,
    "inst": "",
+   "tags": [],
    "id": "N130",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3143,6 +3285,7 @@
    "lat": 1.4173,
    "lng": 103.8329,
    "inst": "",
+   "tags": [],
    "id": "N131",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3167,6 +3310,7 @@
    "lat": 1.4173,
    "lng": 103.8329,
    "inst": "",
+   "tags": [],
    "id": "N132",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3191,6 +3335,7 @@
    "lat": 1.3817,
    "lng": 103.8449,
    "inst": "NYP",
+   "tags": [],
    "id": "N133",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3215,6 +3360,7 @@
    "lat": 1.3817,
    "lng": 103.8449,
    "inst": "NYP",
+   "tags": [],
    "id": "N134",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3239,6 +3385,7 @@
    "lat": 1.3817,
    "lng": 103.8449,
    "inst": "NYP",
+   "tags": [],
    "id": "N135",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3263,6 +3410,7 @@
    "lat": 1.3817,
    "lng": 103.8449,
    "inst": "NYP",
+   "tags": [],
    "id": "N136",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3287,6 +3435,7 @@
    "lat": 1.3817,
    "lng": 103.8449,
    "inst": "NYP",
+   "tags": [],
    "id": "N137",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3311,6 +3460,7 @@
    "lat": 1.3817,
    "lng": 103.8449,
    "inst": "NYP",
+   "tags": [],
    "id": "N138",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3335,6 +3485,7 @@
    "lat": 1.3817,
    "lng": 103.8449,
    "inst": "NYP",
+   "tags": [],
    "id": "N139",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3359,6 +3510,7 @@
    "lat": 1.437,
    "lng": 103.7865,
    "inst": "RP",
+   "tags": [],
    "id": "N140",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3383,6 +3535,7 @@
    "lat": 1.437,
    "lng": 103.7865,
    "inst": "RP",
+   "tags": [],
    "id": "N141",
    "source": "User-submitted (Ridz)"
   },
@@ -3407,6 +3560,7 @@
    "lat": 1.4152,
    "lng": 103.9107,
    "inst": "SIT",
+   "tags": [],
    "id": "N142",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3431,6 +3585,7 @@
    "lat": 1.437,
    "lng": 103.7865,
    "inst": "",
+   "tags": [],
    "id": "N143",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3455,6 +3610,7 @@
    "lat": 1.3917,
    "lng": 103.8954,
    "inst": "",
+   "tags": [],
    "id": "N144",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3479,6 +3635,7 @@
    "lat": 1.3712,
    "lng": 103.8924,
    "inst": "",
+   "tags": [],
    "id": "N145",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3503,6 +3660,7 @@
    "lat": 1.3498,
    "lng": 103.8737,
    "inst": "",
+   "tags": [],
    "id": "N146",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3527,6 +3685,7 @@
    "lat": 1.4295,
    "lng": 103.835,
    "inst": "",
+   "tags": [],
    "id": "N147",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3551,6 +3710,7 @@
    "lat": 1.4052,
    "lng": 103.9024,
    "inst": "",
+   "tags": [],
    "id": "N148",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3575,6 +3735,7 @@
    "lat": 1.4491,
    "lng": 103.82,
    "inst": "",
+   "tags": [],
    "id": "N149",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3599,6 +3760,7 @@
    "lat": 1.4052,
    "lng": 103.9024,
    "inst": "",
+   "tags": [],
    "id": "N150",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -3623,6 +3785,7 @@
    "lat": 1.4173,
    "lng": 103.8329,
    "inst": "",
+   "tags": [],
    "id": "N151",
    "source": "MUIS Mosque Directory"
   },
@@ -3647,6 +3810,7 @@
    "lat": 1.4052,
    "lng": 103.9024,
    "inst": "",
+   "tags": [],
    "id": "N152",
    "source": "MUIS Mosque Directory"
   },
@@ -3671,6 +3835,7 @@
    "lat": 1.3498,
    "lng": 103.8737,
    "inst": "",
+   "tags": [],
    "id": "N153",
    "source": "MUIS Mosque Directory"
   },
@@ -3695,6 +3860,7 @@
    "lat": 1.3917,
    "lng": 103.8954,
    "inst": "",
+   "tags": [],
    "id": "N154",
    "source": "MUIS Mosque Directory"
   },
@@ -3719,6 +3885,7 @@
    "lat": 1.37,
    "lng": 103.8495,
    "inst": "",
+   "tags": [],
    "id": "N155",
    "source": "MUIS Mosque Directory"
   },
@@ -3743,6 +3910,7 @@
    "lat": 1.3425,
    "lng": 103.8797,
    "inst": "",
+   "tags": [],
    "id": "N156",
    "source": "MUIS Mosque Directory"
   },
@@ -3767,6 +3935,7 @@
    "lat": 1.351,
    "lng": 103.8485,
    "inst": "",
+   "tags": [],
    "id": "N157",
    "source": "MUIS Mosque Directory"
   },
@@ -3791,6 +3960,7 @@
    "lat": 1.437,
    "lng": 103.7865,
    "inst": "",
+   "tags": [],
    "id": "N158",
    "source": "MUIS Mosque Directory"
   },
@@ -3815,6 +3985,7 @@
    "lat": 1.4491,
    "lng": 103.82,
    "inst": "",
+   "tags": [],
    "id": "N159",
    "source": "MUIS Mosque Directory"
   },
@@ -3839,6 +4010,7 @@
    "lat": 1.4295,
    "lng": 103.835,
    "inst": "",
+   "tags": [],
    "id": "N160",
    "source": "MUIS Mosque Directory"
   },
@@ -3863,6 +4035,7 @@
    "lat": 1.3603,
    "lng": 103.8851,
    "inst": "",
+   "tags": [],
    "id": "N161",
    "source": "MUIS Mosque Directory"
   },
@@ -3887,6 +4060,7 @@
    "lat": 1.3603,
    "lng": 103.8851,
    "inst": "",
+   "tags": [],
    "id": "N162",
    "source": "MUIS Mosque Directory"
   },
@@ -3911,6 +4085,7 @@
    "lat": 1.3327,
    "lng": 103.8474,
    "inst": "",
+   "tags": [],
    "id": "N163",
    "source": "MUIS Mosque Directory"
   },
@@ -3935,6 +4110,7 @@
    "lat": 1.3404,
    "lng": 103.847,
    "inst": "",
+   "tags": [],
    "id": "N164",
    "source": "MUIS Mosque Directory"
   },
@@ -3959,6 +4135,7 @@
    "lat": 1.3327,
    "lng": 103.8474,
    "inst": "",
+   "tags": [],
    "id": "N165",
    "source": "MUIS Mosque Directory"
   },
@@ -3983,6 +4160,7 @@
    "lat": 1.4491,
    "lng": 103.82,
    "inst": "",
+   "tags": [],
    "id": "N166",
    "source": "MUIS Mosque Directory"
   },
@@ -4007,6 +4185,7 @@
    "lat": 1.4406,
    "lng": 103.8009,
    "inst": "",
+   "tags": [],
    "id": "N167",
    "source": "MUIS Mosque Directory"
   },
@@ -4031,6 +4210,7 @@
    "lat": 1.3917,
    "lng": 103.8954,
    "inst": "",
+   "tags": [],
    "id": "N168",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4055,6 +4235,7 @@
    "lat": 1.37,
    "lng": 103.8495,
    "inst": "",
+   "tags": [],
    "id": "N169",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4079,6 +4260,7 @@
    "lat": 1.3917,
    "lng": 103.8954,
    "inst": "",
+   "tags": [],
    "id": "N170",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4103,6 +4285,7 @@
    "lat": 1.351,
    "lng": 103.8485,
    "inst": "",
+   "tags": [],
    "id": "N171",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4127,6 +4310,7 @@
    "lat": 1.3404,
    "lng": 103.847,
    "inst": "",
+   "tags": [],
    "id": "N172",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4151,6 +4335,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "",
+   "tags": [],
    "id": "W173",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4175,6 +4360,7 @@
    "lat": 1.2995,
    "lng": 103.7874,
    "inst": "",
+   "tags": [],
    "id": "W174",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4199,6 +4385,7 @@
    "lat": 1.3332,
    "lng": 103.7422,
    "inst": "",
+   "tags": [],
    "id": "W175",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4223,6 +4410,7 @@
    "lat": 1.3025,
    "lng": 103.7983,
    "inst": "",
+   "tags": [],
    "id": "W176",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4247,6 +4435,7 @@
    "lat": 1.3332,
    "lng": 103.7422,
    "inst": "",
+   "tags": [],
    "id": "W177",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4271,6 +4460,7 @@
    "lat": 1.2762,
    "lng": 103.7913,
    "inst": "",
+   "tags": [],
    "id": "W178",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4295,6 +4485,7 @@
    "lat": 1.3587,
    "lng": 103.7518,
    "inst": "",
+   "tags": [],
    "id": "W179",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4319,6 +4510,7 @@
    "lat": 1.3072,
    "lng": 103.79,
    "inst": "",
+   "tags": [],
    "id": "W180",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4343,6 +4535,7 @@
    "lat": 1.3854,
    "lng": 103.7443,
    "inst": "ITE",
+   "tags": [],
    "id": "W181",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4367,6 +4560,7 @@
    "lat": 1.3356,
    "lng": 103.7833,
    "inst": "NP",
+   "tags": [],
    "id": "W182",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4391,6 +4585,7 @@
    "lat": 1.3356,
    "lng": 103.7833,
    "inst": "NP",
+   "tags": [],
    "id": "W183",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4415,6 +4610,7 @@
    "lat": 1.3356,
    "lng": 103.7833,
    "inst": "NP",
+   "tags": [],
    "id": "W184",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4439,6 +4635,7 @@
    "lat": 1.3356,
    "lng": 103.7833,
    "inst": "NP",
+   "tags": [],
    "id": "W185",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4463,6 +4660,7 @@
    "lat": 1.3356,
    "lng": 103.7833,
    "inst": "NP",
+   "tags": [],
    "id": "W186",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4487,6 +4685,7 @@
    "lat": 1.3356,
    "lng": 103.7833,
    "inst": "NP",
+   "tags": [],
    "id": "W187",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4511,6 +4710,7 @@
    "lat": 1.3386,
    "lng": 103.7058,
    "inst": "NTU",
+   "tags": [],
    "id": "W188",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4535,6 +4735,7 @@
    "lat": 1.3386,
    "lng": 103.7058,
    "inst": "NTU",
+   "tags": [],
    "id": "W189",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4559,6 +4760,7 @@
    "lat": 1.3386,
    "lng": 103.7058,
    "inst": "NTU",
+   "tags": [],
    "id": "W190",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4583,6 +4785,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
+   "tags": [],
    "id": "W191",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4607,6 +4810,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
+   "tags": [],
    "id": "W192",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4631,6 +4835,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
+   "tags": [],
    "id": "W193",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4655,6 +4860,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
+   "tags": [],
    "id": "W194",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4679,6 +4885,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
+   "tags": [],
    "id": "W195",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4703,6 +4910,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
+   "tags": [],
    "id": "W196",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4727,6 +4935,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
+   "tags": [],
    "id": "W197",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4751,6 +4960,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
+   "tags": [],
    "id": "W198",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4775,6 +4985,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
+   "tags": [],
    "id": "W199",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4799,6 +5010,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
+   "tags": [],
    "id": "W200",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4823,6 +5035,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
+   "tags": [],
    "id": "W201",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4847,6 +5060,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
+   "tags": [],
    "id": "W202",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4871,6 +5085,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
+   "tags": [],
    "id": "W203",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4895,6 +5110,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
+   "tags": [],
    "id": "W204",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4919,6 +5135,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
+   "tags": [],
    "id": "W205",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4943,6 +5160,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
+   "tags": [],
    "id": "W206",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4967,6 +5185,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
+   "tags": [],
    "id": "W207",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -4991,6 +5210,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
+   "tags": [],
    "id": "W208",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -5015,6 +5235,7 @@
    "lat": 1.3311,
    "lng": 103.7971,
    "inst": "",
+   "tags": [],
    "id": "W209",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -5039,6 +5260,7 @@
    "lat": 1.3114,
    "lng": 103.7785,
    "inst": "SIT",
+   "tags": [],
    "id": "W210",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -5063,6 +5285,7 @@
    "lat": 1.3114,
    "lng": 103.7785,
    "inst": "SP",
+   "tags": [],
    "id": "W211",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -5087,6 +5310,7 @@
    "lat": 1.3114,
    "lng": 103.7785,
    "inst": "SP",
+   "tags": [],
    "id": "W212",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -5111,6 +5335,7 @@
    "lat": 1.3114,
    "lng": 103.7785,
    "inst": "SP",
+   "tags": [],
    "id": "W213",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -5135,6 +5360,7 @@
    "lat": 1.3114,
    "lng": 103.7785,
    "inst": "SP",
+   "tags": [],
    "id": "W214",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -5159,6 +5385,7 @@
    "lat": 1.3114,
    "lng": 103.7785,
    "inst": "SP",
+   "tags": [],
    "id": "W215",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -5183,6 +5410,7 @@
    "lat": 1.3356,
    "lng": 103.7833,
    "inst": "SUSS",
+   "tags": [],
    "id": "W216",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -5207,6 +5435,7 @@
    "lat": 1.3784,
    "lng": 103.7623,
    "inst": "",
+   "tags": [],
    "id": "W217",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -5231,6 +5460,7 @@
    "lat": 1.3332,
    "lng": 103.7422,
    "inst": "",
+   "tags": [],
    "id": "W218",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -5255,6 +5485,7 @@
    "lat": 1.3386,
    "lng": 103.7058,
    "inst": "",
+   "tags": [],
    "id": "W219",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -5279,6 +5510,7 @@
    "lat": 1.2945,
    "lng": 103.806,
    "inst": "",
+   "tags": [],
    "id": "W220",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -5303,6 +5535,7 @@
    "lat": 1.3311,
    "lng": 103.7971,
    "inst": "",
+   "tags": [],
    "id": "W221",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -5327,6 +5560,7 @@
    "lat": 1.3332,
    "lng": 103.7422,
    "inst": "",
+   "tags": [],
    "id": "W222",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -5351,6 +5585,7 @@
    "lat": 1.2762,
    "lng": 103.7913,
    "inst": "",
+   "tags": [],
    "id": "W223",
    "source": "MUIS Mosque Directory"
   },
@@ -5375,6 +5610,7 @@
    "lat": 1.3854,
    "lng": 103.7443,
    "inst": "",
+   "tags": [],
    "id": "W224",
    "source": "MUIS Mosque Directory"
   },
@@ -5399,6 +5635,7 @@
    "lat": 1.3311,
    "lng": 103.7971,
    "inst": "",
+   "tags": [],
    "id": "W225",
    "source": "MUIS Mosque Directory"
   },
@@ -5423,6 +5660,7 @@
    "lat": 1.3784,
    "lng": 103.7623,
    "inst": "",
+   "tags": [],
    "id": "W226",
    "source": "MUIS Mosque Directory"
   },
@@ -5447,6 +5685,7 @@
    "lat": 1.3854,
    "lng": 103.7443,
    "inst": "",
+   "tags": [],
    "id": "W227",
    "source": "MUIS Mosque Directory"
   },
@@ -5471,6 +5710,7 @@
    "lat": 1.3426,
    "lng": 103.7327,
    "inst": "",
+   "tags": [],
    "id": "W228",
    "source": "MUIS Mosque Directory"
   },
@@ -5495,6 +5735,7 @@
    "lat": 1.349,
    "lng": 103.7496,
    "inst": "",
+   "tags": [],
    "id": "W229",
    "source": "MUIS Mosque Directory"
   },
@@ -5519,6 +5760,7 @@
    "lat": 1.3386,
    "lng": 103.7058,
    "inst": "",
+   "tags": [],
    "id": "W230",
    "source": "MUIS Mosque Directory"
   },
@@ -5543,6 +5785,7 @@
    "lat": 1.3151,
    "lng": 103.7652,
    "inst": "",
+   "tags": [],
    "id": "W231",
    "source": "MUIS Mosque Directory"
   },
@@ -5567,6 +5810,7 @@
    "lat": 1.2945,
    "lng": 103.806,
    "inst": "",
+   "tags": [],
    "id": "W232",
    "source": "MUIS Mosque Directory"
   },
@@ -5591,6 +5835,7 @@
    "lat": 1.3332,
    "lng": 103.7422,
    "inst": "",
+   "tags": [],
    "id": "W233",
    "source": "MUIS Mosque Directory"
   },
@@ -5615,6 +5860,7 @@
    "lat": 1.2826,
    "lng": 103.782,
    "inst": "",
+   "tags": [],
    "id": "W234",
    "source": "MUIS Mosque Directory"
   },
@@ -5639,6 +5885,7 @@
    "lat": 1.2945,
    "lng": 103.806,
    "inst": "",
+   "tags": [],
    "id": "W235",
    "source": "MUIS Mosque Directory"
   },
@@ -5663,6 +5910,7 @@
    "lat": 1.3443,
    "lng": 103.721,
    "inst": "",
+   "tags": [],
    "id": "W236",
    "source": "MUIS Mosque Directory"
   },
@@ -5687,6 +5935,7 @@
    "lat": 1.2945,
    "lng": 103.806,
    "inst": "",
+   "tags": [],
    "id": "W237",
    "source": "MUIS Mosque Directory"
   },
@@ -5711,6 +5960,7 @@
    "lat": 1.3854,
    "lng": 103.7443,
    "inst": "",
+   "tags": [],
    "id": "W238",
    "source": "MUIS Mosque Directory"
   },
@@ -5735,6 +5985,7 @@
    "lat": 1.3114,
    "lng": 103.7785,
    "inst": "",
+   "tags": [],
    "id": "W239",
    "source": "MUIS Mosque Directory"
   },
@@ -5759,6 +6010,7 @@
    "lat": 1.3072,
    "lng": 103.79,
    "inst": "",
+   "tags": [],
    "id": "W240",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -5783,6 +6035,7 @@
    "lat": 1.4251,
    "lng": 103.762,
    "inst": "",
+   "tags": [],
    "id": "W241",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -5807,6 +6060,7 @@
    "lat": 1.3412,
    "lng": 103.7758,
    "inst": "",
+   "tags": [],
    "id": "W242",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -5831,6 +6085,7 @@
    "lat": 1.349,
    "lng": 103.7496,
    "inst": "",
+   "tags": [],
    "id": "W243",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -5855,6 +6110,7 @@
    "lat": 1.349,
    "lng": 103.7496,
    "inst": "",
+   "tags": [],
    "id": "W244",
    "source": "Community musollah directories, checked Dec 2026"
   },
@@ -5879,6 +6135,7 @@
    "lat": 1.349,
    "lng": 103.7496,
    "inst": "",
+   "tags": [],
    "id": "W245",
    "source": "Community musollah directories, checked Dec 2026"
   }
