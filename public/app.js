@@ -1,4 +1,4 @@
-/* Musollah v3.1.2 – Developed by MohdRiduan */
+/* Musollah v4.0.0 – Developed by MohdRiduan */
 (() => {
   "use strict";
   const ADMIN = "rid.learn@gmail.com";
@@ -94,6 +94,7 @@
     shop: { title: "Malls & Restaurants", hash: "malls-restaurants", sub: "Mall musollahs and halal eateries with a prayer space. Restaurant spaces are mainly for patrons – buy something or ask the staff first.", test: p => p.sub === "mall" || p.sub === "restaurant" },
     allQuiet: { title: "Quiet corners", hash: "quiet-corners", sub: "Reported quiet corners – not designated prayer places. Please respect the public space and don't obstruct others.", test: p => p.badge === "quiet", zones: true },
     allDed: { title: "Dedicated spaces", hash: "dedicated-spaces", sub: "Musollahs and prayer rooms in malls, offices, campuses, hotels, attractions and eateries (mosques listed separately).", test: p => p.sub !== "mosque" && p.badge !== "quiet" },
+    place: { title: "Malls & Places", hash: "malls-places", sub: "Malls, restaurants, attractions, hotels, sports places and landmarks. Restaurant spaces are mainly for patrons – buy something or ask the staff first.", test: p => (p.sub === "mall" || p.sub === "restaurant" || POI_SUBS.includes(p.sub)) && !isAir(p) },
     poi:  { title: "Places of Interest", hash: "places-of-interest", sub: "Attractions, hotels & convention centres, sports places, famous buildings and quiet corners across Singapore.", test: p => POI_SUBS.includes(p.sub) && !isAir(p) },
   };
   const SUB_ICON = Object.fromEntries(SUBS.map(s => [s[0], s[2]]));
@@ -174,6 +175,7 @@
            `<text class="pinTxt" y="-24" text-anchor="middle">${esc(state.pin.code)}</text></g>`;
     }
     const svg = $("#map");
+    if (!svg) return;
     svg.innerHTML = s;
     svg.querySelectorAll(".zone").forEach(el => {
       const go = () => openZone(el.dataset.z);
@@ -214,36 +216,22 @@
     const total = DATA.length;
     const mosques = DATA.filter(p => p.sub === "mosque").length;
     const quiet = DATA.filter(p => p.badge === "quiet").length;
-    const dedicated = total - mosques - quiet;
-    $("#summary").innerHTML = `
-      <div class="sumMain"><b>${total}</b><span>prayer places<br>across Singapore</span></div>
-      <div class="sumParts">
-        <button class="sumItem" data-go="mosq"><b>${mosques}</b><span>Mosques</span></button>
-        <button class="sumItem" data-go="ded"><b>${dedicated}</b><span>Dedicated spaces</span></button>
-        <button class="sumItem" data-go="quiet"><b>${quiet}</b><span>Quiet corners</span></button>
-      </div>`;
-    $("#summary").querySelectorAll(".sumItem").forEach(b => b.onclick = () => {
-      if (b.dataset.go === "mosq") openMode("mosq");
-      else if (b.dataset.go === "quiet") openSearchBadge("quiet");
-      else openSearchBadge("ded");
-    });
+    const rooms = total - mosques - quiet;
+    $("#summary").innerHTML = `<b>${total}</b> places · <a data-go="mosq"><b>${mosques}</b> mosques</a> · <a data-go="ded"><b>${rooms}</b> prayer rooms</a> · <a data-go="quiet"><b>${quiet}</b> quiet corners</a>`;
+    $("#summary").querySelectorAll("a").forEach(a => { a.tabIndex = 0; a.onclick = () => a.dataset.go === "mosq" ? openMode("mosq") : openSearchBadge(a.dataset.go); });
 
     const n = f => DATA.filter(f).length;
     const instCount = code => DATA.filter(p => p.sub === "institution" && instOf(p) === code).length;
-    const zc = countBy(DATA, p => p.zone);
+    const placeSubs = ["mall", "restaurant", "attraction", "hotel", "sports", "building", "quiet"];
     const rows = [
       { id: "mosq", title: "Mosques", desc: "All masjid, by zone", count: n(MODES.mosq.test),
         subs: ["N", "S", "E", "W"].map(z => ({ label: ZONES[z].name, count: n(p => p.sub === "mosque" && p.zone === z), go: () => openMode("mosq", "z:" + z) })) },
       { id: "air", title: "Airport", desc: "Changi & Jewel", count: n(isAir),
         subs: MODES.air.chips.map(([k, l]) => ({ label: l, count: n(p => isAir(p) && p.badge === k.slice(2)), go: () => openMode("air", k) })) },
-      { id: "inst", title: "Institutions", desc: "Universities, polys & campuses", count: n(p => p.sub === "institution"),
+      { id: "inst", title: "Campuses", desc: "Universities, polys & colleges", count: n(p => p.sub === "institution"),
         subs: INSTS.map(([c, name]) => ({ label: c === "OTHER" ? "Others" : c, title: name, count: instCount(c), go: () => openInst(c) })) },
-      { id: "poi", title: "Places of Interest", desc: "Attractions, hotels, sports & landmarks", count: n(MODES.poi.test),
-        subs: ["attraction", "hotel", "sports", "building", "quiet"].map(k => ({ label: SUB_NAME[k], count: n(p => MODES.poi.test(p) && p.sub === k), go: () => openMode("poi", k) })) },
-      { id: "shop", title: "Malls & Restaurants", desc: "Mall musollahs & halal eateries", count: n(MODES.shop.test),
-        subs: ["mall", "restaurant"].map(k => ({ label: SUB_NAME[k], count: n(p => p.sub === k), go: () => openMode("shop", k) })) },
-      { id: "zone", title: "Browse by zone", desc: "Map of North, South, East & West", count: total, map: true,
-        subs: ["N", "S", "E", "W"].map(z => ({ label: ZONES[z].name, count: zc[z] || 0, go: () => openZone(z), zone: z })) },
+      { id: "shop", title: "Malls & Places", desc: "Malls, eateries, attractions, hotels", count: n(MODES.place.test),
+        subs: placeSubs.map(k => ({ label: SUB_NAME[k], count: n(p => MODES.place.test(p) && p.sub === k), go: () => openMode("place", k) })) },
     ];
     const box = $("#browse");
     box.innerHTML = rows.map(r => `
@@ -255,9 +243,8 @@
           <span class="pm" aria-hidden="true"></span>
         </button>
         <div class="catBody" id="sub-${r.id}">
-          ${r.map ? '<div class="mapSlot"></div>' : ""}
           <div class="subGrid">${r.subs.filter(x => x.count).map((x, i) =>
-            `<button class="subBtn" type="button" data-i="${i}" ${x.title ? `title="${esc(x.title)}"` : ""} ${x.zone ? `style="--zc:${ZONES[x.zone].color}"` : ""}><span>${esc(x.label)}</span><em>${x.count}</em></button>`).join("")}</div>
+            `<button class="subBtn" type="button" data-i="${i}" ${x.title ? `title="${esc(x.title)}"` : ""}><span>${esc(x.label)}</span><em>${x.count}</em></button>`).join("")}</div>
         </div>
       </div>`).join("");
     rows.forEach(r => {
@@ -270,8 +257,40 @@
         open ? openRows.add(r.id) : openRows.delete(r.id);
       };
     });
-    const slot = box.querySelector(".mapSlot");
-    if (slot && !$("#map")) slot.appendChild($("#mapTpl").content.cloneNode(true));
+  }
+
+  // ---- nearest places on the home screen (after Near me or a postal code)
+  const nearName = n => n.code === "you" ? "you" : n.code;
+  function setNear(loc) {
+    state.near = loc; state.pin = loc.code === "you" ? null : loc;
+    const items = DATA.map(p => ({ p, d: p.postal === loc.code ? 0 : dist(loc, p) })).sort((a, b) => a.d - b.d).slice(0, 3)
+      .map(({ p, d }) => Object.assign({}, p, { _d: d, _same: p.postal === loc.code }));
+    $("#nearTitle").textContent = loc.code === "you" ? "Nearest to you" : `Nearest to ${loc.code}`;
+    $("#nearSub").textContent = loc.code === "you" ? "Using your current location. Distances are straight-line estimates."
+      : `📮 ${loc.label}${loc.zone ? ` · ${ZONES[loc.zone].name} zone` : ""}. ${loc.exact ? "" : "Distances are estimated from the postal sector."}`;
+    $("#nearList").innerHTML = items.map(card).join("");
+    $("#nearList").querySelectorAll(".card").forEach(c => toggleCard(c, true));
+    $("#nearest").hidden = false;
+    goHome(true);
+    $("#nearest").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+  function clearNear() {
+    state.near = null; state.pin = null; $("#nearest").hidden = true; $("#search").value = "";
+    history.replaceState(null, "", location.pathname);
+  }
+  function nearMe() {
+    const btn = $("#nearBtn"), msg = $("#postalMsg");
+    if (!navigator.geolocation) { msg.textContent = "Location isn't available on this device – type a postal code instead."; return; }
+    btn.classList.add("busy"); msg.textContent = "Finding your location…";
+    navigator.geolocation.getCurrentPosition(pos => {
+      btn.classList.remove("busy"); msg.textContent = "";
+      const loc = { lat: pos.coords.latitude, lng: pos.coords.longitude, code: "you", label: "Your location", exact: false };
+      let best = null, bd = 1e9;
+      for (const st of Object.values(STATIONS)) { const d = dist(loc, st); if (d < bd) { bd = d; best = st; } }
+      loc.zone = best ? best.zone : null;
+      setNear(loc);
+    }, () => { btn.classList.remove("busy"); msg.textContent = "Couldn't get your location. Allow location access, or type a 6-digit postal code."; },
+    { enableHighAccuracy: true, timeout: 10000, maximumAge: 60000 });
   }
 
   // Open a list of all places of one kind: "quiet" corners, or "ded" (dedicated musollahs & prayer rooms).
@@ -294,8 +313,8 @@
     show(true); render();
   }
 
-  function goHome() {
-    state.mode = "home"; state.zone = null; state.near = null; state.q = ""; state.inst = null;
+  function goHome(keepNear) {
+    state.mode = "home"; state.zone = null; if (keepNear !== true) { state.near = null; } state.q = ""; state.inst = null;
     $("#search").value = "";
     history.replaceState(null, "", location.pathname);
     show(false);
@@ -330,19 +349,13 @@
     return { lat, lng, code, label, zone: best ? best.zone : null, exact: false };
   }
 
-  function postalSearch(e) {
-    if (e) e.preventDefault();
-    const code = $("#postal").value.replace(/\D/g, "");
+  function postalSearch(code) {
     const msg = $("#postalMsg");
-    if (code.length !== 6) { msg.textContent = "Please enter a 6-digit Singapore postal code, e.g. 560608."; return; }
     const loc = lookupPostal(code);
     if (!loc) { msg.textContent = `“${code}” doesn't look like a Singapore postal code (first 2 digits should be 01–82).`; return; }
     msg.textContent = "";
-    state.near = loc; state.pin = loc;
-    state.mode = "near"; state.zone = null; state.sub = "all"; state.q = ""; state.inst = null; $("#search").value = "";
-    drawMap();
     history.replaceState(null, "", "#postal-" + code);
-    show(true); render();
+    setNear(loc);
   }
 
   function baseSet() {
@@ -354,6 +367,7 @@
       const q = state.q.toLowerCase();
       set = set.filter(p => [p.name, p.area, p.mrt, p.address, p.where, SUB_NAME[p.sub], ...(p.tags || []).map(t => SUB_NAME[t])].join(" ").toLowerCase().includes(q));
     }
+    const fz = $("#fZone").value; if (fz) set = set.filter(p => p.zone === fz);
     if ($("#fWudhu").checked) set = set.filter(p => p.wudhu === "yes");
     if ($("#fSep").checked) set = set.filter(p => p.separate === "yes");
     const b = $("#fBadge").value; if (b) set = set.filter(p => p.badge === b);
@@ -361,14 +375,16 @@
   }
 
   function render() {
+    const fc = ["fZone", "fBadge"].filter(id => $("#" + id).value).length + ["fWudhu", "fSep"].filter(id => $("#" + id).checked).length;
+    $("#fCount").textContent = fc ? `(${fc})` : "";
     const z = state.zone;
     let title, sub;
     if (state.mode === "inst") return renderInst();
     if (MODES[state.mode]) { title = MODES[state.mode].title; sub = MODES[state.mode].sub; }
     else if (state.near) {
       const n = state.near;
-      title = `Near ${esc(n.code)}`;
-      sub = `📮 ${esc(n.label)}${n.zone ? ` · ${ZONES[n.zone].name} zone` : ""}. ` +
+      title = n.code === "you" ? "Near you" : `Near ${esc(n.code)}`;
+      sub = `${n.code === "you" ? "📍" : "📮"} ${esc(n.label)}${n.zone ? ` · ${ZONES[n.zone].name} zone` : ""}. ` +
         (n.exact ? "Listed place at this postal code shown first; others sorted by distance." :
           "Sorted by straight-line distance from the postal sector – distances and walk times are approximate.");
     }
@@ -466,8 +482,8 @@
     const rep = mailto(`Musollah update: ${p.name}`, `Place: ${p.name} (${p.id})\nWhat changed (moved / closed / new details):\n\n`);
     const walk = p._same ? `At this postal code`
       : p._d != null
-      ? (p._d < 1 ? `Under 1 km from ${esc(state.near.code)} (approx.)`
-        : `~${p._d.toFixed(1)} km from ${esc(state.near.code)}${p._d <= 3 ? ` · ~${Math.round(p._d * 1300 / 80)} min walk (est.)` : ""}`)
+      ? (p._d < 1 ? `Under 1 km from ${esc(nearName(state.near))} (approx.)`
+        : `~${p._d.toFixed(1)} km from ${esc(nearName(state.near))}${p._d <= 3 ? ` · ~${Math.round(p._d * 1300 / 80)} min walk (est.)` : ""}`)
       : p.walk != null ? `~${p.walk} min walk from ${esc(p.mrt)} (est.)` : `Nearest: ${esc(p.mrt)}`;
     return `<article class="card" id="${p.id}" style="--zc:${ZONES[p.zone].color}">
       <button class="cardHead" type="button" aria-expanded="false" aria-controls="${p.id}-d">
@@ -514,6 +530,7 @@
     $("#kKm").textContent = `${Math.round(km).toLocaleString("en-SG")} km`;
     $("#kDir").textContent = `Qibla ${Math.round(deg)}° ${c}`;
     $("#qNeedle").setAttribute("transform", `rotate(${deg.toFixed(1)} 20 20)`);
+    $("#qMini").setAttribute("transform", `rotate(${deg.toFixed(1)} 12 12)`);
     $("#kaaba").setAttribute("aria-label", `Ka'aba in Mecca is about ${Math.round(km)} kilometres away. Qibla direction ${Math.round(deg)} degrees, ${longDir(c)}.`);
     $("#qiblaFoot").innerHTML = `<strong>Qibla from Singapore:</strong> about ${Math.round(deg)}° (${longDir(c)}) · Ka‘aba is ~${Math.round(km).toLocaleString("en-SG")} km away (great-circle distance).`;
   }
@@ -531,15 +548,33 @@
     $("#homeBtn").onclick = goHome;
     $("#homeBtn").onkeydown = e => { if (e.key === "Enter") goHome(); };
     $("#backBtn").onclick = goHome;
-    $("#postalForm").addEventListener("submit", postalSearch);
-    $("#postal").addEventListener("input", e => { e.target.value = e.target.value.replace(/\D/g, "").slice(0, 6); $("#postalMsg").textContent = ""; });
+    $("#nearBtn").onclick = nearMe;
+    $("#nearClear").onclick = clearNear;
+    $("#nearAll").onclick = () => { state.mode = "near"; state.zone = null; state.sub = "all"; state.q = ""; show(true); render(); };
+    $("#nearList").addEventListener("click", e => { const h = e.target.closest(".cardHead"); if (h) toggleCard(h.closest(".card")); });
+    $("#searchForm").addEventListener("submit", e => {
+      e.preventDefault();
+      const v = $("#search").value.trim();
+      if (/^\d{6}$/.test(v)) postalSearch(v);
+    });
+    $("#qiblaBtn").onclick = () => {
+      const k = $("#kaaba"), open = k.hidden;
+      k.hidden = !open; $("#qiblaBtn").setAttribute("aria-expanded", open);
+    };
     for (const m of Object.keys(MODES)) { const b = document.getElementById(m + "Btn"); if (b) b.onclick = () => openMode(m); }
-    ["fWudhu", "fSep", "fBadge"].forEach(id => $("#" + id).onchange = render);
+    ["fZone", "fWudhu", "fSep", "fBadge"].forEach(id => $("#" + id).onchange = render);
     let tmr;
     $("#search").oninput = e => {
       clearTimeout(tmr);
       tmr = setTimeout(() => {
-        state.q = e.target.value.trim(); state.near = null; state.zone = null; state.mode = "search";
+        const v = e.target.value.trim();
+        $("#postalMsg").textContent = "";
+        if (/^\d+$/.test(v)) {                       // digits = postal code
+          if (v.length === 6) postalSearch(v);
+          else $("#postalMsg").textContent = "Postal code: keep typing all 6 digits (e.g. 560608).";
+          return;
+        }
+        state.q = v; state.near = null; state.zone = null; state.mode = "search";
         if (!state.q) { show(false); return; }
         state.sub = "all"; show(true); render();
         $("#search").focus();
@@ -564,7 +599,8 @@
     if (h === "restaurants") return openMode("shop", "restaurant");
     if (h === "hospitals") return;
     const m = h.match(/^postal-(\d{6})$/);
-    if (m) { $("#postal").value = m[1]; return postalSearch(); }
+    if (m) { $("#search").value = m[1]; return postalSearch(m[1]); }
+    if (h === "malls-restaurants" || h === "places-of-interest") return openMode("place");
     const z = Object.keys(ZONES).find(k => ZONES[k].name.toLowerCase() === h);
     if (z) openZone(z);
   }

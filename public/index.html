@@ -26,7 +26,10 @@
     </div>
   </div>
   <div class="topRight">
-    <div class="kaaba" id="kaaba" title="Great-circle distance and Qibla bearing from central Singapore">
+    <button class="iconBtn" id="qiblaBtn" type="button" aria-label="Qibla direction and distance to the Ka'aba" aria-expanded="false" aria-controls="kaaba">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><g id="qMini"><path d="M12 5.2 14.2 12 12 13.4 9.8 12z" fill="currentColor" stroke="none"/><path d="M12 18.8 14.2 12 12 10.6 9.8 12z" fill="currentColor" stroke="none" opacity=".35"/></g></svg>
+    </button>
+    <div class="kaaba" id="kaaba" hidden title="Great-circle distance and Qibla bearing from central Singapore">
       <svg class="qarrow" id="qArrow" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5" class="qring"/><text x="20" y="7.5" class="qn">N</text><g id="qNeedle"><path class="qneedle" d="M20 6.5 24.5 21h-9z"/></g><circle cx="20" cy="20" r="2.4" class="qhub"/></svg>
       <div class="kTxt">
         <span class="kLbl">🕋 Ka‘aba, Mecca</span>
@@ -39,16 +42,20 @@
 </header>
 
 <main id="app">
-  <div class="searchRow">
-    <input id="search" type="search" placeholder="Search a place, area or MRT…" autocomplete="off" aria-label="Search">
-    <form class="postal" id="postalForm" autocomplete="off">
-      <input id="postal" inputmode="numeric" maxlength="6" placeholder="Postal code" aria-label="Singapore postal code (6 digits)">
-      <button class="primary" type="submit">📮 Find</button>
-    </form>
-  </div>
+  <form class="searchRow" id="searchForm" autocomplete="off" role="search">
+    <input id="search" type="search" enterkeyhint="search" placeholder="Place, MRT or postal code…" aria-label="Search by place name, MRT station or 6-digit postal code">
+    <button class="primary nearBtn" id="nearBtn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3"/><circle cx="12" cy="12" r="7"/></svg> Near me</button>
+  </form>
   <p class="postalMsg" id="postalMsg" role="status"></p>
   <section id="home">
-    <div class="summary" id="summary" aria-label="Summary of prayer places"></div>
+    <section class="nearest" id="nearest" hidden aria-live="polite">
+      <div class="nearHead"><h2 id="nearTitle">Nearest to you</h2><button class="ghost small" id="nearClear" type="button">Clear</button></div>
+      <p class="muted small" id="nearSub"></p>
+      <div class="list" id="nearList"></div>
+      <button class="ghost seeAll" id="nearAll" type="button">See all nearby →</button>
+    </section>
+    <p class="sumLine" id="summary" aria-label="Summary of prayer places"></p>
+    <h2 class="browseHead">Browse</h2>
     <div class="browse" id="browse"></div>
     <p class="ayah">“…and the places of prayer are for Allah.” <span>— Al-Jinn 72:18</span></p>
   </section>
@@ -65,7 +72,10 @@
       <p id="viewSub" class="muted"></p>
     </div>
     <div class="chips" id="subChips" role="tablist" aria-label="Sub-groups"></div>
-    <div class="filters" id="filters">
+    <details class="filtersBox" id="filtersBox">
+      <summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg> Filters <span id="fCount"></span></summary>
+      <div class="filters" id="filters">
+      <select id="fZone" aria-label="Zone"><option value="">All zones</option><option value="N">North</option><option value="S">South</option><option value="E">East</option><option value="W">West</option></select>
       <label><input type="checkbox" id="fWudhu"> Wudhu on site</label>
       <label><input type="checkbox" id="fSep"> Separate men / women</label>
       <select id="fBadge" aria-label="Type">
@@ -74,7 +84,8 @@
         <option value="known">🟡 Known corner</option>
         <option value="quiet">🔵 Quiet corner</option>
       </select>
-    </div>
+          </div>
+    </details>
     <div id="list" class="list"></div>
   </section>
 </main>
@@ -89,7 +100,7 @@
   <div class="disclaimer"><strong>Disclaimer:</strong> Informal places listed here (🔵 quiet corners and some 🟡 known corners) are not designated prayer places – they are simply quiet corners. As Muslims, we should respect public spaces and not obstruct or inconvenience others.</div>
   <p id="qiblaFoot"><strong>Qibla from Singapore:</strong> about 293° (west-north-west).</p>
   <p class="muted">Walking times and map dots are estimates from the nearest MRT/LRT station. Postal code search uses the postal sector (first 2 digits), so distances are approximate. Prayer rooms can move or close — please confirm on site. Mosque data: MUIS Mosque Directory. Musollah data: community directories (MusollahSG, HHWT, TheSmartLocal and others), checked Dec 2026.</p>
-  <p class="credit">Musollah v3.1.2 · Developed by MohdRiduan</p>
+  <p class="credit">Musollah v4.0.0 · Developed by MohdRiduan</p>
 </footer>
 
 <dialog id="suggest">
