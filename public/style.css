@@ -62,7 +62,7 @@ button:active{transform:scale(.97)}
 #map .dot{pointer-events:none;stroke:var(--card);stroke-width:.6}
 #map text{font-family:Amiri,serif;font-weight:700;fill:var(--green);pointer-events:none;paint-order:stroke;stroke:var(--card);stroke-width:3px;stroke-linejoin:round}
 #map .zlabel{font-size:15px}
-#map .zcount{font-family:"Nunito Sans";font-size:9px;font-weight:600;fill:var(--muted)}
+#map .zcount{font-family:"Nunito Sans",system-ui,sans-serif;font-size:9px;font-weight:600;fill:var(--muted)}
 figcaption{text-align:center;font-size:12px;color:var(--muted);margin-top:4px}
 .zoneCards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
 @media(min-width:720px){.zoneCards{grid-template-columns:repeat(4,1fr)}}
@@ -204,3 +204,44 @@ body{background:radial-gradient(1200px 600px at 85% -10%,#10302A 0%,transparent 
 @media (prefers-reduced-motion:reduce){.stars i{animation:none;opacity:.6}}
 .top{padding-right:120px}
 @media(max-width:480px){.top{padding-right:18px}.stars{width:120px;height:80px}}
+
+/* ---- v2.1.0 pro shortcuts ---- */
+.shortcuts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 16px}
+.shortcut,.shortcut + .shortcut,.shortcut + .shortcut + .shortcut{
+  display:flex;align-items:center;gap:12px;text-align:left;padding:14px;border-radius:16px;color:var(--ink);
+  background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,0)),var(--card);
+  border:1px solid var(--line);box-shadow:var(--shadow);transition:border-color .2s,transform .15s,background .2s}
+.shortcut:hover,.shortcut:focus-visible{border-color:rgba(216,180,106,.6);transform:translateY(-1px);outline:none}
+.sIc{flex:0 0 44px;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:0;color:var(--gold);
+  background:linear-gradient(135deg,rgba(216,180,106,.20),rgba(111,184,165,.10));border:1px solid rgba(216,180,106,.32)}
+.sIc svg{width:22px;height:22px}
+.sTx{min-width:0}
+.shortcut b{display:block;font-size:15px;font-weight:700;letter-spacing:.1px;color:var(--ink)}
+.shortcut small{display:block;font-size:12.5px;color:var(--muted);opacity:1;margin-top:2px;line-height:1.35}
+.sCount{display:inline-block;font-style:normal;font-size:11px;font-weight:700;letter-spacing:.4px;color:var(--gold);margin-top:5px;text-transform:uppercase}
+.sGo{flex:0 0 18px;width:18px;height:18px;margin-left:auto;color:var(--muted);transition:transform .15s,color .15s}
+.shortcut:hover .sGo{transform:translateX(2px);color:var(--gold)}
+@media(max-width:640px){.shortcuts{grid-template-columns:1fr}.shortcut:last-child{grid-column:auto}}
+
+/* ---- v2.1.0 pro map ---- */
+.mapWrap{background:linear-gradient(180deg,#0B1F1A,#081814);border-color:#1C3832}
+#map .grid{stroke:#ffffff;stroke-opacity:.035;stroke-width:.5}
+#map .land{fill:#12302A}
+#map .islet{fill:#0F2722;stroke:#2B4A43;stroke-width:.5;stroke-dasharray:1.5 1.5}
+#map .zone{stroke:none}
+#map .zone:not(.lit){opacity:.30}
+#map .zone.lit{opacity:.85;filter:saturate(1.2) brightness(1.05)}
+#map .zsep{fill:none;stroke:#06140F;stroke-width:1.4}
+#map .outline{fill:none;stroke:#D8B46A;stroke-width:.9;stroke-opacity:.75}
+#map .dot{fill:#F4EBD3;stroke:none}
+#map .dotGlow{fill:#D8B46A;opacity:.35}
+#map text{font-family:"Nunito Sans",system-ui,sans-serif;stroke:none;paint-order:normal}
+#map .zl rect{fill:rgba(6,20,15,.78);stroke:rgba(216,180,106,.35);stroke-width:.6}
+#map .zlabel{font-size:8.5px;font-weight:800;letter-spacing:1.6px;fill:#ECE5D3}
+#map .zcount{font-size:7px;font-weight:700;fill:#D8B46A;letter-spacing:.3px}
+#map .mapNote{font-size:7px;font-weight:600;fill:#9FB2AA;letter-spacing:.6px}
+#map .compass circle{fill:rgba(6,20,15,.7);stroke:rgba(216,180,106,.4);stroke-width:.6}
+#map .compass .cN{fill:#D8B46A}#map .compass .cS{fill:#3C5A53}
+#map .compass text{font-size:7px;font-weight:800;fill:#D8B46A}
+#map .scale path{fill:none;stroke:#9FB2AA;stroke-width:.8}
+#map .scale text{font-size:6.5px;font-weight:700;fill:#9FB2AA}

@@ -302,17 +302,6 @@ for t, where in [
         access="Airside only – after immigration (passengers)",
         notes="Changi's prayer rooms are in transit areas only; Jewel has no official prayer room.", area="Changi Airport")
 QUIET = "Not an official prayer area. Keep walkways clear, bring your own mat, and move if staff ask."
-add("Changi T3 – Level B3 quiet corner", "E", "quiet", "quiet", CH, "Changi Airport", 3,
-    where="Level B3, Terminal 3 (landside). Exact landmark to be added.", wudhu="nearby", wudhu_note="Use nearest toilet first",
-    notes=QUIET, access="Public (landside)", area="Changi Airport")
-add("Changi T2 – carpark corner", "E", "quiet", "quiet", CH, "Changi Airport", 5,
-    where="Quiet corner in the carpark near Terminal 2. Exact lot/zone to be added.", wudhu="nearby",
-    wudhu_note="Use nearest toilet first", notes=QUIET, access="Public (landside)", area="Changi Airport")
-add("Jewel – open space on the walkway toward T1", "E", "quiet", "quiet", "78 Airport Boulevard, Jewel Changi Airport, Singapore 819666",
-    "Changi Airport", 3, where="Quiet open space along the Jewel link toward Terminal 1. Exact landmark to be added.",
-    wudhu="nearby", wudhu_note="Use nearest toilet first", notes=QUIET + " Jewel itself has no official prayer room.",
-    access="Public (landside)", area="Jewel")
-
 # ---- NORTH (Woodlands, Sembawang, Yishun, Mandai, AMK, Bishan, Toa Payoh, Serangoon, Hougang, Sengkang, Punggol)
 add("Causeway Point", "N", "mall", "official", "1 Woodlands Square, Singapore 738099", "Woodlands", 2,
     where="Level 5, near the service lifts – via the corridor next to Dian Xiao Er.", wudhu="no", wudhu_note="Take wudhu before coming up", separate="yes", area="Woodlands")
@@ -379,13 +368,6 @@ add("Ghim Moh void-deck musollah", "W", "quiet", "known", "Block 2 Ghim Moh Road
     where="Block 2 void deck – community surau since 1978.", wudhu="yes", wudhu_note="Wudhu hose", items="Prayer mats, telekung", area="Ghim Moh")
 
 # ---- CHANGI T1 quiet corner (user-shared, v1.1.0)
-add("Changi T1 – Viewing Mall pillars (Level 2)", "E", "quiet", "quiet", CH, "Changi Airport", 5,
-    where="1) Go to Terminal 1, Level 2. 2) Enter from the Departure Hall. 3) Walk toward the Dining Area. "
-          "4) Continue past Andes. 5) Go further in until you reach the Viewing Mall. "
-          "6) Look for the pillars – the area around them is a quiet corner suitable for prayer.",
-    wudhu="nearby", wudhu_note="Toilets nearby (above the Departure Hall)", notes=QUIET,
-    access="Public (landside) – also reachable from Jewel via the T1 link", area="Changi Airport T1")
-
 # ---------------------------------------------------------------- CAMPUSES (v1.1.0)
 # Community sources (student Muslim societies, MusollahSG, musollah.com, prayertime.sg, SIT TA Society guide).
 # Many are student-maintained staircase landings; some need a campus access card.
@@ -593,6 +575,34 @@ eatery("555 Halal Thai (Gallop Kranji)", "W", "10 Neo Tiew Lane 2, Singapore 718
        "Separate musollahs for male and female patrons.", separate="yes", access="Car or bus recommended",
        notes=EAT + " The operating company's registration was struck off in Nov 2025 – the restaurant may have closed. Check before going.", area="Kranji")
 
+
+# ---------------------------------------------------------------- CHANGI quiet corners (v2.1.0, reported by Ridz)
+CHANGI_Q = ("Reported quiet corner – not a designated prayer place. Please respect other users as this is a public space: "
+            "do not obstruct or inconvenience others, and find an alternate quiet space if the area is busy.")
+def changi(name, address, where, wudhu_note="Toilet nearby", area="Changi Airport"):
+    add(name, "E", "quiet", "quiet", address, "Changi Airport", 5, where=where, wudhu="nearby", wudhu_note=wudhu_note,
+        items="Bring your own prayer mat", notes=CHANGI_Q, access="Public (landside) – no boarding pass needed", area=area)
+
+changi("Changi T1 – Level 2 viewing area (past Andes)", "80 Airport Boulevard, Terminal 1, Singapore 819642",
+       "Take the escalator or lift to Level 2 (dining floor). Walk towards the viewing space after you pass Andes restaurant – there are a few quiet corners there.",
+       wudhu_note="Use the nearest toilet on Level 2", area="Terminal 1")
+changi("Changi T2 – Level 3 behind JW Grill / PappaRich", "60 Airport Boulevard, Terminal 2, Singapore 819643",
+       "Take the escalator or lift to Level 3 (dining floor). Walk towards the viewing space past JW Grill / PappaRich – quiet corner at the back of the restaurants.",
+       area="Terminal 2")
+changi("Changi T2 – Level 1 behind McDonald's", "60 Airport Boulevard, Terminal 2, Singapore 819643",
+       "Take the escalator or lift to Level 1. The quiet corner is in between, at the back of McDonald's and Crave / Heavenly Wang.",
+       area="Terminal 2")
+changi("Changi T3 – Basement 3 open space", "65 Airport Boulevard, Terminal 3, Singapore 819663",
+       "Take the escalator or lift to B3 at either end of the terminal – a large open space where young people sometimes practise dance. "
+       "Or go down from the food court (Eighteen Chefs) travelator towards B3. A few quiet corners there.",
+       area="Terminal 3")
+changi("Changi T4 – Arrival level, towards Jurassic Mile", "10 Airport Boulevard, Terminal 4, Singapore 819665",
+       "Take the escalator or lift to the Arrival level (same as road level). Go to the right-side end of the terminal, towards Jurassic Mile – some quiet corners there.",
+       area="Terminal 4")
+changi("Jewel – walkway to T1, near the two glass lifts", "78 Airport Boulevard, Jewel Changi Airport, Singapore 819666",
+       "On the in-between walkway from Jewel to Terminal 1, heading towards the bus station access. Before you reach it there is a quiet space near the two sets of transparent lifts.",
+       wudhu_note="Use the nearest toilet in Jewel or T1", area="Jewel")
+
 # ---------------------------------------------------------------- write
 zone_order = {"S": 0, "E": 1, "N": 2, "W": 3}
 places.sort(key=lambda p: (zone_order[p["zone"]], p["sub"], p["name"]))
@@ -604,7 +614,7 @@ for i, p in enumerate(places, 1):
 out = os.path.join(ROOT, "public", "data")
 stations = {k: {"lat": v[0], "lng": v[1], "zone": v[2]} for k, v in STATIONS.items()}
 with open(os.path.join(out, "places.json"), "w", encoding="utf-8") as f:
-    json.dump({"version": "2.0.0", "updated": "2026-12-12", "places": places, "stations": stations},
+    json.dump({"version": "2.1.0", "updated": "2026-12-12", "places": places, "stations": stations},
               f, ensure_ascii=False, indent=1)
 fields = ["id", "name", "zone", "sub", "badge", "area", "address", "postal", "where", "wudhu", "wudhuNote",
           "separate", "items", "mrt", "walk", "access", "hours", "notes", "lat", "lng", "inst", "source"]

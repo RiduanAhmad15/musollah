@@ -1,5 +1,5 @@
 {
- "version": "2.0.0",
+ "version": "2.1.0",
  "updated": "2026-12-12",
  "places": [
   {
@@ -2835,23 +2835,23 @@
    "source": "MUIS Mosque Directory"
   },
   {
-   "name": "Changi T1 – Viewing Mall pillars (Level 2)",
+   "name": "Changi T1 – Level 2 viewing area (past Andes)",
    "zone": "E",
    "sub": "quiet",
    "badge": "quiet",
-   "area": "Changi Airport T1",
-   "address": "Airport Boulevard, Singapore 819642",
+   "area": "Terminal 1",
+   "address": "80 Airport Boulevard, Terminal 1, Singapore 819642",
    "postal": "819642",
-   "where": "1) Go to Terminal 1, Level 2. 2) Enter from the Departure Hall. 3) Walk toward the Dining Area. 4) Continue past Andes. 5) Go further in until you reach the Viewing Mall. 6) Look for the pillars – the area around them is a quiet corner suitable for prayer.",
+   "where": "Take the escalator or lift to Level 2 (dining floor). Walk towards the viewing space after you pass Andes restaurant – there are a few quiet corners there.",
    "wudhu": "nearby",
-   "wudhuNote": "Toilets nearby (above the Departure Hall)",
+   "wudhuNote": "Use the nearest toilet on Level 2",
    "separate": "unknown",
-   "items": "",
+   "items": "Bring your own prayer mat",
    "mrt": "Changi Airport",
    "walk": 5,
-   "access": "Public (landside) – also reachable from Jewel via the T1 link",
+   "access": "Public (landside) – no boarding pass needed",
    "hours": "",
-   "notes": "Not an official prayer area. Keep walkways clear, bring your own mat, and move if staff ask.",
+   "notes": "Reported quiet corner – not a designated prayer place. Please respect other users as this is a public space: do not obstruct or inconvenience others, and find an alternate quiet space if the area is busy.",
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
@@ -2859,23 +2859,23 @@
    "source": "User-submitted (Ridz)"
   },
   {
-   "name": "Changi T2 – carpark corner",
+   "name": "Changi T2 – Level 1 behind McDonald's",
    "zone": "E",
    "sub": "quiet",
    "badge": "quiet",
-   "area": "Changi Airport",
-   "address": "Airport Boulevard, Singapore 819642",
-   "postal": "819642",
-   "where": "Quiet corner in the carpark near Terminal 2. Exact lot/zone to be added.",
+   "area": "Terminal 2",
+   "address": "60 Airport Boulevard, Terminal 2, Singapore 819643",
+   "postal": "819643",
+   "where": "Take the escalator or lift to Level 1. The quiet corner is in between, at the back of McDonald's and Crave / Heavenly Wang.",
    "wudhu": "nearby",
-   "wudhuNote": "Use nearest toilet first",
+   "wudhuNote": "Toilet nearby",
    "separate": "unknown",
-   "items": "",
+   "items": "Bring your own prayer mat",
    "mrt": "Changi Airport",
    "walk": 5,
-   "access": "Public (landside)",
+   "access": "Public (landside) – no boarding pass needed",
    "hours": "",
-   "notes": "Not an official prayer area. Keep walkways clear, bring your own mat, and move if staff ask.",
+   "notes": "Reported quiet corner – not a designated prayer place. Please respect other users as this is a public space: do not obstruct or inconvenience others, and find an alternate quiet space if the area is busy.",
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
@@ -2883,23 +2883,23 @@
    "source": "User-submitted (Ridz)"
   },
   {
-   "name": "Changi T3 – Level B3 quiet corner",
+   "name": "Changi T2 – Level 3 behind JW Grill / PappaRich",
    "zone": "E",
    "sub": "quiet",
    "badge": "quiet",
-   "area": "Changi Airport",
-   "address": "Airport Boulevard, Singapore 819642",
-   "postal": "819642",
-   "where": "Level B3, Terminal 3 (landside). Exact landmark to be added.",
+   "area": "Terminal 2",
+   "address": "60 Airport Boulevard, Terminal 2, Singapore 819643",
+   "postal": "819643",
+   "where": "Take the escalator or lift to Level 3 (dining floor). Walk towards the viewing space past JW Grill / PappaRich – quiet corner at the back of the restaurants.",
    "wudhu": "nearby",
-   "wudhuNote": "Use nearest toilet first",
+   "wudhuNote": "Toilet nearby",
    "separate": "unknown",
-   "items": "",
+   "items": "Bring your own prayer mat",
    "mrt": "Changi Airport",
-   "walk": 3,
-   "access": "Public (landside)",
+   "walk": 5,
+   "access": "Public (landside) – no boarding pass needed",
    "hours": "",
-   "notes": "Not an official prayer area. Keep walkways clear, bring your own mat, and move if staff ask.",
+   "notes": "Reported quiet corner – not a designated prayer place. Please respect other users as this is a public space: do not obstruct or inconvenience others, and find an alternate quiet space if the area is busy.",
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
@@ -2907,27 +2907,75 @@
    "source": "User-submitted (Ridz)"
   },
   {
-   "name": "Jewel – open space on the walkway toward T1",
+   "name": "Changi T3 – Basement 3 open space",
+   "zone": "E",
+   "sub": "quiet",
+   "badge": "quiet",
+   "area": "Terminal 3",
+   "address": "65 Airport Boulevard, Terminal 3, Singapore 819663",
+   "postal": "819663",
+   "where": "Take the escalator or lift to B3 at either end of the terminal – a large open space where young people sometimes practise dance. Or go down from the food court (Eighteen Chefs) travelator towards B3. A few quiet corners there.",
+   "wudhu": "nearby",
+   "wudhuNote": "Toilet nearby",
+   "separate": "unknown",
+   "items": "Bring your own prayer mat",
+   "mrt": "Changi Airport",
+   "walk": 5,
+   "access": "Public (landside) – no boarding pass needed",
+   "hours": "",
+   "notes": "Reported quiet corner – not a designated prayer place. Please respect other users as this is a public space: do not obstruct or inconvenience others, and find an alternate quiet space if the area is busy.",
+   "lat": 1.3573,
+   "lng": 103.9886,
+   "inst": "",
+   "id": "E122",
+   "source": "User-submitted (Ridz)"
+  },
+  {
+   "name": "Changi T4 – Arrival level, towards Jurassic Mile",
+   "zone": "E",
+   "sub": "quiet",
+   "badge": "quiet",
+   "area": "Terminal 4",
+   "address": "10 Airport Boulevard, Terminal 4, Singapore 819665",
+   "postal": "819665",
+   "where": "Take the escalator or lift to the Arrival level (same as road level). Go to the right-side end of the terminal, towards Jurassic Mile – some quiet corners there.",
+   "wudhu": "nearby",
+   "wudhuNote": "Toilet nearby",
+   "separate": "unknown",
+   "items": "Bring your own prayer mat",
+   "mrt": "Changi Airport",
+   "walk": 5,
+   "access": "Public (landside) – no boarding pass needed",
+   "hours": "",
+   "notes": "Reported quiet corner – not a designated prayer place. Please respect other users as this is a public space: do not obstruct or inconvenience others, and find an alternate quiet space if the area is busy.",
+   "lat": 1.3573,
+   "lng": 103.9886,
+   "inst": "",
+   "id": "E123",
+   "source": "User-submitted (Ridz)"
+  },
+  {
+   "name": "Jewel – walkway to T1, near the two glass lifts",
    "zone": "E",
    "sub": "quiet",
    "badge": "quiet",
    "area": "Jewel",
    "address": "78 Airport Boulevard, Jewel Changi Airport, Singapore 819666",
    "postal": "819666",
-   "where": "Quiet open space along the Jewel link toward Terminal 1. Exact landmark to be added.",
+   "where": "On the in-between walkway from Jewel to Terminal 1, heading towards the bus station access. Before you reach it there is a quiet space near the two sets of transparent lifts.",
    "wudhu": "nearby",
-   "wudhuNote": "Use nearest toilet first",
+   "wudhuNote": "Use the nearest toilet in Jewel or T1",
    "separate": "unknown",
-   "items": "",
+   "items": "Bring your own prayer mat",
    "mrt": "Changi Airport",
-   "walk": 3,
-   "access": "Public (landside)",
+   "walk": 5,
+   "access": "Public (landside) – no boarding pass needed",
    "hours": "",
-   "notes": "Not an official prayer area. Keep walkways clear, bring your own mat, and move if staff ask. Jewel itself has no official prayer room.",
+   "notes": "Reported quiet corner – not a designated prayer place. Please respect other users as this is a public space: do not obstruct or inconvenience others, and find an alternate quiet space if the area is busy.",
    "lat": 1.3573,
    "lng": 103.9886,
    "inst": "",
-   "id": "E122",
+   "id": "E124",
    "source": "User-submitted (Ridz)"
   },
   {
@@ -2951,7 +2999,7 @@
    "lat": 1.373,
    "lng": 103.9493,
    "inst": "",
-   "id": "E123",
+   "id": "E125",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -2975,7 +3023,7 @@
    "lat": 1.373,
    "lng": 103.9493,
    "inst": "",
-   "id": "E124",
+   "id": "E126",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -2999,7 +3047,7 @@
    "lat": 1.3176,
    "lng": 103.8927,
    "inst": "",
-   "id": "E125",
+   "id": "E127",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3023,7 +3071,7 @@
    "lat": 1.3029,
    "lng": 103.8753,
    "inst": "",
-   "id": "E126",
+   "id": "E128",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3047,7 +3095,7 @@
    "lat": 1.3029,
    "lng": 103.8753,
    "inst": "",
-   "id": "E127",
+   "id": "E129",
    "source": "User-submitted (Ridz)"
   },
   {
@@ -3071,7 +3119,7 @@
    "lat": 1.4173,
    "lng": 103.8329,
    "inst": "",
-   "id": "N128",
+   "id": "N130",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3095,7 +3143,7 @@
    "lat": 1.4173,
    "lng": 103.8329,
    "inst": "",
-   "id": "N129",
+   "id": "N131",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3119,7 +3167,7 @@
    "lat": 1.4173,
    "lng": 103.8329,
    "inst": "",
-   "id": "N130",
+   "id": "N132",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3143,7 +3191,7 @@
    "lat": 1.3817,
    "lng": 103.8449,
    "inst": "NYP",
-   "id": "N131",
+   "id": "N133",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3167,7 +3215,7 @@
    "lat": 1.3817,
    "lng": 103.8449,
    "inst": "NYP",
-   "id": "N132",
+   "id": "N134",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3191,7 +3239,7 @@
    "lat": 1.3817,
    "lng": 103.8449,
    "inst": "NYP",
-   "id": "N133",
+   "id": "N135",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3215,7 +3263,7 @@
    "lat": 1.3817,
    "lng": 103.8449,
    "inst": "NYP",
-   "id": "N134",
+   "id": "N136",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3239,7 +3287,7 @@
    "lat": 1.3817,
    "lng": 103.8449,
    "inst": "NYP",
-   "id": "N135",
+   "id": "N137",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3263,7 +3311,7 @@
    "lat": 1.3817,
    "lng": 103.8449,
    "inst": "NYP",
-   "id": "N136",
+   "id": "N138",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3287,7 +3335,7 @@
    "lat": 1.3817,
    "lng": 103.8449,
    "inst": "NYP",
-   "id": "N137",
+   "id": "N139",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3311,7 +3359,7 @@
    "lat": 1.437,
    "lng": 103.7865,
    "inst": "RP",
-   "id": "N138",
+   "id": "N140",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3335,7 +3383,7 @@
    "lat": 1.437,
    "lng": 103.7865,
    "inst": "RP",
-   "id": "N139",
+   "id": "N141",
    "source": "User-submitted (Ridz)"
   },
   {
@@ -3359,7 +3407,7 @@
    "lat": 1.4152,
    "lng": 103.9107,
    "inst": "SIT",
-   "id": "N140",
+   "id": "N142",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3383,7 +3431,7 @@
    "lat": 1.437,
    "lng": 103.7865,
    "inst": "",
-   "id": "N141",
+   "id": "N143",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3407,7 +3455,7 @@
    "lat": 1.3917,
    "lng": 103.8954,
    "inst": "",
-   "id": "N142",
+   "id": "N144",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3431,7 +3479,7 @@
    "lat": 1.3712,
    "lng": 103.8924,
    "inst": "",
-   "id": "N143",
+   "id": "N145",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3455,7 +3503,7 @@
    "lat": 1.3498,
    "lng": 103.8737,
    "inst": "",
-   "id": "N144",
+   "id": "N146",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3479,7 +3527,7 @@
    "lat": 1.4295,
    "lng": 103.835,
    "inst": "",
-   "id": "N145",
+   "id": "N147",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3503,7 +3551,7 @@
    "lat": 1.4052,
    "lng": 103.9024,
    "inst": "",
-   "id": "N146",
+   "id": "N148",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3527,7 +3575,7 @@
    "lat": 1.4491,
    "lng": 103.82,
    "inst": "",
-   "id": "N147",
+   "id": "N149",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3551,7 +3599,7 @@
    "lat": 1.4052,
    "lng": 103.9024,
    "inst": "",
-   "id": "N148",
+   "id": "N150",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -3575,7 +3623,7 @@
    "lat": 1.4173,
    "lng": 103.8329,
    "inst": "",
-   "id": "N149",
+   "id": "N151",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3599,7 +3647,7 @@
    "lat": 1.4052,
    "lng": 103.9024,
    "inst": "",
-   "id": "N150",
+   "id": "N152",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3623,7 +3671,7 @@
    "lat": 1.3498,
    "lng": 103.8737,
    "inst": "",
-   "id": "N151",
+   "id": "N153",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3647,7 +3695,7 @@
    "lat": 1.3917,
    "lng": 103.8954,
    "inst": "",
-   "id": "N152",
+   "id": "N154",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3671,7 +3719,7 @@
    "lat": 1.37,
    "lng": 103.8495,
    "inst": "",
-   "id": "N153",
+   "id": "N155",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3695,7 +3743,7 @@
    "lat": 1.3425,
    "lng": 103.8797,
    "inst": "",
-   "id": "N154",
+   "id": "N156",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3719,7 +3767,7 @@
    "lat": 1.351,
    "lng": 103.8485,
    "inst": "",
-   "id": "N155",
+   "id": "N157",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3743,7 +3791,7 @@
    "lat": 1.437,
    "lng": 103.7865,
    "inst": "",
-   "id": "N156",
+   "id": "N158",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3767,7 +3815,7 @@
    "lat": 1.4491,
    "lng": 103.82,
    "inst": "",
-   "id": "N157",
+   "id": "N159",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3791,7 +3839,7 @@
    "lat": 1.4295,
    "lng": 103.835,
    "inst": "",
-   "id": "N158",
+   "id": "N160",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3815,7 +3863,7 @@
    "lat": 1.3603,
    "lng": 103.8851,
    "inst": "",
-   "id": "N159",
+   "id": "N161",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3839,7 +3887,7 @@
    "lat": 1.3603,
    "lng": 103.8851,
    "inst": "",
-   "id": "N160",
+   "id": "N162",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3863,7 +3911,7 @@
    "lat": 1.3327,
    "lng": 103.8474,
    "inst": "",
-   "id": "N161",
+   "id": "N163",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3887,7 +3935,7 @@
    "lat": 1.3404,
    "lng": 103.847,
    "inst": "",
-   "id": "N162",
+   "id": "N164",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3911,7 +3959,7 @@
    "lat": 1.3327,
    "lng": 103.8474,
    "inst": "",
-   "id": "N163",
+   "id": "N165",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3935,7 +3983,7 @@
    "lat": 1.4491,
    "lng": 103.82,
    "inst": "",
-   "id": "N164",
+   "id": "N166",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3959,7 +4007,7 @@
    "lat": 1.4406,
    "lng": 103.8009,
    "inst": "",
-   "id": "N165",
+   "id": "N167",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -3983,7 +4031,7 @@
    "lat": 1.3917,
    "lng": 103.8954,
    "inst": "",
-   "id": "N166",
+   "id": "N168",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4007,7 +4055,7 @@
    "lat": 1.37,
    "lng": 103.8495,
    "inst": "",
-   "id": "N167",
+   "id": "N169",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4031,7 +4079,7 @@
    "lat": 1.3917,
    "lng": 103.8954,
    "inst": "",
-   "id": "N168",
+   "id": "N170",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4055,7 +4103,7 @@
    "lat": 1.351,
    "lng": 103.8485,
    "inst": "",
-   "id": "N169",
+   "id": "N171",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4079,7 +4127,7 @@
    "lat": 1.3404,
    "lng": 103.847,
    "inst": "",
-   "id": "N170",
+   "id": "N172",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4103,7 +4151,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "",
-   "id": "W171",
+   "id": "W173",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4127,7 +4175,7 @@
    "lat": 1.2995,
    "lng": 103.7874,
    "inst": "",
-   "id": "W172",
+   "id": "W174",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4151,7 +4199,7 @@
    "lat": 1.3332,
    "lng": 103.7422,
    "inst": "",
-   "id": "W173",
+   "id": "W175",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4175,7 +4223,7 @@
    "lat": 1.3025,
    "lng": 103.7983,
    "inst": "",
-   "id": "W174",
+   "id": "W176",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4199,7 +4247,7 @@
    "lat": 1.3332,
    "lng": 103.7422,
    "inst": "",
-   "id": "W175",
+   "id": "W177",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4223,7 +4271,7 @@
    "lat": 1.2762,
    "lng": 103.7913,
    "inst": "",
-   "id": "W176",
+   "id": "W178",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4247,7 +4295,7 @@
    "lat": 1.3587,
    "lng": 103.7518,
    "inst": "",
-   "id": "W177",
+   "id": "W179",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4271,7 +4319,7 @@
    "lat": 1.3072,
    "lng": 103.79,
    "inst": "",
-   "id": "W178",
+   "id": "W180",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4295,7 +4343,7 @@
    "lat": 1.3854,
    "lng": 103.7443,
    "inst": "ITE",
-   "id": "W179",
+   "id": "W181",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4319,7 +4367,7 @@
    "lat": 1.3356,
    "lng": 103.7833,
    "inst": "NP",
-   "id": "W180",
+   "id": "W182",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4343,7 +4391,7 @@
    "lat": 1.3356,
    "lng": 103.7833,
    "inst": "NP",
-   "id": "W181",
+   "id": "W183",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4367,7 +4415,7 @@
    "lat": 1.3356,
    "lng": 103.7833,
    "inst": "NP",
-   "id": "W182",
+   "id": "W184",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4391,7 +4439,7 @@
    "lat": 1.3356,
    "lng": 103.7833,
    "inst": "NP",
-   "id": "W183",
+   "id": "W185",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4415,7 +4463,7 @@
    "lat": 1.3356,
    "lng": 103.7833,
    "inst": "NP",
-   "id": "W184",
+   "id": "W186",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4439,7 +4487,7 @@
    "lat": 1.3356,
    "lng": 103.7833,
    "inst": "NP",
-   "id": "W185",
+   "id": "W187",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4463,7 +4511,7 @@
    "lat": 1.3386,
    "lng": 103.7058,
    "inst": "NTU",
-   "id": "W186",
+   "id": "W188",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4487,7 +4535,7 @@
    "lat": 1.3386,
    "lng": 103.7058,
    "inst": "NTU",
-   "id": "W187",
+   "id": "W189",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4511,7 +4559,7 @@
    "lat": 1.3386,
    "lng": 103.7058,
    "inst": "NTU",
-   "id": "W188",
+   "id": "W190",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4535,7 +4583,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W189",
+   "id": "W191",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4559,7 +4607,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W190",
+   "id": "W192",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4583,7 +4631,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W191",
+   "id": "W193",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4607,7 +4655,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W192",
+   "id": "W194",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4631,7 +4679,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W193",
+   "id": "W195",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4655,7 +4703,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W194",
+   "id": "W196",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4679,7 +4727,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W195",
+   "id": "W197",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4703,7 +4751,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W196",
+   "id": "W198",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4727,7 +4775,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W197",
+   "id": "W199",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4751,7 +4799,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W198",
+   "id": "W200",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4775,7 +4823,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W199",
+   "id": "W201",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4799,7 +4847,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W200",
+   "id": "W202",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4823,7 +4871,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W201",
+   "id": "W203",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4847,7 +4895,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W202",
+   "id": "W204",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4871,7 +4919,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W203",
+   "id": "W205",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4895,7 +4943,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W204",
+   "id": "W206",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4919,7 +4967,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W205",
+   "id": "W207",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4943,7 +4991,7 @@
    "lat": 1.2935,
    "lng": 103.7845,
    "inst": "NUS",
-   "id": "W206",
+   "id": "W208",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4967,7 +5015,7 @@
    "lat": 1.3311,
    "lng": 103.7971,
    "inst": "",
-   "id": "W207",
+   "id": "W209",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -4991,7 +5039,7 @@
    "lat": 1.3114,
    "lng": 103.7785,
    "inst": "SIT",
-   "id": "W208",
+   "id": "W210",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5015,7 +5063,7 @@
    "lat": 1.3114,
    "lng": 103.7785,
    "inst": "SP",
-   "id": "W209",
+   "id": "W211",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5039,7 +5087,7 @@
    "lat": 1.3114,
    "lng": 103.7785,
    "inst": "SP",
-   "id": "W210",
+   "id": "W212",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5063,7 +5111,7 @@
    "lat": 1.3114,
    "lng": 103.7785,
    "inst": "SP",
-   "id": "W211",
+   "id": "W213",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5087,7 +5135,7 @@
    "lat": 1.3114,
    "lng": 103.7785,
    "inst": "SP",
-   "id": "W212",
+   "id": "W214",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5111,7 +5159,7 @@
    "lat": 1.3114,
    "lng": 103.7785,
    "inst": "SP",
-   "id": "W213",
+   "id": "W215",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5135,7 +5183,7 @@
    "lat": 1.3356,
    "lng": 103.7833,
    "inst": "SUSS",
-   "id": "W214",
+   "id": "W216",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5159,7 +5207,7 @@
    "lat": 1.3784,
    "lng": 103.7623,
    "inst": "",
-   "id": "W215",
+   "id": "W217",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5183,7 +5231,7 @@
    "lat": 1.3332,
    "lng": 103.7422,
    "inst": "",
-   "id": "W216",
+   "id": "W218",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5207,7 +5255,7 @@
    "lat": 1.3386,
    "lng": 103.7058,
    "inst": "",
-   "id": "W217",
+   "id": "W219",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5231,7 +5279,7 @@
    "lat": 1.2945,
    "lng": 103.806,
    "inst": "",
-   "id": "W218",
+   "id": "W220",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5255,7 +5303,7 @@
    "lat": 1.3311,
    "lng": 103.7971,
    "inst": "",
-   "id": "W219",
+   "id": "W221",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5279,7 +5327,7 @@
    "lat": 1.3332,
    "lng": 103.7422,
    "inst": "",
-   "id": "W220",
+   "id": "W222",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5303,7 +5351,7 @@
    "lat": 1.2762,
    "lng": 103.7913,
    "inst": "",
-   "id": "W221",
+   "id": "W223",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5327,7 +5375,7 @@
    "lat": 1.3854,
    "lng": 103.7443,
    "inst": "",
-   "id": "W222",
+   "id": "W224",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5351,7 +5399,7 @@
    "lat": 1.3311,
    "lng": 103.7971,
    "inst": "",
-   "id": "W223",
+   "id": "W225",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5375,7 +5423,7 @@
    "lat": 1.3784,
    "lng": 103.7623,
    "inst": "",
-   "id": "W224",
+   "id": "W226",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5399,7 +5447,7 @@
    "lat": 1.3854,
    "lng": 103.7443,
    "inst": "",
-   "id": "W225",
+   "id": "W227",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5423,7 +5471,7 @@
    "lat": 1.3426,
    "lng": 103.7327,
    "inst": "",
-   "id": "W226",
+   "id": "W228",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5447,7 +5495,7 @@
    "lat": 1.349,
    "lng": 103.7496,
    "inst": "",
-   "id": "W227",
+   "id": "W229",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5471,7 +5519,7 @@
    "lat": 1.3386,
    "lng": 103.7058,
    "inst": "",
-   "id": "W228",
+   "id": "W230",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5495,7 +5543,7 @@
    "lat": 1.3151,
    "lng": 103.7652,
    "inst": "",
-   "id": "W229",
+   "id": "W231",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5519,7 +5567,7 @@
    "lat": 1.2945,
    "lng": 103.806,
    "inst": "",
-   "id": "W230",
+   "id": "W232",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5543,7 +5591,7 @@
    "lat": 1.3332,
    "lng": 103.7422,
    "inst": "",
-   "id": "W231",
+   "id": "W233",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5567,7 +5615,7 @@
    "lat": 1.2826,
    "lng": 103.782,
    "inst": "",
-   "id": "W232",
+   "id": "W234",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5591,7 +5639,7 @@
    "lat": 1.2945,
    "lng": 103.806,
    "inst": "",
-   "id": "W233",
+   "id": "W235",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5615,7 +5663,7 @@
    "lat": 1.3443,
    "lng": 103.721,
    "inst": "",
-   "id": "W234",
+   "id": "W236",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5639,7 +5687,7 @@
    "lat": 1.2945,
    "lng": 103.806,
    "inst": "",
-   "id": "W235",
+   "id": "W237",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5663,7 +5711,7 @@
    "lat": 1.3854,
    "lng": 103.7443,
    "inst": "",
-   "id": "W236",
+   "id": "W238",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5687,7 +5735,7 @@
    "lat": 1.3114,
    "lng": 103.7785,
    "inst": "",
-   "id": "W237",
+   "id": "W239",
    "source": "MUIS Mosque Directory"
   },
   {
@@ -5711,7 +5759,7 @@
    "lat": 1.3072,
    "lng": 103.79,
    "inst": "",
-   "id": "W238",
+   "id": "W240",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5735,7 +5783,7 @@
    "lat": 1.4251,
    "lng": 103.762,
    "inst": "",
-   "id": "W239",
+   "id": "W241",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5759,7 +5807,7 @@
    "lat": 1.3412,
    "lng": 103.7758,
    "inst": "",
-   "id": "W240",
+   "id": "W242",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5783,7 +5831,7 @@
    "lat": 1.349,
    "lng": 103.7496,
    "inst": "",
-   "id": "W241",
+   "id": "W243",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5807,7 +5855,7 @@
    "lat": 1.349,
    "lng": 103.7496,
    "inst": "",
-   "id": "W242",
+   "id": "W244",
    "source": "Community musollah directories, checked Dec 2026"
   },
   {
@@ -5831,7 +5879,7 @@
    "lat": 1.349,
    "lng": 103.7496,
    "inst": "",
-   "id": "W243",
+   "id": "W245",
    "source": "Community musollah directories, checked Dec 2026"
   }
  ],

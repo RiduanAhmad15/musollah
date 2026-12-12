@@ -1,4 +1,4 @@
-/* Musollah v2.0.0 – Developed by MohdRiduan */
+/* Musollah v2.1.0 – Developed by MohdRiduan */
 (() => {
   "use strict";
   const ADMIN = "rid.learn@gmail.com";
@@ -101,36 +101,63 @@
   const px = lng => (lng - 103.60) / 0.45 * 400;
   const py = lat => (1.48 - lat) / 0.28 * 240;
 
-  const OUTLINE = "M14,135 L30,112 L60,92 L100,70 L135,48 L165,30 L195,20 L225,35 L250,50 L270,55 L300,70 L320,78 L350,70 L372,85 L378,108 L360,128 L330,140 L300,152 L265,160 L240,168 L222,175 L205,182 L185,180 L160,170 L130,165 L105,160 L80,158 L50,155 L25,150 Z";
+  // Coastline (lat, lng) – simplified from the real shoreline, projected with px/py and smoothed.
+  const COAST = [[1.315,103.630],[1.330,103.636],[1.348,103.645],[1.362,103.660],[1.382,103.676],[1.402,103.690],[1.422,103.702],[1.440,103.716],[1.447,103.731],[1.444,103.750],[1.441,103.762],[1.447,103.776],[1.455,103.788],[1.460,103.801],[1.466,103.816],[1.468,103.831],[1.461,103.846],[1.450,103.860],[1.439,103.871],[1.425,103.881],[1.416,103.895],[1.420,103.906],[1.410,103.920],[1.396,103.931],[1.386,103.945],[1.381,103.960],[1.386,103.975],[1.392,103.988],[1.381,104.002],[1.360,104.030],[1.340,104.036],[1.320,104.021],[1.309,104.000],[1.301,103.975],[1.300,103.950],[1.298,103.925],[1.295,103.900],[1.289,103.880],[1.283,103.869],[1.274,103.861],[1.266,103.857],[1.268,103.845],[1.265,103.834],[1.262,103.820],[1.268,103.806],[1.278,103.790],[1.286,103.770],[1.295,103.750],[1.300,103.731],[1.305,103.715],[1.309,103.700],[1.300,103.681],[1.295,103.660],[1.301,103.641]];
+  const SENTOSA = [[1.256,103.808],[1.259,103.823],[1.256,103.841],[1.248,103.846],[1.243,103.832],[1.246,103.815]];
+  const UBIN = [[1.418,103.934],[1.421,103.958],[1.412,103.986],[1.401,103.972],[1.405,103.946]];
+  const JURONG_IS = [[1.290,103.668],[1.286,103.700],[1.270,103.716],[1.254,103.700],[1.262,103.672],[1.278,103.660]];
+  function smoothPath(ll) {
+    const P = ll.map(([la, lo]) => [px(lo), py(la)]), n = P.length, f = v => v.toFixed(1);
+    let d = `M${f(P[0][0])},${f(P[0][1])}`;
+    for (let i = 0; i < n; i++) {
+      const p0 = P[(i - 1 + n) % n], p1 = P[i], p2 = P[(i + 1) % n], p3 = P[(i + 2) % n];
+      d += ` C${f(p1[0] + (p2[0] - p0[0]) / 6)},${f(p1[1] + (p2[1] - p0[1]) / 6)} ${f(p2[0] - (p3[0] - p1[0]) / 6)},${f(p2[1] - (p3[1] - p1[1]) / 6)} ${f(p2[0])},${f(p2[1])}`;
+    }
+    return d + "Z";
+  }
   const ZPOLY = {
     W: "0,0 150,0 150,100 186,100 186,240 0,240",
     N: "150,0 282,0 282,131 186,131 186,100 150,100",
     E: "282,0 400,0 400,240 238,240 238,131 282,131",
     S: "186,131 238,131 238,240 186,240",
   };
-  const ZLABEL = { W: [80, 135], N: [222, 70], E: [335, 120], S: [212, 223] };
+  const ZLABEL = { W: [86, 128], N: [222, 72], E: [330, 126], S: [212, 222] };
 
   function drawMap() {
     const counts = countBy(DATA, p => p.zone);
-    let s = `<defs><clipPath id="sg"><path d="${OUTLINE}"/><ellipse cx="203" cy="199" rx="16" ry="6"/></clipPath></defs>`;
+    const main = smoothPath(COAST), sen = smoothPath(SENTOSA);
+    let s = `<defs><clipPath id="sg"><path d="${main}"/><path d="${sen}"/></clipPath>
+      <radialGradient id="sea" cx="55%" cy="45%" r="70%"><stop offset="0" stop-color="#12352E" stop-opacity=".55"/><stop offset="1" stop-color="#06140F" stop-opacity="0"/></radialGradient>
+      <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.2"/></filter></defs>`;
+    s += `<rect width="400" height="240" fill="url(#sea)"/>`;
+    for (let x = 40; x < 400; x += 40) s += `<line class="grid" x1="${x}" y1="0" x2="${x}" y2="240"/>`;
+    for (let y = 40; y < 240; y += 40) s += `<line class="grid" x1="0" y1="${y}" x2="400" y2="${y}"/>`;
+    s += `<path class="islet" d="${smoothPath(UBIN)}"/><path class="islet" d="${smoothPath(JURONG_IS)}"/>`;
+    s += `<path class="land" d="${main}"/><path class="land" d="${sen}"/>`;
     s += `<g clip-path="url(#sg)">`;
     for (const z of Object.keys(ZPOLY)) {
-      s += `<polygon class="zone" data-z="${z}" tabindex="0" role="button" aria-label="${ZONES[z].name} zone" points="${ZPOLY[z]}" fill="${ZONES[z].hex}"/>`;
+      s += `<polygon class="zone" data-z="${z}" tabindex="0" role="button" aria-label="${ZONES[z].name} zone, ${counts[z] || 0} places" points="${ZPOLY[z]}" fill="${ZONES[z].hex}"/>`;
     }
-    s += `</g><path class="outline" d="${OUTLINE}"/><ellipse class="outline" cx="203" cy="199" rx="16" ry="6"/>`;
-    // dots (one per station cluster)
+    for (const z of Object.keys(ZPOLY)) s += `<polygon class="zsep" points="${ZPOLY[z]}"/>`;
+    s += `</g><path class="outline" d="${main}"/><path class="outline" d="${sen}"/>`;
     const seen = new Set();
     for (const p of DATA) {
       const k = p.mrt; if (seen.has(k)) continue; seen.add(k);
       const st = STATIONS[k]; if (!st) continue;
-      s += `<circle class="dot" cx="${px(st.lng).toFixed(1)}" cy="${py(st.lat).toFixed(1)}" r="2" fill="#0E3B36" opacity=".55"/>`;
+      const x = px(st.lng).toFixed(1), y = py(st.lat).toFixed(1);
+      s += `<circle class="dotGlow" cx="${x}" cy="${y}" r="2.6" filter="url(#glow)"/><circle class="dot" cx="${x}" cy="${y}" r="1.5"/>`;
     }
     for (const z of Object.keys(ZLABEL)) {
       const [x, y] = ZLABEL[z];
-      s += `<text class="zlabel" x="${x}" y="${y}" text-anchor="middle">${ZONES[z].name}</text>`;
-      s += `<text class="zcount" x="${x}" y="${y + 11}" text-anchor="middle">${counts[z] || 0} places</text>`;
+      s += `<g class="zl" transform="translate(${x},${y})"><rect x="-31" y="-12" width="62" height="25" rx="7"/>` +
+           `<text class="zlabel" y="-1" text-anchor="middle">${ZONES[z].name.toUpperCase()}</text>` +
+           `<text class="zcount" y="9" text-anchor="middle">${counts[z] || 0} places</text></g>`;
     }
-    s += `<text class="zcount" x="246" y="202" text-anchor="middle">Sentosa</text>`;
+    s += `<text class="mapNote" x="${px(103.852).toFixed(0)}" y="${py(1.247).toFixed(0)}" text-anchor="start">Sentosa</text>`;
+    // compass + scale bar
+    s += `<g class="compass" transform="translate(378,26)"><circle r="12"/><path d="M0-9 3 0 0 2-3 0z" class="cN"/><path d="M0 9 3 0 0-2-3 0z" class="cS"/><text y="-14.5" text-anchor="middle">N</text></g>`;
+    const km5 = 5 / (111.32 * Math.cos(1.35 * Math.PI / 180)) / 0.45 * 400;
+    s += `<g class="scale" transform="translate(14,226)"><path d="M0 0v4h${km5.toFixed(1)}V0"/><text x="${(km5 / 2).toFixed(1)}" y="-3" text-anchor="middle">5 km</text></g>`;
     if (state.pin) {
       const x = px(state.pin.lng).toFixed(1), y = py(state.pin.lat).toFixed(1);
       s += `<g class="pin" transform="translate(${x},${y})"><path d="M0 0C-5-7-7.5-10-7.5-13.5a7.5 7.5 0 0 1 15 0C7.5-10 5-7 0 0z"/><circle cy="-13.5" r="2.8"/>` +
@@ -171,6 +198,10 @@
       [total, "places"], [c.mosque || 0, "mosques"], [mus, "prayer rooms"], [wudhu, "with wudhu on site"],
     ].map(([n, l]) => `<span class="stat"><b>${n}</b> ${l}</span>`).join("");
     const zc = countBy(DATA, p => p.zone);
+    const setN = (id, n) => { const el = document.getElementById(id); if (el) el.textContent = `${n} places`; };
+    setN("instBtnN", c.institution || 0);
+    setN("poiBtnN", DATA.filter(p => POI_SUBS.includes(p.sub)).length);
+    setN("restBtnN", c.restaurant || 0);
     $("#zoneCards").innerHTML = ["N", "S", "E", "W"].map(z =>
       `<button class="zcard" style="--zc:${ZONES[z].color}" data-z="${z}"><h3>${ZONES[z].name}</h3><p><b>${zc[z] || 0}</b> places</p><p>${ZONES[z].blurb}</p></button>`).join("");
     document.querySelectorAll(".zcard").forEach(b => b.onclick = () => openZone(b.dataset.z));
