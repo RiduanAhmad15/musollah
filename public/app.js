@@ -1,4 +1,4 @@
-/* Musollah v3.0.0 – Developed by MohdRiduan */
+/* Musollah v3.1.0 – Developed by MohdRiduan */
 (() => {
   "use strict";
   const ADMIN = "rid.learn@gmail.com";
@@ -455,7 +455,7 @@
       const p = DATA.find(x => x.id === a.dataset.id);
       state.sub = p.sub; render();
       const el = document.getElementById(p.id);
-      if (el) { el.scrollIntoView({ behavior: "smooth", block: "center" }); el.classList.add("hl"); }
+      if (el) { toggleCard(el, true); el.scrollIntoView({ behavior: "smooth", block: "center" }); el.classList.add("hl"); }
     });
   }
 
@@ -470,18 +470,22 @@
         : `~${p._d.toFixed(1)} km from ${esc(state.near.code)}${p._d <= 3 ? ` · ~${Math.round(p._d * 1300 / 80)} min walk (est.)` : ""}`)
       : p.walk != null ? `~${p.walk} min walk from ${esc(p.mrt)} (est.)` : `Nearest: ${esc(p.mrt)}`;
     return `<article class="card" id="${p.id}" style="--zc:${ZONES[p.zone].color}">
-      <h4>${SUB_ICON[p.sub]} ${esc(p.name)}</h4>
-      <div class="meta"><span class="pill ${p.badge}">${BADGE[p.badge]}</span><span class="pill">${SUB_NAME[p.sub]}</span>${(p.tags || []).map(t => `<span class="pill">${SUB_ICON[t]} ${SUB_NAME[t]}</span>`).join("")}${p.area ? `<span class="pill">${esc(p.area)}</span>` : ""}${state.zone ? "" : `<span class="pill">${ZONES[p.zone].name}</span>`}</div>
+      <button class="cardHead" type="button" aria-expanded="false" aria-controls="${p.id}-d">
+      <span class="chTx"><h4>${SUB_ICON[p.sub]} ${esc(p.name)}</h4>
+      <div class="meta"><span class="pill ${p.badge}">${BADGE[p.badge]}</span>${p.sub !== "quiet" ? `<span class="pill">${SUB_NAME[p.sub]}</span>` : ""}${(p.tags || []).map(t => `<span class="pill">${SUB_ICON[t]} ${SUB_NAME[t]}</span>`).join("")}</div>
+      </span><span class="pm" aria-hidden="true"></span></button>
+      <div class="cardBody" id="${p.id}-d">
       ${p.where ? `<div class="row"><span class="ic">📸</span><span><b>Where to find it:</b> ${esc(p.where)}</span></div>` : ""}
       <div class="row"><span class="ic">💧</span><span>${WUDHU[p.wudhu]}${p.wudhuNote ? ` — ${esc(p.wudhuNote)}` : ""}</span></div>
       ${p.separate !== "unknown" ? `<div class="row"><span class="ic">🚻</span><span>${p.separate === "yes" ? "Separate areas for men and women" : "Shared space"}</span></div>` : ""}
       ${p.items ? `<div class="row"><span class="ic">🧺</span><span>${esc(p.items)}</span></div>` : ""}
       <div class="row"><span class="ic">🚶</span><span>${walk}${p.access ? ` · ${esc(p.access)}` : ""}</span></div>
       ${p.hours ? `<div class="row"><span class="ic">🕰️</span><span>${esc(p.hours)}</span></div>` : ""}
-      <div class="row addr"><span class="ic">📍</span><span>${esc(p.address)}</span></div>
+      <div class="row addr"><span class="ic">📍</span><span>${p.area ? `${esc(p.area)} · ` : ""}${ZONES[p.zone].name} zone<br>${esc(p.address)}</span></div>
       ${p.notes ? `<div class="note ${p.badge === "quiet" ? "quiet" : ""}">${esc(p.notes)}</div>` : ""}
       ${p.badge !== "official" && p.sub !== "restaurant" && !/obstruct|walkways/i.test(p.notes || "") ? `<div class="note quiet">Not a designated prayer place – please respect the space and don't obstruct others.</div>` : ""}
       <div class="actions"><a class="go" href="${walkDir}" target="_blank" rel="noopener">Walk there</a><a href="${maps}" target="_blank" rel="noopener">Map & photos</a><a href="${rep}">Report change</a></div>
+      </div>
     </article>`;
   }
 
@@ -514,7 +518,16 @@
     $("#qiblaFoot").innerHTML = `<strong>Qibla from Singapore:</strong> about ${Math.round(deg)}° (${longDir(c)}) · Ka‘aba is ~${Math.round(km).toLocaleString("en-SG")} km away (great-circle distance).`;
   }
 
+  function toggleCard(card, open) {
+    open = open ?? !card.classList.contains("open");
+    card.classList.toggle("open", open);
+    card.querySelector(".cardHead").setAttribute("aria-expanded", open);
+  }
+
   function bind() {
+    $("#list").addEventListener("click", e => {
+      const h = e.target.closest(".cardHead"); if (h) toggleCard(h.closest(".card"));
+    });
     $("#homeBtn").onclick = goHome;
     $("#homeBtn").onkeydown = e => { if (e.key === "Enter") goHome(); };
     $("#backBtn").onclick = goHome;

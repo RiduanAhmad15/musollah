@@ -621,7 +621,7 @@ for i, p in enumerate(places, 1):
 out = os.path.join(ROOT, "public", "data")
 stations = {k: {"lat": v[0], "lng": v[1], "zone": v[2]} for k, v in STATIONS.items()}
 with open(os.path.join(out, "places.json"), "w", encoding="utf-8") as f:
-    json.dump({"version": "3.0.0", "updated": "2026-12-12", "places": places, "stations": stations},
+    json.dump({"version": "3.1.0", "updated": "2026-12-12", "places": places, "stations": stations},
               f, ensure_ascii=False, indent=1)
 fields = ["id", "name", "zone", "sub", "badge", "area", "address", "postal", "where", "wudhu", "wudhuNote",
           "separate", "items", "mrt", "walk", "access", "hours", "notes", "lat", "lng", "inst", "tags", "source"]
