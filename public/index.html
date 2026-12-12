@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Musollah – Prayer places across Singapore</title>
 <meta name="description" content="Find mosques, musollahs and quiet prayer corners across Singapore – by East, West, North and South.">
-<meta name="theme-color" content="#06140F">
+<meta name="theme-color" content="#062A1E">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230E3B36'/%3E%3Cpath d='M32 12c-9 6-14 12-14 20h28c0-8-5-14-14-20z' fill='%23B8924A'/%3E%3Crect x='16' y='32' width='32' height='18' rx='2' fill='%23F7F2E7'/%3E%3Cpath d='M28 50v-9a4 4 0 0 1 8 0v9z' fill='%230E3B36'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,9 +47,11 @@
   </div>
   <p class="postalMsg" id="postalMsg" role="status"></p>
   <div class="shortcuts">
-    <button class="shortcut" id="instBtn" type="button"><span class="sIc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9.5 12 4.5l10 5-10 5-10-5z"/><path d="M6 11.6v4.6c0 1.6 2.7 3.3 6 3.3s6-1.7 6-3.3v-4.6"/><path d="M22 9.5v5.5"/></svg></span><span class="sTx"><b>Institutions</b><small>Universities, polytechnics &amp; campuses</small><em class="sCount" id="instBtnN"></em></span><svg class="sGo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button>
-    <button class="shortcut" id="poiBtn" type="button"><span class="sIc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.8-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg></span><span class="sTx"><b>Places of Interest</b><small>Airport, attractions, hotels &amp; sports</small><em class="sCount" id="poiBtnN"></em></span><svg class="sGo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button>
-    <button class="shortcut" id="restBtn" type="button"><span class="sIc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v6a2 2 0 0 0 4 0V3"/><path d="M8 11v10"/><path d="M17.5 3C15.6 4.6 14.5 7 14.5 10v3h3v8"/></svg></span><span class="sTx"><b>Restaurants</b><small>Halal eateries with a musollah</small><em class="sCount" id="restBtnN"></em></span><svg class="sGo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button>
+    <button class="shortcut feat" id="mosqBtn" type="button"><span class="sIc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 21V11h9v10"/><path d="M7.5 11c0-3 2-4.9 4.5-6.5 2.5 1.6 4.5 3.5 4.5 6.5"/><path d="M12 2.5v2"/><path d="M10.5 21v-3.2a1.5 1.5 0 0 1 3 0V21"/><path d="M3.5 21v-9.5l1-1.8 1 1.8V21"/><path d="M18.5 21v-9.5l1-1.8 1 1.8V21"/><path d="M2 21h20"/></svg></span><span class="sTx"><b>Mosques</b><small>All 72 masjid, by zone</small><em class="sCount" id="mosqBtnN"></em></span></button>
+    <button class="shortcut feat" id="airBtn" type="button"><span class="sIc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg></span><span class="sTx"><b>Airport</b><small>Changi &amp; Jewel</small><em class="sCount" id="airBtnN"></em></span></button>
+    <button class="shortcut" id="instBtn" type="button"><span class="sIc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9.5 12 4.5l10 5-10 5-10-5z"/><path d="M6 11.6v4.6c0 1.6 2.7 3.3 6 3.3s6-1.7 6-3.3v-4.6"/><path d="M22 9.5v5.5"/></svg></span><span class="sTx"><b>Institutions</b><small>Universities &amp; polys</small><em class="sCount" id="instBtnN"></em></span></button>
+    <button class="shortcut" id="poiBtn" type="button"><span class="sIc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.8-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg></span><span class="sTx"><b>Places of Interest</b><small>Attractions, hotels, sports</small><em class="sCount" id="poiBtnN"></em></span></button>
+    <button class="shortcut" id="shopBtn" type="button"><span class="sIc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8h13l-1 13h-11z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></span><span class="sTx"><b>Malls &amp; Restaurants</b><small>Malls and halal eateries</small><em class="sCount" id="shopBtnN"></em></span></button>
   </div>
   <section class="hero" id="home">
     <p class="ayah">“…and the places of prayer are for Allah.” <span>— Al-Jinn 72:18</span></p>
@@ -95,7 +97,7 @@
   <div class="disclaimer"><strong>Disclaimer:</strong> Informal places listed here (🔵 quiet corners and some 🟡 known corners) are not designated prayer places – they are simply quiet corners. As Muslims, we should respect public spaces and not obstruct or inconvenience others.</div>
   <p id="qiblaFoot"><strong>Qibla from Singapore:</strong> about 293° (west-north-west).</p>
   <p class="muted">Walking times and map dots are estimates from the nearest MRT/LRT station. Postal code search uses the postal sector (first 2 digits), so distances are approximate. Prayer rooms can move or close — please confirm on site. Mosque data: MUIS Mosque Directory. Musollah data: community directories (MusollahSG, HHWT, TheSmartLocal and others), checked Dec 2026.</p>
-  <p class="credit">Musollah v2.1.1 · Developed by MohdRiduan</p>
+  <p class="credit">Musollah v2.2.0 · Developed by MohdRiduan</p>
 </footer>
 
 <dialog id="suggest">

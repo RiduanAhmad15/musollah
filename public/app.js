@@ -1,4 +1,4 @@
-/* Musollah v2.1.1 – Developed by MohdRiduan */
+/* Musollah v2.2.0 – Developed by MohdRiduan */
 (() => {
   "use strict";
   const ADMIN = "rid.learn@gmail.com";
@@ -85,7 +85,14 @@
   // Ka'aba, Mecca and the reference point for Singapore
   const KAABA = { lat: 21.422487, lng: 39.826206 };
   const SG = { lat: 1.3521, lng: 103.8198 };
-  const POI_SUBS = ["airport", "attraction", "hotel", "sports", "building", "quiet"];
+  const POI_SUBS = ["attraction", "hotel", "sports", "building", "quiet"];
+  const isAir = p => p.sub === "airport" || (p.tags || []).includes("airport");
+  const MODES = {
+    mosq: { title: "Mosques", hash: "mosques", sub: "All 72 mosques across Singapore – MUIS mosques plus Masjid Temenggong Daeng Ibrahim and Islamic Centre Jamiyah. Filter by zone below.", test: p => p.sub === "mosque", zones: true },
+    air:  { title: "Airport", hash: "airport", sub: "Changi Airport and Jewel – official transit prayer rooms (passengers only) and reported quiet corners on the public side.", test: isAir, zones: true },
+    shop: { title: "Malls & Restaurants", hash: "malls-restaurants", sub: "Mall musollahs and halal eateries with a prayer space. Restaurant spaces are mainly for patrons – buy something or ask the staff first.", test: p => p.sub === "mall" || p.sub === "restaurant" },
+    poi:  { title: "Places of Interest", hash: "places-of-interest", sub: "Attractions, hotels & convention centres, sports places, famous buildings and quiet corners across Singapore.", test: p => POI_SUBS.includes(p.sub) && !isAir(p) },
+  };
   const SUB_ICON = Object.fromEntries(SUBS.map(s => [s[0], s[2]]));
   const SUB_NAME = Object.fromEntries(SUBS.map(s => [s[0], s[1]]));
   const BADGE = { official: "🟢 Official", known: "🟡 Known corner", quiet: "🔵 Quiet corner" };
@@ -200,11 +207,13 @@
     const zc = countBy(DATA, p => p.zone);
     const setN = (id, n) => { const el = document.getElementById(id); if (el) el.textContent = `${n} places`; };
     setN("instBtnN", c.institution || 0);
-    setN("poiBtnN", DATA.filter(p => POI_SUBS.includes(p.sub)).length);
-    setN("restBtnN", c.restaurant || 0);
+    for (const [m, cfg] of Object.entries(MODES)) setN(m + "BtnN", DATA.filter(cfg.test).length);
+    // mihrab arch frame behind each main button and zone card
+    const ARCH = '<svg class="arch" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="archFill" d="M1,99 V42 C1,25 24,14 50,1 C76,14 99,25 99,42 V99 Z"/><path class="archLine" d="M6,95 V44 C6,30 27,19 50,8 C73,19 94,30 94,44 V95 Z"/></svg>';
     $("#zoneCards").innerHTML = ["N", "S", "E", "W"].map(z =>
       `<button class="zcard" style="--zc:${ZONES[z].color}" data-z="${z}"><h3>${ZONES[z].name}</h3><p><b>${zc[z] || 0}</b> places</p><p>${ZONES[z].blurb}</p></button>`).join("");
     document.querySelectorAll(".zcard").forEach(b => b.onclick = () => openZone(b.dataset.z));
+    document.querySelectorAll(".shortcut, .zcard").forEach(b => { if (!b.querySelector(".arch")) b.insertAdjacentHTML("afterbegin", ARCH); });
   }
 
   function show(viewOn) {
@@ -232,16 +241,10 @@
     history.replaceState(null, "", "#institutions");
     show(true); render();
   }
-  function openPoi() {
-    state.mode = "poi"; state.zone = null; state.near = null; state.q = ""; state.sub = "all";
+  function openMode(m, sub) {
+    state.mode = m; state.zone = null; state.near = null; state.q = ""; state.sub = sub || "all";
     $("#search").value = "";
-    history.replaceState(null, "", "#places-of-interest");
-    show(true); render();
-  }
-  function openRest() {
-    state.mode = "rest"; state.zone = null; state.near = null; state.q = ""; state.sub = "all";
-    $("#search").value = "";
-    history.replaceState(null, "", "#restaurants");
+    history.replaceState(null, "", "#" + MODES[m].hash);
     show(true); render();
   }
 
@@ -280,8 +283,7 @@
     let set = DATA;
     if (state.zone) set = set.filter(p => p.zone === state.zone);
     if (state.mode === "inst") set = set.filter(p => p.sub === "institution");
-    if (state.mode === "poi") set = set.filter(p => POI_SUBS.includes(p.sub));
-    if (state.mode === "rest") set = set.filter(p => p.sub === "restaurant");
+    if (MODES[state.mode]) set = set.filter(MODES[state.mode].test);
     if (state.q) {
       const q = state.q.toLowerCase();
       set = set.filter(p => [p.name, p.area, p.mrt, p.address, p.where, SUB_NAME[p.sub], ...(p.tags || []).map(t => SUB_NAME[t])].join(" ").toLowerCase().includes(q));
@@ -296,8 +298,7 @@
     const z = state.zone;
     let title, sub;
     if (state.mode === "inst") return renderInst();
-    if (state.mode === "poi") { title = "Places of Interest"; sub = "Airport, attractions, hotels & convention centres, sports places, famous buildings and quiet corners across Singapore."; }
-    else if (state.mode === "rest") { title = "Restaurants"; sub = "Halal eateries with a musollah. Most are for patrons – buy something or ask the staff first."; }
+    if (MODES[state.mode]) { title = MODES[state.mode].title; sub = MODES[state.mode].sub; }
     else if (state.near) {
       const n = state.near;
       title = `Near ${esc(n.code)}`;
@@ -312,8 +313,13 @@
     const set = baseSet();
     const cnt = set.reduce((a, p) => { [p.sub, ...(p.tags || [])].forEach(k => a[k] = (a[k] || 0) + 1); return a; }, {});
     const stationsInSet = new Set(set.map(p => p.mrt)).size;
-    $("#subChips").innerHTML = (state.near || state.mode === "rest") ? "" : SUBS.map(([k, label, ic]) => {
-      if (state.mode === "poi" && k === "station") return "";
+    const zoneChips = MODES[state.mode] && MODES[state.mode].zones;
+    const zc = countBy(set, p => p.zone);
+    $("#subChips").innerHTML = state.near ? "" : zoneChips ?
+      [["all", "All", set.length], ...["N", "S", "E", "W"].map(z => ["z:" + z, ZONES[z].name, zc[z] || 0])].filter(x => x[2]).map(([k, l, n]) =>
+        `<button class="chip" role="tab" aria-selected="${state.sub === k}" data-k="${k}">${l}<small>${n}</small></button>`).join("") :
+      SUBS.map(([k, label, ic]) => {
+      if (MODES[state.mode] && k === "station") return "";
       const n = k === "all" ? set.length : k === "station" ? stationsInSet : (cnt[k] || 0);
       if (k !== "all" && !n) return "";
       return `<button class="chip" role="tab" aria-selected="${state.sub === k}" data-k="${k}">${ic} ${label}<small>${n}</small></button>`;
@@ -323,12 +329,13 @@
     const list = $("#list");
     if (state.sub === "station" && !state.near) { list.innerHTML = renderStations(set); bindJumps(); return; }
 
-    let items = state.sub === "all" ? set : set.filter(p => p.sub === state.sub || (p.tags || []).includes(state.sub));
+    let items = state.sub === "all" ? set : state.sub.startsWith("z:") ? set.filter(p => p.zone === state.sub.slice(2)) :
+      set.filter(p => p.sub === state.sub || (p.tags || []).includes(state.sub));
     if (state.near) {
       const c = state.near.code;
       items = set.map(p => ({ p, d: p.postal === c ? 0 : dist(state.near, p) })).sort((a, b) => a.d - b.d).slice(0, 20)
         .map(({ p, d }) => Object.assign({}, p, { _d: d, _same: p.postal === c }));
-    } else if (state.mode === "rest") {
+    } else if (state.mode === "mosq" || state.mode === "air") {
       const zo = { S: 0, E: 1, N: 2, W: 3 };
       items = [...items].sort((a, b) => (zo[a.zone] - zo[b.zone]) || a.name.localeCompare(b.name));
     } else {
@@ -443,8 +450,7 @@
     $("#postalForm").addEventListener("submit", postalSearch);
     $("#postal").addEventListener("input", e => { e.target.value = e.target.value.replace(/\D/g, "").slice(0, 6); $("#postalMsg").textContent = ""; });
     $("#instBtn").onclick = () => openInst();
-    $("#poiBtn").onclick = openPoi;
-    $("#restBtn").onclick = openRest;
+    for (const m of Object.keys(MODES)) { const b = document.getElementById(m + "Btn"); if (b) b.onclick = () => openMode(m); }
     ["fWudhu", "fSep", "fBadge"].forEach(id => $("#" + id).onchange = render);
     let tmr;
     $("#search").oninput = e => {
@@ -471,8 +477,9 @@
   function routeFromHash() {
     const h = location.hash.slice(1).toLowerCase();
     if (h === "institutions") return openInst();
-    if (h === "places-of-interest") return openPoi();
-    if (h === "restaurants") return openRest();
+    for (const [m, cfg] of Object.entries(MODES)) if (h === cfg.hash) return openMode(m);
+    if (h === "restaurants") return openMode("shop", "restaurant");
+    if (h === "hospitals") return;
     const m = h.match(/^postal-(\d{6})$/);
     if (m) { $("#postal").value = m[1]; return postalSearch(); }
     const z = Object.keys(ZONES).find(k => ZONES[k].name.toLowerCase() === h);
