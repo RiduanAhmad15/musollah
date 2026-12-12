@@ -36,6 +36,7 @@ Static site on Cloudflare Workers (assets only). `wrangler.toml` points at `./pu
 ---
 ## Changelog
 
+- **3.0.0** – Simpler home: summary (total, mosques, dedicated spaces, quiet corners) and six compact categories that expand with +/− to show sub-categories; map moved into "Browse by zone"; prayer-mat frame and faint mihrab arch as the whole-screen background; SMU added. 246 places.
 - **2.2.0** – Prayer-mat and mihrab design: emerald velvet base, dome-topped mihrab arch buttons and zone cards, map framed like a prayer mat. New top categories: Mosques and Airport (with zone filters); Malls & Restaurants combined. Compact buttons.
 - **2.1.1** – Changi and Jewel quiet corners also tagged as Airport.
 - **2.1.0** – 6 reported Changi quiet corners (T1 L2, T2 L3, T2 L1, T3 B3, T4 Arrival, Jewel–T1 walkway) with a public-space disclaimer; redesigned shortcut buttons (line icons, counts); new map with a real coastline, Sentosa, Pulau Ubin, Jurong Island, compass and scale bar. 245 places.
@@ -47,4 +48,4 @@ Static site on Cloudflare Workers (assets only). `wrangler.toml` points at `./pu
 
 > Informal places are not designated prayer places – they are simply quiet corners. As Muslims, we should respect public spaces and not obstruct or inconvenience others.
 
-Musollah v2.2.0 · Developed by MohdRiduan
+Musollah v3.0.0 · Developed by MohdRiduan

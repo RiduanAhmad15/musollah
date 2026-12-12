@@ -312,3 +312,52 @@ body{background:
 .zcard{padding:34px 12px 16px}
 .zcard .archLine{stroke:var(--zc);stroke-opacity:.7}
 @media(min-width:860px){.shortcuts{grid-template-columns:repeat(5,1fr)}.shortcuts > .shortcut.shortcut.shortcut{grid-column:auto}}
+
+/* ================= v3.0.0 · simple home, prayer-mat background ================= */
+/* whole-screen prayer mat: double gold frame, fringe, faint mihrab arch */
+.mat{position:fixed;inset:10px;pointer-events:none;z-index:0;border:1px solid rgba(217,182,107,.16);border-radius:6px;
+  box-shadow:inset 0 0 0 7px rgba(5,36,26,.0),inset 0 0 0 8px rgba(217,182,107,.10)}
+.mat::before,.mat::after{content:"";position:absolute;left:6%;right:6%;height:4px;
+  background:repeating-linear-gradient(90deg,rgba(217,182,107,.28) 0 2px,transparent 2px 7px)}
+.mat::before{top:-7px}.mat::after{bottom:-7px}
+.matArch{position:absolute;left:50%;top:22px;transform:translateX(-50%);width:min(640px,88vw);height:calc(100% - 44px);
+  fill:none;stroke:rgba(217,182,107,.10);stroke-width:.5;vector-effect:non-scaling-stroke}
+.matArch circle{fill:rgba(217,182,107,.12);stroke:none}
+/* summary */
+.summary{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:stretch;margin:2px 0 14px}
+.sumMain{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:14px;background:rgba(11,51,36,.85);border:1px solid rgba(217,182,107,.35)}
+.sumMain b{font-size:30px;line-height:1;color:var(--gold);font-weight:800}
+.sumMain span{font-size:12px;line-height:1.3;color:var(--muted)}
+.sumParts{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.sumItem{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:8px 4px;border-radius:12px;
+  background:rgba(11,51,36,.85);border:1px solid var(--line);color:var(--ink)}
+.sumItem:hover{border-color:rgba(217,182,107,.5)}
+.sumItem b{font-size:19px;line-height:1.1;color:var(--ink)}
+.sumItem span{font-size:11px;color:var(--muted);line-height:1.2;text-align:center}
+@media(max-width:520px){.summary{grid-template-columns:1fr}.sumMain{justify-content:center}}
+/* expandable category rows */
+.browse{display:grid;gap:8px;margin-bottom:14px}
+.cat{border-radius:14px;background:rgba(11,51,36,.88);border:1px solid var(--line);overflow:hidden;transition:border-color .2s}
+.cat.open{border-color:rgba(217,182,107,.45)}
+.catHead{width:100%;display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:0;background:none;border:none;color:var(--ink);text-align:left}
+.rIc{flex:0 0 36px;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;color:var(--gold);
+  background:rgba(217,182,107,.10);border:1px solid rgba(217,182,107,.28)}
+.rIc svg{width:19px;height:19px}
+.rTx{flex:1;min-width:0}
+.rTx b{display:block;font-size:15px;line-height:1.25}
+.rTx small{display:block;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rN{font-size:13px;font-weight:700;color:var(--gold);background:rgba(217,182,107,.10);border-radius:999px;padding:2px 9px}
+.pm{flex:0 0 26px;width:26px;height:26px;border-radius:50%;border:1px solid rgba(217,182,107,.5);position:relative}
+.pm::before,.pm::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:1.6px;background:var(--gold);transform:translate(-50%,-50%);transition:transform .2s}
+.pm::after{transform:translate(-50%,-50%) rotate(90deg)}
+.cat.open .pm::after{transform:translate(-50%,-50%) rotate(0deg)}
+.catBody{display:none;padding:0 12px 12px}
+.cat.open .catBody{display:block}
+.subGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:6px}
+.subBtn{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 11px;border-radius:10px;
+  background:rgba(5,36,26,.7);border:1px solid var(--line);color:var(--ink);font-size:13.5px;text-align:left;border-left:3px solid var(--zc,rgba(217,182,107,.5))}
+.subBtn:hover{border-color:rgba(217,182,107,.55)}
+.subBtn em{font-style:normal;font-size:12px;font-weight:700;color:var(--gold)}
+.mapSlot .mapWrap{margin:0 0 10px;padding:8px;box-shadow:none;border:1px solid var(--line);background:rgba(5,36,26,.6)}
+.mapSlot .mapWrap::before,.mapSlot .mapWrap::after{display:none}
+.ayah{font-size:16px;margin:8px auto 4px}

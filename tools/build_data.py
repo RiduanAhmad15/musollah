@@ -603,6 +603,13 @@ changi("Jewel – walkway to T1, near the two glass lifts", "78 Airport Boulevar
        "On the in-between walkway from Jewel to Terminal 1, heading towards the bus station access. Before you reach it there is a quiet space near the two sets of transparent lifts.",
        wudhu_note="Use the nearest toilet in Jewel or T1", area="Jewel")
 
+
+# ---------------------------------------------------------------- SMU (v3.0.0)
+campus("SMU", "SMU Musollah (Student Wellness Centre)", "S", "81 Victoria Street, Singapore 188065", "Bencoolen", 4,
+       "Walk towards the Mrs Wong Kwok Leong Student Wellness Centre, go straight ahead, turn left – the musollah entrance is on your left. "
+       "(Older directions: lift beside the 7-Eleven at Concourse B1, down to the Lower Basement, turn right.)",
+       badge="official", notes="Access needs a matriculated SMU student or staff card.", area="SMU, Bras Basah")
+
 # ---------------------------------------------------------------- write
 zone_order = {"S": 0, "E": 1, "N": 2, "W": 3}
 places.sort(key=lambda p: (zone_order[p["zone"]], p["sub"], p["name"]))
@@ -614,7 +621,7 @@ for i, p in enumerate(places, 1):
 out = os.path.join(ROOT, "public", "data")
 stations = {k: {"lat": v[0], "lng": v[1], "zone": v[2]} for k, v in STATIONS.items()}
 with open(os.path.join(out, "places.json"), "w", encoding="utf-8") as f:
-    json.dump({"version": "2.2.0", "updated": "2026-12-12", "places": places, "stations": stations},
+    json.dump({"version": "3.0.0", "updated": "2026-12-12", "places": places, "stations": stations},
               f, ensure_ascii=False, indent=1)
 fields = ["id", "name", "zone", "sub", "badge", "area", "address", "postal", "where", "wudhu", "wudhuNote",
           "separate", "items", "mrt", "walk", "access", "hours", "notes", "lat", "lng", "inst", "tags", "source"]

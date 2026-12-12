@@ -1,4 +1,4 @@
-/* Musollah v2.2.0 – Developed by MohdRiduan */
+/* Musollah v3.0.0 – Developed by MohdRiduan */
 (() => {
   "use strict";
   const ADMIN = "rid.learn@gmail.com";
@@ -25,6 +25,7 @@
   const INSTS = [
     ["NUS", "National University of Singapore", "#2F5D8A"],
     ["NTU", "Nanyang Technological University", "#9A3E3E"],
+    ["SMU", "Singapore Management University", "#8A6A2E"],
     ["SUSS", "Singapore University of Social Sciences", "#6A4C93"],
     ["SIT", "Singapore Institute of Technology", "#B0562F"],
     ["SUTD", "Singapore University of Technology and Design", "#3D7A6A"],
@@ -89,8 +90,10 @@
   const isAir = p => p.sub === "airport" || (p.tags || []).includes("airport");
   const MODES = {
     mosq: { title: "Mosques", hash: "mosques", sub: "All 72 mosques across Singapore – MUIS mosques plus Masjid Temenggong Daeng Ibrahim and Islamic Centre Jamiyah. Filter by zone below.", test: p => p.sub === "mosque", zones: true },
-    air:  { title: "Airport", hash: "airport", sub: "Changi Airport and Jewel – official transit prayer rooms (passengers only) and reported quiet corners on the public side.", test: isAir, zones: true },
+    air:  { title: "Airport", hash: "airport", sub: "Changi Airport and Jewel – official transit prayer rooms (passengers only) and reported quiet corners on the public side.", test: isAir, chips: [["b:official", "Transit prayer rooms"], ["b:known", "Reported spaces"], ["b:quiet", "Quiet corners"]] },
     shop: { title: "Malls & Restaurants", hash: "malls-restaurants", sub: "Mall musollahs and halal eateries with a prayer space. Restaurant spaces are mainly for patrons – buy something or ask the staff first.", test: p => p.sub === "mall" || p.sub === "restaurant" },
+    allQuiet: { title: "Quiet corners", hash: "quiet-corners", sub: "Reported quiet corners – not designated prayer places. Please respect the public space and don't obstruct others.", test: p => p.badge === "quiet", zones: true },
+    allDed: { title: "Dedicated spaces", hash: "dedicated-spaces", sub: "Musollahs and prayer rooms in malls, offices, campuses, hotels, attractions and eateries (mosques listed separately).", test: p => p.sub !== "mosque" && p.badge !== "quiet" },
     poi:  { title: "Places of Interest", hash: "places-of-interest", sub: "Attractions, hotels & convention centres, sports places, famous buildings and quiet corners across Singapore.", test: p => POI_SUBS.includes(p.sub) && !isAir(p) },
   };
   const SUB_ICON = Object.fromEntries(SUBS.map(s => [s[0], s[2]]));
@@ -196,24 +199,87 @@
 
   function countBy(arr, f) { return arr.reduce((a, x) => (a[f(x)] = (a[f(x)] || 0) + 1, a), {}); }
 
+  const ICON = {
+    mosq: '<path d="M7.5 21V11h9v10"/><path d="M7.5 11c0-3 2-4.9 4.5-6.5 2.5 1.6 4.5 3.5 4.5 6.5"/><path d="M12 2.5v2"/><path d="M10.5 21v-3.2a1.5 1.5 0 0 1 3 0V21"/><path d="M3.5 21v-9.5l1-1.8 1 1.8V21"/><path d="M18.5 21v-9.5l1-1.8 1 1.8V21"/><path d="M2 21h20"/>',
+    air: '<path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/>',
+    inst: '<path d="M2 9.5 12 4.5l10 5-10 5-10-5z"/><path d="M6 11.6v4.6c0 1.6 2.7 3.3 6 3.3s6-1.7 6-3.3v-4.6"/><path d="M22 9.5v5.5"/>',
+    poi: '<path d="M12 21s-6.5-5.8-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/>',
+    shop: '<path d="M5.5 8h13l-1 13h-11z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/>',
+    zone: '<path d="M9 4 3 6.5v13.5L9 17.5l6 2.5 6-2.5V4L15 6.5z"/><path d="M9 4v13.5M15 6.5V20"/>',
+  };
+  const svgI = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${ICON[k]}</svg>`;
+  const openRows = new Set();
+
   function drawHome() {
-    const c = countBy(DATA, p => p.sub);
     const total = DATA.length;
-    const mus = DATA.filter(p => p.sub !== "mosque" && p.badge !== "quiet").length;
-    const wudhu = DATA.filter(p => p.wudhu === "yes").length;
-    $("#stats").innerHTML = [
-      [total, "places"], [c.mosque || 0, "mosques"], [mus, "prayer rooms"], [wudhu, "with wudhu on site"],
-    ].map(([n, l]) => `<span class="stat"><b>${n}</b> ${l}</span>`).join("");
+    const mosques = DATA.filter(p => p.sub === "mosque").length;
+    const quiet = DATA.filter(p => p.badge === "quiet").length;
+    const dedicated = total - mosques - quiet;
+    $("#summary").innerHTML = `
+      <div class="sumMain"><b>${total}</b><span>prayer places<br>across Singapore</span></div>
+      <div class="sumParts">
+        <button class="sumItem" data-go="mosq"><b>${mosques}</b><span>Mosques</span></button>
+        <button class="sumItem" data-go="ded"><b>${dedicated}</b><span>Dedicated spaces</span></button>
+        <button class="sumItem" data-go="quiet"><b>${quiet}</b><span>Quiet corners</span></button>
+      </div>`;
+    $("#summary").querySelectorAll(".sumItem").forEach(b => b.onclick = () => {
+      if (b.dataset.go === "mosq") openMode("mosq");
+      else if (b.dataset.go === "quiet") openSearchBadge("quiet");
+      else openSearchBadge("ded");
+    });
+
+    const n = f => DATA.filter(f).length;
+    const instCount = code => DATA.filter(p => p.sub === "institution" && instOf(p) === code).length;
     const zc = countBy(DATA, p => p.zone);
-    const setN = (id, n) => { const el = document.getElementById(id); if (el) el.textContent = `${n} places`; };
-    setN("instBtnN", c.institution || 0);
-    for (const [m, cfg] of Object.entries(MODES)) setN(m + "BtnN", DATA.filter(cfg.test).length);
-    // mihrab arch frame behind each main button and zone card
-    const ARCH = '<svg class="arch" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="archFill" d="M1,99 V42 C1,25 24,14 50,1 C76,14 99,25 99,42 V99 Z"/><path class="archLine" d="M6,95 V44 C6,30 27,19 50,8 C73,19 94,30 94,44 V95 Z"/></svg>';
-    $("#zoneCards").innerHTML = ["N", "S", "E", "W"].map(z =>
-      `<button class="zcard" style="--zc:${ZONES[z].color}" data-z="${z}"><h3>${ZONES[z].name}</h3><p><b>${zc[z] || 0}</b> places</p><p>${ZONES[z].blurb}</p></button>`).join("");
-    document.querySelectorAll(".zcard").forEach(b => b.onclick = () => openZone(b.dataset.z));
-    document.querySelectorAll(".shortcut, .zcard").forEach(b => { if (!b.querySelector(".arch")) b.insertAdjacentHTML("afterbegin", ARCH); });
+    const rows = [
+      { id: "mosq", title: "Mosques", desc: "All masjid, by zone", count: n(MODES.mosq.test),
+        subs: ["N", "S", "E", "W"].map(z => ({ label: ZONES[z].name, count: n(p => p.sub === "mosque" && p.zone === z), go: () => openMode("mosq", "z:" + z) })) },
+      { id: "air", title: "Airport", desc: "Changi & Jewel", count: n(isAir),
+        subs: MODES.air.chips.map(([k, l]) => ({ label: l, count: n(p => isAir(p) && p.badge === k.slice(2)), go: () => openMode("air", k) })) },
+      { id: "inst", title: "Institutions", desc: "Universities, polys & campuses", count: n(p => p.sub === "institution"),
+        subs: INSTS.map(([c, name]) => ({ label: c === "OTHER" ? "Others" : c, title: name, count: instCount(c), go: () => openInst(c) })) },
+      { id: "poi", title: "Places of Interest", desc: "Attractions, hotels, sports & landmarks", count: n(MODES.poi.test),
+        subs: ["attraction", "hotel", "sports", "building", "quiet"].map(k => ({ label: SUB_NAME[k], count: n(p => MODES.poi.test(p) && p.sub === k), go: () => openMode("poi", k) })) },
+      { id: "shop", title: "Malls & Restaurants", desc: "Mall musollahs & halal eateries", count: n(MODES.shop.test),
+        subs: ["mall", "restaurant"].map(k => ({ label: SUB_NAME[k], count: n(p => p.sub === k), go: () => openMode("shop", k) })) },
+      { id: "zone", title: "Browse by zone", desc: "Map of North, South, East & West", count: total, map: true,
+        subs: ["N", "S", "E", "W"].map(z => ({ label: ZONES[z].name, count: zc[z] || 0, go: () => openZone(z), zone: z })) },
+    ];
+    const box = $("#browse");
+    box.innerHTML = rows.map(r => `
+      <div class="cat${openRows.has(r.id) ? " open" : ""}" data-id="${r.id}">
+        <button class="catHead" type="button" aria-expanded="${openRows.has(r.id)}" aria-controls="sub-${r.id}">
+          <span class="rIc">${svgI(r.id)}</span>
+          <span class="rTx"><b>${r.title}</b><small>${r.desc}</small></span>
+          <span class="rN">${r.count}</span>
+          <span class="pm" aria-hidden="true"></span>
+        </button>
+        <div class="catBody" id="sub-${r.id}">
+          ${r.map ? '<div class="mapSlot"></div>' : ""}
+          <div class="subGrid">${r.subs.filter(x => x.count).map((x, i) =>
+            `<button class="subBtn" type="button" data-i="${i}" ${x.title ? `title="${esc(x.title)}"` : ""} ${x.zone ? `style="--zc:${ZONES[x.zone].color}"` : ""}><span>${esc(x.label)}</span><em>${x.count}</em></button>`).join("")}</div>
+        </div>
+      </div>`).join("");
+    rows.forEach(r => {
+      const el = box.querySelector(`.cat[data-id="${r.id}"]`);
+      const visible = r.subs.filter(x => x.count);
+      el.querySelectorAll(".subBtn").forEach(b => b.onclick = () => visible[+b.dataset.i].go());
+      el.querySelector(".catHead").onclick = () => {
+        const open = !el.classList.contains("open");
+        el.classList.toggle("open", open); el.querySelector(".catHead").setAttribute("aria-expanded", open);
+        open ? openRows.add(r.id) : openRows.delete(r.id);
+      };
+    });
+    const slot = box.querySelector(".mapSlot");
+    if (slot && !$("#map")) slot.appendChild($("#mapTpl").content.cloneNode(true));
+  }
+
+  // Open a list of all places of one kind: "quiet" corners, or "ded" (dedicated musollahs & prayer rooms).
+  function openSearchBadge(kind) {
+    state.mode = kind === "quiet" ? "allQuiet" : "allDed"; state.zone = null; state.near = null; state.q = ""; state.sub = "all";
+    $("#search").value = "";
+    history.replaceState(null, "", "#" + (kind === "quiet" ? "quiet-corners" : "dedicated-spaces"));
+    show(true); render();
   }
 
   function show(viewOn) {
@@ -315,7 +381,11 @@
     const stationsInSet = new Set(set.map(p => p.mrt)).size;
     const zoneChips = MODES[state.mode] && MODES[state.mode].zones;
     const zc = countBy(set, p => p.zone);
-    $("#subChips").innerHTML = state.near ? "" : zoneChips ?
+    const cfgChips = MODES[state.mode] && MODES[state.mode].chips;
+    const bc = countBy(set, p => p.badge);
+    $("#subChips").innerHTML = state.near ? "" : cfgChips ?
+      [["all", "All", set.length], ...cfgChips.map(([k, l]) => [k, l, bc[k.slice(2)] || 0])].filter(x => x[2]).map(([k, l, n]) =>
+        `<button class="chip" role="tab" aria-selected="${state.sub === k}" data-k="${k}">${l}<small>${n}</small></button>`).join("") : zoneChips ?
       [["all", "All", set.length], ...["N", "S", "E", "W"].map(z => ["z:" + z, ZONES[z].name, zc[z] || 0])].filter(x => x[2]).map(([k, l, n]) =>
         `<button class="chip" role="tab" aria-selected="${state.sub === k}" data-k="${k}">${l}<small>${n}</small></button>`).join("") :
       SUBS.map(([k, label, ic]) => {
@@ -330,6 +400,7 @@
     if (state.sub === "station" && !state.near) { list.innerHTML = renderStations(set); bindJumps(); return; }
 
     let items = state.sub === "all" ? set : state.sub.startsWith("z:") ? set.filter(p => p.zone === state.sub.slice(2)) :
+      state.sub.startsWith("b:") ? set.filter(p => p.badge === state.sub.slice(2)) :
       set.filter(p => p.sub === state.sub || (p.tags || []).includes(state.sub));
     if (state.near) {
       const c = state.near.code;
@@ -449,7 +520,6 @@
     $("#backBtn").onclick = goHome;
     $("#postalForm").addEventListener("submit", postalSearch);
     $("#postal").addEventListener("input", e => { e.target.value = e.target.value.replace(/\D/g, "").slice(0, 6); $("#postalMsg").textContent = ""; });
-    $("#instBtn").onclick = () => openInst();
     for (const m of Object.keys(MODES)) { const b = document.getElementById(m + "Btn"); if (b) b.onclick = () => openMode(m); }
     ["fWudhu", "fSep", "fBadge"].forEach(id => $("#" + id).onchange = render);
     let tmr;
@@ -488,8 +558,8 @@
 
   fetch("data/places.json").then(r => r.json()).then(d => {
     DATA = d.places; STATIONS = d.stations;
-    drawMap(); drawHome(); bind(); routeFromHash(); startBlink();
+    drawHome(); drawMap(); bind(); routeFromHash(); startBlink();
     addEventListener("hashchange", routeFromHash);
-  }).catch(() => { $("#stats").innerHTML = `<span class="stat">Couldn't load the list. Please refresh.</span>`; });
+  }).catch(() => { $("#summary").innerHTML = `<span class="stat">Couldn't load the list. Please refresh.</span>`; });
   drawKaaba();
 })();

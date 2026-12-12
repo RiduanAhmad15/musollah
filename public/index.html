@@ -14,6 +14,7 @@
 </head>
 <body>
 <div class="pattern" aria-hidden="true"></div>
+<div class="mat" aria-hidden="true"><svg class="matArch" viewBox="0 0 100 150" preserveAspectRatio="xMidYMin meet"><path d="M4,150 V58 C4,34 30,18 50,4 C70,18 96,34 96,58 V150"/><path d="M10,150 V61 C10,40 33,25 50,13 C67,25 90,40 90,61 V150"/><circle cx="50" cy="40" r="2.2"/></svg></div>
 <div class="stars" aria-hidden="true"><i style="--x:12%;--y:30%;--d:0s;--s:2px"></i><i style="--x:38%;--y:12%;--d:1.2s;--s:3px"></i><i style="--x:62%;--y:44%;--d:2.4s;--s:2px"></i><i style="--x:84%;--y:18%;--d:.6s;--s:3px"></i><i style="--x:72%;--y:70%;--d:3.1s;--s:2px"></i><i style="--x:28%;--y:62%;--d:1.8s;--s:1.5px"></i><i style="--x:92%;--y:52%;--d:2.8s;--s:2px"></i></div>
 
 <header class="top">
@@ -46,29 +47,20 @@
     </form>
   </div>
   <p class="postalMsg" id="postalMsg" role="status"></p>
-  <div class="shortcuts">
-    <button class="shortcut feat" id="mosqBtn" type="button"><span class="sIc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 21V11h9v10"/><path d="M7.5 11c0-3 2-4.9 4.5-6.5 2.5 1.6 4.5 3.5 4.5 6.5"/><path d="M12 2.5v2"/><path d="M10.5 21v-3.2a1.5 1.5 0 0 1 3 0V21"/><path d="M3.5 21v-9.5l1-1.8 1 1.8V21"/><path d="M18.5 21v-9.5l1-1.8 1 1.8V21"/><path d="M2 21h20"/></svg></span><span class="sTx"><b>Mosques</b><small>All 72 masjid, by zone</small><em class="sCount" id="mosqBtnN"></em></span></button>
-    <button class="shortcut feat" id="airBtn" type="button"><span class="sIc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg></span><span class="sTx"><b>Airport</b><small>Changi &amp; Jewel</small><em class="sCount" id="airBtnN"></em></span></button>
-    <button class="shortcut" id="instBtn" type="button"><span class="sIc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9.5 12 4.5l10 5-10 5-10-5z"/><path d="M6 11.6v4.6c0 1.6 2.7 3.3 6 3.3s6-1.7 6-3.3v-4.6"/><path d="M22 9.5v5.5"/></svg></span><span class="sTx"><b>Institutions</b><small>Universities &amp; polys</small><em class="sCount" id="instBtnN"></em></span></button>
-    <button class="shortcut" id="poiBtn" type="button"><span class="sIc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.8-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.2-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg></span><span class="sTx"><b>Places of Interest</b><small>Attractions, hotels, sports</small><em class="sCount" id="poiBtnN"></em></span></button>
-    <button class="shortcut" id="shopBtn" type="button"><span class="sIc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8h13l-1 13h-11z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></span><span class="sTx"><b>Malls &amp; Restaurants</b><small>Malls and halal eateries</small><em class="sCount" id="shopBtnN"></em></span></button>
-  </div>
-  <section class="hero" id="home">
+  <section id="home">
+    <div class="summary" id="summary" aria-label="Summary of prayer places"></div>
+    <div class="browse" id="browse"></div>
     <p class="ayah">“…and the places of prayer are for Allah.” <span>— Al-Jinn 72:18</span></p>
-
-    <div class="stats" id="stats"></div>
-
+  </section>
+  <template id="mapTpl">
     <figure class="mapWrap">
       <svg id="map" viewBox="0 0 400 240" role="img" aria-label="Singapore map divided into North, South, East and West zones"></svg>
-      <figcaption>Tap a zone to explore. Dots show listed places (approximate). 📍 = your last postal code search.</figcaption>
+      <figcaption>Tap a zone on the map or below. 📍 = your last postal code search.</figcaption>
     </figure>
-
-    <div class="zoneCards" id="zoneCards"></div>
-  </section>
-
+  </template>
   <section id="view" hidden>
     <div class="viewHead">
-      <button class="ghost back" id="backBtn" type="button">← Map</button>
+      <button class="ghost back" id="backBtn" type="button">← Home</button>
       <h2 id="viewTitle"></h2>
       <p id="viewSub" class="muted"></p>
     </div>
@@ -97,7 +89,7 @@
   <div class="disclaimer"><strong>Disclaimer:</strong> Informal places listed here (🔵 quiet corners and some 🟡 known corners) are not designated prayer places – they are simply quiet corners. As Muslims, we should respect public spaces and not obstruct or inconvenience others.</div>
   <p id="qiblaFoot"><strong>Qibla from Singapore:</strong> about 293° (west-north-west).</p>
   <p class="muted">Walking times and map dots are estimates from the nearest MRT/LRT station. Postal code search uses the postal sector (first 2 digits), so distances are approximate. Prayer rooms can move or close — please confirm on site. Mosque data: MUIS Mosque Directory. Musollah data: community directories (MusollahSG, HHWT, TheSmartLocal and others), checked Dec 2026.</p>
-  <p class="credit">Musollah v2.2.0 · Developed by MohdRiduan</p>
+  <p class="credit">Musollah v3.0.0 · Developed by MohdRiduan</p>
 </footer>
 
 <dialog id="suggest">
