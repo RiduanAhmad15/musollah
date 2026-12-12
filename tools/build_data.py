@@ -357,7 +357,7 @@ add("Cintech I @ Science Park", "W", "building", "official", "73 Science Park Dr
 add("Queensway Shopping Centre", "W", "mall", "known", "1 Queensway, Singapore 149053", "Queenstown", 15,
     where="Level 2, via Staircase D.", wudhu="yes", wudhu_note="Women may prefer nearby toilet", separate="no", area="Queensway")
 add("NUS Bukit Timah Campus", "S", "institution", "official", "469 Bukit Timah Road, Singapore 259756", "Stevens", 10,
-    where="Block B, Level 2, next to the Centre for Banking & Finance Law.", items="Bring your own prayer items", area="Bukit Timah", inst="NUS")
+    where="Block B, Level 2, next to the Centre for Banking & Finance Law.", items="Bring your own prayer items", notes="Source: NUS Muslim Society (nusms.org.sg/prayer-spaces), checked Dec 2026.", area="Bukit Timah", inst="NUS")
 add("SUSS – Clementi Campus (Blk A)", "W", "institution", "known", "463 Clementi Road, Singapore 599494", "King Albert Park", 12,
     where="Block A, Level 1, Staircase 24 (other rooms also reported).", wudhu="nearby", wudhu_note="Nearby toilet", separate="yes", items="Slippers, telekung, prayer mats; partition", area="Clementi Road", inst="SUSS")
 add("ITE College West", "W", "institution", "official", "1 Choa Chu Kang Grove, Singapore 688236", "Choa Chu Kang", 12,
@@ -386,13 +386,18 @@ for nm, wh in [
     ("NUS FASS – AS6", "AS6 Level 5 staircase landing near the lift: enter via glass door on L2, lift AS6-1 to L5, Staircase 1."),
     ("NUS Central Library – Central Forum", "From CLB bus stop, up the big flight of stairs, then the brick stairs near the lift, then the narrow flight up."),
     ("NUS Science – S5 (near Medicine+Science Library)", "Lift at S5 to Level 6, turn left, through the door up the staircase."),
-    ("NUS Science – LT35", "Below the stairs on Level 1: go to LT35 and enter Staircase 4 beside it."),
     ("NUS Medicine – MD3", "MD3 Level 1 staircase landing, enter through Stair 1."),
     ("NUS Medicine+Science Library", "Lift 1 to Level 3, then Stair 2 up to the Level 4 landing."),
     ("NUS Science – S1A", "S1A ground floor: from U Hall bus stop cross the road, up the stairs, left, right at the corner mirror, 'Stair 3' door."),
     ("NUS Computing – COM1", "Staircase on the right side facing COM2, near the Security Post – Level 1 and Level 4 landings."),
     ("NUS Engineering – EA", "Lift Lobby 2 to Level 7, turn right, Staircase 1, up one floor."),
-    ("NUS Engineering – E5", "E5 Level 4, Staircase 1 landing."),
+    ("NUS Engineering – E5", "E5 Level 4, Staircase 1 landing – take the lift near the seating area up to Level 4."),
+    ("NUS Engineering – E3", "Level 6 staircase landing, near the male toilet: walk past Cheers along the classroom corridor and take the first staircase on the left (Staircase 1) up to Level 6."),
+    ("NUS Computing – COM1 (behind Dean's Office)", "Level 3.5, just before the rooftop entrance: use the staircase outside Seminar Room 1 (between the Makerspace and the toilet) – you pass the Dean's Office back door on the way up."),
+    ("NUS UTown – Stephen Riady Centre", "Basement 1: take Staircase 3, next to Bismillah Briyani, down to B1 – the musollah is on your right."),
+    ("NUS College (NUSC) Quiet Room", "Take the stairs down from Tomoro Coffee, turn left, walk through the corridor, then turn left again."),
+    ("NUS MPSH1", "Past the toilets – continue down the corridor to the staircase landing near the lockers."),
+    ("NUS HSSML – Quiet Room HSS 1-1", "From the main entrance (opposite the HSSML bus stop) go up the stairs to 'Quiet Study Area 1-4', enter and turn left – first of three doors on the left, labelled 'Quiet Room HSS 1-1'."),
     ("NUS Design & Engineering – SDE3", "Lift to Level 4, past LT423, corridor between LT423 and LT424, right, right again, Staircase 4 up one floor."),
     ("NUS UTown – ERC", "From UTown bus stop follow the sheltered walkway to the stairs, then the Staircase 3 door and go up."),
     ("NUS Business – BIZ2", "From COM2 bus stop through the canteen; before the entrance turn right, Stair 1 (opposite a toilet) up to the Level 6 landing."),
@@ -400,7 +405,15 @@ for nm, wh in [
     ("NUS University Hall – Lee Kong Chian Wing", "Level 1, beside the security office, near the toilets."),
     ("NUS Yusof Ishak House – Quiet Room", "From YIH bus stop follow the walkway, up 4 steps, straight to the end, turn right – room on the left."),
 ]:
-    campus("NUS", nm, "W", NUS, "Kent Ridge", 12, wh, items=nus_items, access="NUS internal shuttle", area="NUS Kent Ridge")
+    campus("NUS", nm, "W", NUS, "Kent Ridge", 12, wh, items=nus_items, access="NUS internal shuttle", area="NUS Kent Ridge",
+           notes="Source: NUS Muslim Society (nusms.org.sg/prayer-spaces), checked Dec 2026. " + CAMPUS)
+campus("NUS", "NUS Medicine – MD6 (by LT35)", "W", NUS, "Kent Ridge", 12,
+       "Go to LT35 on the first floor and enter Staircase 4 beside it – men on the 1st-floor landing (below the stairs), women on the 2nd floor.",
+       separate="yes", items=nus_items, access="NUS internal shuttle", area="NUS Kent Ridge",
+       notes="Source: NUS Muslim Society (nusms.org.sg/prayer-spaces), checked Dec 2026. " + CAMPUS)
+campus("NUS", "NUS Computing – COM3 Quiet Room (3-02-68)", "W", NUS, "Kent Ridge", 12,
+       "Room COM3 3-02-68 – see the NUSMS map for directions.", items=nus_items, access="NUS internal shuttle", area="NUS Kent Ridge",
+       notes="Only for Computing PhD students and staff.")
 
 # NTU – Jurong West
 campus("NTU", "NTU North Spine – Block N2", "W", "11 Faculty Avenue, Singapore 639977", "Boon Lay", None,
@@ -621,7 +634,7 @@ for i, p in enumerate(places, 1):
 out = os.path.join(ROOT, "public", "data")
 stations = {k: {"lat": v[0], "lng": v[1], "zone": v[2]} for k, v in STATIONS.items()}
 with open(os.path.join(out, "places.json"), "w", encoding="utf-8") as f:
-    json.dump({"version": "3.1.0", "updated": "2026-12-12", "places": places, "stations": stations},
+    json.dump({"version": "3.1.1", "updated": "2026-12-12", "places": places, "stations": stations},
               f, ensure_ascii=False, indent=1)
 fields = ["id", "name", "zone", "sub", "badge", "area", "address", "postal", "where", "wudhu", "wudhuNote",
           "separate", "items", "mrt", "walk", "access", "hours", "notes", "lat", "lng", "inst", "tags", "source"]

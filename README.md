@@ -36,6 +36,7 @@ Static site on Cloudflare Workers (assets only). `wrangler.toml` points at `./pu
 ---
 ## Changelog
 
+- **3.1.1** – NUS prayer spaces checked against NUSMS: MD6 (by LT35) corrected with men/women floors; 7 added (E3, COM1 behind Dean's Office, COM3 Quiet Room, SRC B1, NUSC Quiet Room, MPSH1, HSSML Quiet Room).
 - **3.1.0** – Place cards collapse to name and category tags; tap +/− to expand details. Smaller version / credit line.
 - **3.0.0** – Simpler home: summary (total, mosques, dedicated spaces, quiet corners) and six compact categories that expand with +/− to show sub-categories; map moved into "Browse by zone"; prayer-mat frame and faint mihrab arch as the whole-screen background; SMU added. 246 places.
 - **2.2.0** – Prayer-mat and mihrab design: emerald velvet base, dome-topped mihrab arch buttons and zone cards, map framed like a prayer mat. New top categories: Mosques and Airport (with zone filters); Malls & Restaurants combined. Compact buttons.
@@ -49,4 +50,4 @@ Static site on Cloudflare Workers (assets only). `wrangler.toml` points at `./pu
 
 > Informal places are not designated prayer places – they are simply quiet corners. As Muslims, we should respect public spaces and not obstruct or inconvenience others.
 
-Musollah v3.1.0 · Developed by MohdRiduan
+Musollah v3.1.1 · Developed by MohdRiduan
