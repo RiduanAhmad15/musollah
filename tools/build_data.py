@@ -411,6 +411,9 @@ campus("NUS", "NUS Medicine – MD6 (by LT35)", "W", NUS, "Kent Ridge", 12,
        "Go to LT35 on the first floor and enter Staircase 4 beside it – men on the 1st-floor landing (below the stairs), women on the 2nd floor.",
        separate="yes", items=nus_items, access="NUS internal shuttle", area="NUS Kent Ridge",
        notes="Source: NUS Muslim Society (nusms.org.sg/prayer-spaces), checked Dec 2026. " + CAMPUS)
+campus("NUS", "NUS-ISS – Level 3 (beside Apollo room)", "W", "25 Heng Mui Keng Terrace, Singapore 119615", "Kent Ridge", 10,
+       "Level 3, beside the Apollo room.", items=nus_items, area="NUS-ISS, Heng Mui Keng Terrace",
+       notes="Reported by Ridz, Dec 2026. " + CAMPUS)
 campus("NUS", "NUS Computing – COM3 Quiet Room (3-02-68)", "W", NUS, "Kent Ridge", 12,
        "Room COM3 3-02-68 – see the NUSMS map for directions.", items=nus_items, access="NUS internal shuttle", area="NUS Kent Ridge",
        notes="Only for Computing PhD students and staff.")
@@ -634,7 +637,7 @@ for i, p in enumerate(places, 1):
 out = os.path.join(ROOT, "public", "data")
 stations = {k: {"lat": v[0], "lng": v[1], "zone": v[2]} for k, v in STATIONS.items()}
 with open(os.path.join(out, "places.json"), "w", encoding="utf-8") as f:
-    json.dump({"version": "3.1.1", "updated": "2026-12-12", "places": places, "stations": stations},
+    json.dump({"version": "3.1.2", "updated": "2026-12-12", "places": places, "stations": stations},
               f, ensure_ascii=False, indent=1)
 fields = ["id", "name", "zone", "sub", "badge", "area", "address", "postal", "where", "wudhu", "wudhuNote",
           "separate", "items", "mrt", "walk", "access", "hours", "notes", "lat", "lng", "inst", "tags", "source"]
